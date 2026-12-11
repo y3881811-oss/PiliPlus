@@ -20,11 +20,30 @@ abstract class CommonListController<R, T> extends CommonController<R, T> {
 
   void checkIsEnd(int length) {}
 
+  /// 递增的请求编号：强制刷新时，旧请求返回的结果必须被丢弃，
+  /// 否则用户刷新后旧响应会覆盖新数据（表现为刷新没反应/内容回退）。
+  int _queryId = 0;
+
   @override
-  Future<void> queryData([bool isRefresh = true]) async {
-    if (isLoading || (!isRefresh && isEnd)) return;
+  Future<void> queryData([bool isRefresh = true]) =>
+      _queryData(isRefresh: isRefresh);
+
+  /// 用户主动刷新：即便上一次请求还在进行中，也必须发出新请求。
+  /// 只有需要“加载中也能刷新”的页面（如首页推荐）才应调用。
+  Future<void> refreshQueryData() =>
+      _queryData(isRefresh: true, force: true);
+
+  Future<void> _queryData({
+    required bool isRefresh,
+    bool force = false,
+  }) async {
+    if (isLoading && !force) return;
+    if (!isRefresh && isEnd) return;
+    final int queryId = ++_queryId;
     isLoading = true;
     final LoadingState<R> res = await customGetData();
+    // 已有更新的请求发出，丢弃本次旧响应
+    if (queryId != _queryId) return;
     if (res case Success(:final response)) {
       if (!customHandleResponse(isRefresh, res)) {
         final dataList = getDataList(response);

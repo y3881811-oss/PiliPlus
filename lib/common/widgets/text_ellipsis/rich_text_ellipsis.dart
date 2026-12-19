@@ -9,14 +9,21 @@ class RichTextEllipsis extends RichText {
     super.textDirection,
     super.softWrap,
     super.overflow,
+<<<<<<< HEAD
     // ignore: deprecated_member_use
     super.textScaleFactor,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.textScaler,
     super.maxLines,
     super.locale,
     super.strutStyle,
     super.textWidthBasis,
     super.textHeightBehavior,
+<<<<<<< HEAD
+=======
+    super.hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.selectionRegistrar,
     super.selectionColor,
   });
@@ -34,6 +41,10 @@ class RichTextEllipsis extends RichText {
       strutStyle: strutStyle,
       textWidthBasis: textWidthBasis,
       textHeightBehavior: textHeightBehavior,
+<<<<<<< HEAD
+=======
+      hyphens: hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       locale: locale ?? Localizations.maybeLocaleOf(context),
       registrar: selectionRegistrar,
       selectionColor: selectionColor,

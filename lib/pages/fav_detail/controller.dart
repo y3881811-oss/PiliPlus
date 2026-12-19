@@ -12,13 +12,20 @@ import 'package:PiliPlus/pages/common/common_list_controller.dart';
 import 'package:PiliPlus/pages/common/multi_select/base.dart';
 import 'package:PiliPlus/pages/common/multi_select/multi_select_controller.dart';
 import 'package:PiliPlus/pages/common/page_order/page_order_mixin.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/common/play_all_btn_mixin.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/fav_sort/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:flutter/widgets.dart' show Text, ValueChanged;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
@@ -78,7 +85,11 @@ mixin BaseFavController
 
 class FavDetailController
     extends MultiSelectController<FavDetailData, FavDetailItemModel>
+<<<<<<< HEAD
     with BaseFavController, PageOrderMixin {
+=======
+    with BaseFavController, PlayAllBtnMixin, PageOrderMixin {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   late int mediaId;
   late String heroTag;
@@ -91,6 +102,7 @@ class FavDetailController
 
   late final account = Accounts.main;
 
+<<<<<<< HEAD
   late double dx = 0;
   late final RxBool isPlayAll = Pref.enablePlayAll.obs;
 
@@ -100,6 +112,8 @@ class FavDetailController
     GStorage.setting.put(SettingBoxKey.enablePlayAll, isPlayAll);
   }
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   int get count => folderInfo.value.mediaCount;
 

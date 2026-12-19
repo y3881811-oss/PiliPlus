@@ -1,4 +1,5 @@
 diff --git a/packages/flutter/lib/src/rendering/editable.dart b/packages/flutter/lib/src/rendering/editable.dart
+<<<<<<< HEAD
 index 5d0121e3f37..a42c758b2fb 100644
 --- a/packages/flutter/lib/src/rendering/editable.dart
 +++ b/packages/flutter/lib/src/rendering/editable.dart
@@ -12,6 +13,21 @@ index 5d0121e3f37..a42c758b2fb 100644
      this.floatingCursorAddedMargin = const EdgeInsets.fromLTRB(4, 4, 4, 5),
      TextRange? promptRectRange,
 @@ -2912,17 +2912,31 @@ class _TextHighlightPainter extends RenderEditablePainter {
+=======
+index 56dbb4fc0d9..aa94e5dbb58 100644
+--- a/packages/flutter/lib/src/rendering/editable.dart
++++ b/packages/flutter/lib/src/rendering/editable.dart
+@@ -320,7 +320,7 @@ class RenderEditable extends RenderBox
+     bool paintCursorAboveText = false,
+     Offset cursorOffset = Offset.zero,
+     this._devicePixelRatio = 1.0,
+-    ui.BoxHeightStyle selectionHeightStyle = ui.BoxHeightStyle.max,
++    ui.BoxHeightStyle selectionHeightStyle = ui.BoxHeightStyle.tight,
+     ui.BoxWidthStyle selectionWidthStyle = ui.BoxWidthStyle.tight,
+     this._enableInteractiveSelection,
+     this.floatingCursorAddedMargin = const EdgeInsets.fromLTRB(4, 4, 4, 5),
+@@ -2903,17 +2903,31 @@ class _TextHighlightPainter extends RenderEditablePainter {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
  
      highlightPaint.color = color;
      final TextPainter textPainter = renderEditable._textPainter;
@@ -52,6 +68,7 @@ index 5d0121e3f37..a42c758b2fb 100644
              .toRect()
              .shift(renderEditable._paintOffset)
              .intersect(Rect.fromLTWH(0, 0, textPainter.width, textPainter.height)),
+<<<<<<< HEAD
 diff --git a/packages/flutter/lib/src/widgets/editable_text.dart b/packages/flutter/lib/src/widgets/editable_text.dart
 index b1ae878f2cc..7b179c7e3b3 100644
 --- a/packages/flutter/lib/src/widgets/editable_text.dart
@@ -76,3 +93,5 @@ index b1ae878f2cc..7b179c7e3b3 100644
      if (shouldShowCaret) {
        _scheduleShowCaretOnScreen(withAnimation: true);
      }
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2

@@ -3,6 +3,10 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show platformAlwaysClampingPhysics;
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/grpc/bilibili/app/dynamic/v2.pb.dart'
     show ModuleAuthor;
 import 'package:PiliPlus/http/loading_state.dart';
@@ -59,10 +63,14 @@ class DynLikePage extends StatelessWidget {
           ? platformAlwaysClampingPhysics
           : const AlwaysScrollableScrollPhysics(),
       slivers: [
+<<<<<<< HEAD
         SliverPadding(
           padding: .only(
             bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
           ),
+=======
+        ViewSliverSafeArea.bottom(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           sliver: Obx(() => buildBody(controller.loadingState.value)),
         ),
       ],

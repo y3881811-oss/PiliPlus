@@ -10,7 +10,10 @@ import 'package:PiliPlus/pages/dynamics/widgets/live_panel.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/live_panel_sub.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/live_rcmd_panel.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/video_panel.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
@@ -144,7 +147,10 @@ Widget module(
                       width: 45,
                       height: 45,
                       fit: BoxFit.cover,
+<<<<<<< HEAD
                       memCacheWidth: 45.cacheSize(context),
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       imageUrl: ImageUtils.safeThumbnailUrl(common.cover),
                     ),
                   ),

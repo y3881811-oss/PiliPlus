@@ -1,21 +1,61 @@
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:math' as math;
 import 'dart:math' show max;
+=======
+/*
+ * This file is part of PiliPlus
+ *
+ * PiliPlus is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * PiliPlus is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with PiliPlus.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+import 'dart:async' show Timer;
+import 'dart:math' as math;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/common/publish/publish_route.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/size_ext.dart';
 import 'package:PiliPlus/utils/extension/widget_ext.dart';
+=======
+import 'package:PiliPlus/common/widgets/simple_visibility.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/pages/common/publish/publish_route.dart';
+import 'package:PiliPlus/utils/colors.dart';
+import 'package:PiliPlus/utils/extension/num_ext.dart';
+import 'package:PiliPlus/utils/extension/size_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/global_data.dart';
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
+<<<<<<< HEAD
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
+=======
+import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
+import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'layout.dart';
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 typedef OnPayCoin = Function(int coin, bool coinWithLike);
 
 class PayCoinsPage extends StatefulWidget {
@@ -61,7 +101,10 @@ class PayCoinsPage extends StatefulWidget {
 
 class _PayCoinsPageState extends State<PayCoinsPage>
     with TickerProviderStateMixin {
+<<<<<<< HEAD
   late final _key = GlobalKey();
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late final _hasCopyright = widget.hasCopyright;
   late bool _isPaying = false;
   PageController? _controller;
@@ -109,7 +152,11 @@ class _PayCoinsPageState extends State<PayCoinsPage>
   }
 
   Color _getPayFilter(int index) =>
+<<<<<<< HEAD
       _canPay(index) ? Colors.transparent : const Color(0x66000000);
+=======
+      _canPay(index) ? Colors.transparent : Colours.black40;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void initState() {
@@ -190,6 +237,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final size = MediaQuery.sizeOf(context);
     final isPortrait = size.isPortrait;
     return isPortrait
@@ -199,6 +247,207 @@ class _PayCoinsPageState extends State<PayCoinsPage>
               maxWidth: math.min(525, size.width * 0.6),
             ),
           );
+=======
+    Widget child = Column(
+      mainAxisSize: .min,
+      crossAxisAlignment: .start,
+      children: [
+        if (_hasCopyright)
+          Stack(
+            clipBehavior: .none,
+            alignment: .center,
+            children: [
+              Padding(
+                padding: const .symmetric(horizontal: 28),
+                child: SizedBox(
+                  height: 100,
+                  child: PageView(
+                    physics: tabBarScrollPhysics,
+                    controller: _controller,
+                    onPageChanged: (index) {
+                      _scale();
+                      _pageIndex.value = index;
+                    },
+                    children: List.generate(
+                      2,
+                      (index) {
+                        return ListenableBuilder(
+                          listenable: _controller!,
+                          builder: (context, child) {
+                            double factor = index == 0 ? 1 : 0;
+                            if (_controller!.position.hasContentDimensions) {
+                              factor = 1 - (_controller!.page! - index).abs();
+                            }
+                            return Obx(
+                              () {
+                                if (_pageIndex.value != index && _isPaying) {
+                                  return const SizedBox.shrink();
+                                }
+                                return _buildCoinWidget(index, factor);
+                              },
+                            );
+                          },
+                        );
+                      },
+                    ),
+                  ),
+                ),
+              ),
+              Align(
+                alignment: .centerLeft,
+                child: Obx(
+                  () {
+                    final index = _pageIndex.value;
+                    if (_isPaying) {
+                      return const SizedBox.shrink();
+                    }
+                    return GestureDetector(
+                      onTap: index == 0 ? null : () => _onScroll(0),
+                      behavior: .opaque,
+                      child: Padding(
+                        padding: const .only(left: 12),
+                        child: Image.asset(
+                          width: 16,
+                          height: 28,
+                          index == 0 ? Assets.leftDisable : Assets.left,
+                          cacheWidth: 16.cacheSize(context),
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ),
+              Align(
+                alignment: .centerRight,
+                child: Obx(() {
+                  final index = _pageIndex.value;
+                  if (_isPaying) {
+                    return const SizedBox.shrink();
+                  }
+                  return GestureDetector(
+                    behavior: .opaque,
+                    onTap: index == 1 ? null : () => _onScroll(1),
+                    child: Padding(
+                      padding: const .only(right: 12),
+                      child: Image.asset(
+                        width: 16,
+                        height: 28,
+                        index == 1 ? Assets.rightDisable : Assets.right,
+                        cacheWidth: 16.cacheSize(context),
+                      ),
+                    ),
+                  );
+                }),
+              ),
+            ],
+          )
+        else
+          Center(
+            child: SizedBox(
+              height: 100,
+              child: _buildCoinWidget(0, 1),
+            ),
+          ),
+        const SizedBox(height: 25),
+        if (_hasCopyright)
+          GestureDetector(
+            behavior: .opaque,
+            onHorizontalDragStart: (e) {
+              _isHorizontal = true;
+              _onDragDown(e);
+            },
+            onHorizontalDragUpdate: _onDragUpdate,
+            onHorizontalDragEnd: _onDragEnd,
+            onHorizontalDragCancel: _onDragEnd,
+            child: Center(child: Obx(_build22)),
+          )
+        else
+          Center(child: _build22()),
+        if (_coins != null || widget.hasCoin) ...[
+          const SizedBox(height: 10),
+          Center(
+            child: Text(
+              '${_coins != null ? '硬币余额：${math.max(0.0, _coins.toDouble().toPrecision(1))}' : ''}${widget.hasCoin ? '${_coins != null ? '，' : ''}已投1枚硬币' : ''}',
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 13,
+              ),
+            ),
+          ),
+        ],
+        const SizedBox(height: 10),
+        Stack(
+          clipBehavior: .none,
+          alignment: .centerLeft,
+          children: [
+            GestureDetector(
+              onTap: () {
+                final newVal = !_coinWithLike.value;
+                _coinWithLike.value = newVal;
+                GStorage.setting.put(
+                  SettingBoxKey.coinWithLike,
+                  newVal,
+                );
+              },
+              behavior: .opaque,
+              child: Row(
+                mainAxisSize: .min,
+                children: [
+                  const SizedBox(width: 12),
+                  Obx(
+                    () => Icon(
+                      _coinWithLike.value
+                          ? Icons.check_box_outlined
+                          : Icons.check_box_outline_blank,
+                      size: 20,
+                      color: Colors.white,
+                    ),
+                  ),
+                  const Text(
+                    ' 同时点赞',
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ],
+              ),
+            ),
+            Center(
+              child: GestureDetector(
+                onTap: Get.back,
+                behavior: .opaque,
+                child: SizedBox.square(
+                  dimension: 30,
+                  child: Image.asset(
+                    Assets.panelClose,
+                    width: 30,
+                    height: 30,
+                    cacheWidth: 30.cacheSize(context),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+        const ViewSafeArea.bottom(),
+      ],
+    );
+    if (_hasCopyright) {
+      child = Stack(
+        clipBehavior: .none,
+        alignment: .bottomCenter,
+        children: [
+          Obx(() {
+            final index = _thunderIndex.value;
+            return SimpleVisibility(
+              visible: index != -1 && index != 3,
+              child: Image.asset(_thunderImages[index.clamp(0, 2)]),
+            );
+          }),
+          child,
+        ],
+      );
+    }
+    return _PayCoinsLayout(child: child);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   Widget _buildCoinWidget(int index, double factor) {
@@ -253,7 +502,11 @@ class _PayCoinsPageState extends State<PayCoinsPage>
       onVerticalDragUpdate: canPay ? _onDragUpdate : null,
       onVerticalDragEnd: canPay ? _onDragEnd : null,
       onVerticalDragCancel: canPay ? _onDragEnd : null,
+<<<<<<< HEAD
       behavior: HitTestBehavior.opaque,
+=======
+      behavior: .opaque,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       child: ScaleTransition(
         scale: _scale22Controller,
         child: SlideTransition(
@@ -273,6 +526,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
     );
   }
 
+<<<<<<< HEAD
   Widget _buildBody(bool isV) => Stack(
     key: _key,
     clipBehavior: Clip.none,
@@ -479,6 +733,8 @@ class _PayCoinsPageState extends State<PayCoinsPage>
     ],
   );
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late bool _isHorizontal = true;
   DragStartDetails? _downPos;
   void _onDragDown(DragStartDetails detail) => _downPos = detail;

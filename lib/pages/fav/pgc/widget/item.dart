@@ -57,6 +57,7 @@ class FavPgcItem extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+<<<<<<< HEAD
                   AspectRatio(
                     aspectRatio: Style.aspectRatio3x4,
                     child: LayoutBuilder(
@@ -96,6 +97,39 @@ class FavPgcItem extends StatelessWidget {
                         );
                       },
                     ),
+=======
+                  Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      AspectRatio(
+                        aspectRatio: Style.aspectRatio3x4,
+                        child: NetworkImgLayer.adaptive(
+                          src: item.cover,
+                          borderRadius: const .all(.circular(4)),
+                        ),
+                      ),
+                      PBadge(
+                        right: 4,
+                        top: 4,
+                        text: item.badge,
+                        size: PBadgeSize.small,
+                        fontSize: 10,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 2,
+                          vertical: 1,
+                        ),
+                      ),
+                      Positioned.fill(
+                        child: selectMask(
+                          colorScheme,
+                          item.checked,
+                          borderRadius: const BorderRadius.all(
+                            Radius.circular(4),
+                          ),
+                        ),
+                      ),
+                    ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   const SizedBox(width: 10),
                   Expanded(

@@ -5,6 +5,10 @@ import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/progress_bar/segment_progress_bar.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/common/slide/common_slide_page.dart';
 import 'package:PiliPlus/pages/video/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
@@ -117,11 +121,16 @@ class _ViewPointsPageState extends State<ViewPointsPage>
       controller: scrollController,
       physics: const AlwaysScrollableScrollPhysics(),
       slivers: [
+<<<<<<< HEAD
         SliverPadding(
           padding: EdgeInsets.only(
             top: 7,
             bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
           ),
+=======
+        ViewSliverSafeArea.bottom(
+          minTop: 7,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           sliver: SliverFixedExtentList.builder(
             itemExtent: 112,
             itemCount: videoDetailController.viewPointList.length,

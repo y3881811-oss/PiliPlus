@@ -60,6 +60,7 @@ class MusicVideoCardH extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
+<<<<<<< HEAD
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               AspectRatio(
@@ -90,6 +91,29 @@ class MusicVideoCardH extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 10),
+=======
+            spacing: 10,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: videoItem.cover,
+                  ),
+                  PBadge(
+                    text: DurationUtils.formatDuration(
+                      videoItem.duration,
+                    ),
+                    right: 6.0,
+                    bottom: 6.0,
+                    type: PBadgeType.gray,
+                  ),
+                ],
+              ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               content(context),
             ],
           ),

@@ -1,6 +1,11 @@
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/dynamics/result.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/dynamic_panel.dart';
@@ -43,6 +48,7 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   @override
   Widget build(BuildContext context) {
     super.build(context);
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     return widget.mid == null
         ? SimpleScaffold(
@@ -59,13 +65,28 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   }
 
   Widget _buildBody(EdgeInsets padding) => refreshIndicator(
+=======
+    return widget.mid == null
+        ? SimpleScaffold(
+            appBar: AppBar(title: const Text('我的动态')),
+            body: ViewSafeArea.horizontal(child: _buildBody()),
+          )
+        : _buildBody();
+  }
+
+  Widget _buildBody() => refreshIndicator(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     isClampingScrollPhysics: widget.mid != null,
     onRefresh: _memberDynamicController.onRefresh,
     child: CustomScrollView(
       physics: const AlwaysScrollableScrollPhysics(),
       slivers: [
+<<<<<<< HEAD
         SliverPadding(
           padding: EdgeInsets.only(bottom: padding.bottom + 100),
+=======
+        ViewSliverSafeArea.bottom(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           sliver: buildPage(
             Obx(
               () => _buildContent(_memberDynamicController.loadingState.value),

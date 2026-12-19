@@ -4,6 +4,10 @@ import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/member/coin_like_arc/item.dart';
 import 'package:PiliPlus/pages/member_coin_arc/controller.dart';
@@ -43,7 +47,10 @@ class _MemberCoinArcPageState extends State<MemberCoinArcPage> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return SimpleScaffold(
       appBar: AppBar(
         title: Text(
@@ -55,6 +62,7 @@ class _MemberCoinArcPageState extends State<MemberCoinArcPage> {
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
                 top: 7,
@@ -62,6 +70,12 @@ class _MemberCoinArcPageState extends State<MemberCoinArcPage> {
                 right: Style.safeSpace + padding.right,
                 bottom: padding.bottom + 100,
               ),
+=======
+            ViewSliverSafeArea.all(
+              minTop: 7,
+              minLeft: Style.safeSpace,
+              minRight: Style.safeSpace,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(() => _buildBody(_ctr.loadingState.value)),
             ),
           ],

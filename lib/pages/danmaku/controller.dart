@@ -19,6 +19,7 @@ class PlDanmakuController {
     this._isFileSource,
   ) : _mergeDanmaku = _plPlayerController.mergeDanmaku;
 
+<<<<<<< HEAD
   final int _cid;
   final PlPlayerController _plPlayerController;
   final bool _mergeDanmaku;
@@ -29,12 +30,31 @@ class PlDanmakuController {
   final Map<int, List<DanmakuElem>> _dmSegMap = HashMap();
   // 已请求的段落标记
   late final Set<int> _requestedSeg = HashSet();
+=======
+  final bool _mergeDanmaku;
+  final bool _isFileSource;
+  late final _isLogin = Accounts.main.isLogin;
+  final PlPlayerController _plPlayerController;
+
+  late int _cid;
+  late final Set<int> _requestedSeg = HashSet();
+  late final Map<int, List<DanmakuElem>> _dmSegMap = HashMap();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   void dispose() {
     _dmSegMap.clear();
     _requestedSeg.clear();
   }
 
+<<<<<<< HEAD
+=======
+  void reset(int cid) {
+    _cid = cid;
+    _dmSegMap.clear();
+    _requestedSeg.clear();
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Future<void> queryDanmaku(int segmentIndex) async {
     if (_isFileSource) {
       return;

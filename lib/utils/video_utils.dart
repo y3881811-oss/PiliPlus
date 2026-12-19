@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/constants.dart';
+import 'package:PiliPlus/http/browser_ua.dart';
+import 'package:PiliPlus/http/constants.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models/common/video/base_quality.dart';
 import 'package:PiliPlus/models/common/video/cdn_type.dart';
 import 'package:PiliPlus/models/common/video/video_decode_type.dart';
@@ -8,6 +14,14 @@ import 'package:PiliPlus/utils/extension/iterable_ext.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, debugPrint;
 
+<<<<<<< HEAD
+=======
+(String userAgent, String? referer) playerHeaders(bool grpc) {
+  if (grpc) return const (Constants.userAgentApp, null);
+  return const (BrowserUa.pc, HttpString.baseUrl);
+}
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 abstract final class VideoUtils {
   static CDNService cdnService = Pref.defaultCDNService;
   static String? liveCdnUrl = Pref.liveCdnUrl;

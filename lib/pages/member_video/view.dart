@@ -5,6 +5,11 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show ReloadScrollPhysics;
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/member/contribute_type.dart';
 import 'package:PiliPlus/models_new/space/space_archive/item.dart';
@@ -137,12 +142,19 @@ class _MemberVideoState extends State<MemberVideo>
   Widget build(BuildContext context) {
     super.build(context);
     final theme = Theme.of(context);
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     Widget child = CustomScrollView(
       physics: ReloadScrollPhysics(controller: _controller),
       slivers: [
         SliverPadding(
           padding: EdgeInsets.only(bottom: padding.bottom + 100),
+=======
+    Widget child = CustomScrollView(
+      physics: ReloadScrollPhysics(controller: _controller),
+      slivers: [
+        ViewSliverSafeArea.bottom(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           sliver: Obx(
             () => _buildBody(theme, _controller.loadingState.value),
           ),
@@ -156,11 +168,17 @@ class _MemberVideoState extends State<MemberVideo>
           () => !_controller.isLocating
               ? SlideTransition(
                   position: fabAnimation,
+<<<<<<< HEAD
                   child: Padding(
                     padding: .only(
                       right: kFloatingActionButtonMargin,
                       bottom: kFloatingActionButtonMargin + padding.bottom,
                     ),
+=======
+                  child: ViewSafeArea.bottom(
+                    minRight: kFloatingActionButtonMargin,
+                    minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     child: FloatingActionButton.extended(
                       onPressed: () {
                         final fromViewAid = _controller.fromViewAid;

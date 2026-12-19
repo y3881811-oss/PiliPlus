@@ -79,7 +79,11 @@ class VideoReplyReplyPanel extends CommonSlidePage {
             ),
           ],
         ),
+<<<<<<< HEAD
         body: ViewSafeArea(
+=======
+        body: ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           child: VideoReplyReplyPanel(
             enableSlide: false,
             oid: oid,
@@ -224,7 +228,11 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
           child: ReplyItemGrpc(
             replyItem: firstFloor,
             replyLevel: 2,
+<<<<<<< HEAD
             needDivider: false,
+=======
+            needsDivider: false,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             onReply: (replyItem) => controller.onReply(replyItem, index: -1),
             upMid: widget.upMid ?? controller.upMid,
             onCheckReply: controller.onCheckReply,
@@ -296,15 +304,20 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
                   );
                 }
               },
+<<<<<<< HEAD
               icon: const Icon(
                 Icons.view_comfortable_outlined,
                 size: 22,
               ),
+=======
+              icon: const Icon(Icons.view_comfortable_outlined, size: 22),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               color: colorScheme.outline,
               tooltip: '线程化展示',
             ),
             Expanded(
               child: Obx(
+<<<<<<< HEAD
                 () => LinearProgressIndicator(
                   // ignore: deprecated_member_use
                   year2023: true,
@@ -312,6 +325,23 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
                   value: controller.progress.value,
                   stopIndicatorColor: Colors.transparent,
                 ),
+=======
+                () {
+                  final progress = controller.progress.value;
+                  if (controller.replyTree.rawValue != null ||
+                      progress == 0.0 ||
+                      progress == 1.0) {
+                    return const SizedBox.shrink();
+                  }
+                  return LinearProgressIndicator(
+                    // ignore: deprecated_member_use
+                    year2023: true,
+                    borderRadius: const .all(.circular(4)),
+                    value: progress,
+                    stopIndicatorColor: Colors.transparent,
+                  );
+                },
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
             ),
             TextButton.icon(
@@ -359,7 +389,11 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
                 replyLevel: 2,
                 upMid: controller.upMid,
                 onCheckReply: controller.onCheckReply,
+<<<<<<< HEAD
                 needDivider: false,
+=======
+                needsDivider: false,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 depth: node.depth,
                 reason: node.reason,
                 onReply: (reply) => controller.onReplyByTreeNode(index, reply),

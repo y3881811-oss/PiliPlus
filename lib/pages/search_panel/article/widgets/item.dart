@@ -36,6 +36,7 @@ class SearchArticleItem extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
+<<<<<<< HEAD
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
               if (item.imageUrls?.isNotEmpty == true)
@@ -54,6 +55,17 @@ class SearchArticleItem extends StatelessWidget {
                   ),
                 ),
               const SizedBox(width: 10),
+=======
+            spacing: 10,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              if (item.imageUrls?.isNotEmpty == true)
+                NetworkImgLayer(
+                  width: 160,
+                  height: 100,
+                  src: item.imageUrls?.firstOrNull,
+                ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               Expanded(
                 child: Column(
                   mainAxisSize: MainAxisSize.min,

@@ -3,6 +3,10 @@ import 'package:PiliPlus/common/widgets/button/more_btn.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show platformAlwaysClampingPhysics;
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/space/space/data.dart';
 import 'package:PiliPlus/models_new/space/space/tab2.dart';
@@ -54,14 +58,20 @@ class _MemberHomeState extends State<MemberHome>
   late final isOwner = setting != null;
   late final _ctr = Get.find<MemberController>(tag: widget.heroTag);
 
+<<<<<<< HEAD
   late bool isVertical;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late ColorScheme colorScheme;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
     isVertical = MediaQuery.widthOf(context) < 600;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
@@ -128,11 +138,15 @@ class _MemberHomeState extends State<MemberHome>
             if (seasons != null && seasons.isNotEmpty)
               ..._buildSeason(response.season!.count!, seasons),
             ?_buildLiveItem,
+<<<<<<< HEAD
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 100 + MediaQuery.viewPaddingOf(context).bottom,
               ),
             ),
+=======
+            const ViewSliverSafeArea.bottom(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ],
         );
       case Error(:final errMsg):
@@ -302,7 +316,11 @@ class _MemberHomeState extends State<MemberHome>
           gridDelegate: gridDelegateV,
           builder: (context, opusGridInfo) => archives
               .take(
+<<<<<<< HEAD
                 isVertical
+=======
+                opusGridInfo.crossAxisExtent < 600
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     ? opusGridInfo.crossAxisCount * 2
                     : opusGridInfo.crossAxisCount,
               )

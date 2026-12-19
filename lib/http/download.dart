@@ -42,9 +42,15 @@ abstract final class DownloadHttp {
       final dash = response.dash;
 
       // segments
+<<<<<<< HEAD
       entry
         ..segments = response.clipInfoList
         ..volume = response.volume;
+=======
+      if (ep != null) entry.segments = response.clipInfoList;
+      // volume
+      entry.volume = response.volume;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
       if (dash != null) {
         final (

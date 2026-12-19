@@ -67,7 +67,11 @@ class _FansMedalPageState extends State<FansMedalPage> with MedalSettingMixin {
         onRefresh: _controller.onRefresh,
         child: CustomScrollView(
           slivers: [
+<<<<<<< HEAD
             ViewSliverSafeArea(
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],

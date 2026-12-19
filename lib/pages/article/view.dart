@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/style.dart';
@@ -5,12 +6,30 @@ import 'package:PiliPlus/common/widgets/badge.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
+=======
+import 'package:PiliPlus/common/assets.dart';
+import 'package:PiliPlus/common/style.dart';
+import 'package:PiliPlus/common/widgets/badge.dart';
+import 'package:PiliPlus/common/widgets/button/style.dart';
+import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
+import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPlus/common/widgets/image/opus_gallery_layout.dart';
+import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
+=======
+import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
+import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models/common/dynamic/article_type.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/models/dynamics/article_content_model.dart' show Pic;
@@ -19,6 +38,7 @@ import 'package:PiliPlus/pages/article/controller.dart';
 import 'package:PiliPlus/pages/article/widgets/article_ops.dart';
 import 'package:PiliPlus/pages/article/widgets/html_render.dart';
 import 'package:PiliPlus/pages/article/widgets/opus_content.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 import 'package:PiliPlus/pages/article/widgets/sliver_to_box_adapter.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_page.dart';
@@ -29,6 +49,18 @@ import 'package:PiliPlus/utils/extension/get_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
 import 'package:PiliPlus/utils/grid.dart';
+=======
+import 'package:PiliPlus/pages/article/widgets/sliver_to_box_adapter.dart';
+import 'package:PiliPlus/pages/common/dyn/common_dyn_page.dart';
+import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
+import 'package:PiliPlus/pages/dynamics_repost/view.dart';
+import 'package:PiliPlus/utils/app_scheme.dart';
+import 'package:PiliPlus/utils/date_utils.dart';
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+import 'package:PiliPlus/utils/extension/get_ext.dart';
+import 'package:PiliPlus/utils/extension/num_ext.dart';
+import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -102,10 +134,14 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     return fabAnimWrapper(
       child: SimpleScaffold(
         appBar: _buildAppBar(),
+<<<<<<< HEAD
         body: Padding(
           padding: .only(left: padding.left, right: padding.right),
           child: _buildPage(),
         ),
+=======
+        body: ViewSafeArea.horizontal(child: _buildPage()),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         fab: SlideTransition(
           position: fabAnimation,
           child: _buildBottom(),
@@ -115,25 +151,39 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
   }
 
   Widget _buildPage() {
+<<<<<<< HEAD
     double padding = max(maxWidth / 2 - Grid.smallCardWidth, 0);
     if (isPortrait) {
       return Padding(
         padding: .symmetric(horizontal: padding),
         child: SelectionArea(
+=======
+    if (isPortrait) {
+      return DynLayout(
+        left: SelectionArea(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           child: CustomScrollView(
             primary: true,
             key: _centerKey,
             center: _centerKey,
             physics: const AlwaysScrollableScrollPhysics(),
             slivers: [
+<<<<<<< HEAD
               _buildContent(
                 maxWidth - this.padding.horizontal - 2 * padding - 24,
               ),
+=======
+              _buildContent(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               SelectionContainer.disabled(
                 child: SliverToBoxAdapter(
                   child: Divider(
                     thickness: 8,
+<<<<<<< HEAD
                     color: theme.dividerColor.withValues(alpha: 0.05),
+=======
+                    color: colorScheme.outline.withValues(alpha: 0.05),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                 ),
               ),
@@ -151,6 +201,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     }
 
     _centerKey = null;
+<<<<<<< HEAD
     padding = padding / 4;
     final flex = controller.ratio[0].toInt();
     final flex1 = controller.ratio[1].toInt();
@@ -208,6 +259,37 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
   }
 
   Widget _buildContent(double maxWidth) => SliverPadding(
+=======
+    return DynLayout(
+      left: SelectionArea(
+        child: CustomScrollView(
+          primary: true,
+          physics: const AlwaysScrollableScrollPhysics(),
+          slivers: [
+            ViewSliverSafeArea.bottom(
+              sliver: _buildContent(),
+            ),
+          ],
+        ),
+      ),
+      right: MiniScaffold(
+        body: refreshIndicator(
+          onRefresh: controller.onRefresh,
+          child: CustomScrollView(
+            physics: const AlwaysScrollableScrollPhysics(),
+            slivers: [
+              buildReplyHeader(),
+              Obx(() => replyList(controller.loadingState.value)),
+            ],
+          ),
+        ),
+      ),
+      ratio: controller.ratio,
+    );
+  }
+
+  Widget _buildContent() => SliverPadding(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     padding: const .symmetric(horizontal: 12, vertical: 8),
     sliver: Obx(
       () {
@@ -219,18 +301,25 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
             content = OpusContent(
               opus: controller.opus!,
               images: controller.images,
+<<<<<<< HEAD
               maxWidth: maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               opusId: controller.id,
               reverse: reverse,
             );
           } else if (modules?.moduleBlocked case final moduleBlocked?) {
             // if (kDebugMode) debugPrint('moduleBlocked');
             content = SliverToBoxAdapter(
+<<<<<<< HEAD
               child: moduleBlockedItem(
                 context,
                 theme.colorScheme,
                 moduleBlocked,
               ),
+=======
+              child: moduleBlockedItem(context, colorScheme, moduleBlocked),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             );
           } else if (controller.articleData?.content != null) {
             if (controller.articleData?.type == 3) {
@@ -238,7 +327,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
               return ArticleOpus(
                 reverse: reverse,
                 ops: controller.articleData?.ops,
+<<<<<<< HEAD
                 maxWidth: maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               );
             }
             // if (kDebugMode) debugPrint('html page');
@@ -248,7 +340,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                 child: htmlRender(
                   context: context,
                   html: controller.articleData!.content!,
+<<<<<<< HEAD
                   maxWidth: maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
               );
             } else {
@@ -259,7 +354,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                   return htmlRender(
                     context: context,
                     element: res.body!.children[index],
+<<<<<<< HEAD
                     maxWidth: maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   );
                 },
                 separatorBuilder: (_, _) => const SizedBox(height: 10),
@@ -291,7 +389,11 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                 SliverToBoxAdapter(
                   child: SelectionContainer.disabled(
                     child: opusCollection(
+<<<<<<< HEAD
                       theme.colorScheme,
+=======
+                      colorScheme,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       modules!.moduleCollection!,
                     ),
                   ),
@@ -353,7 +455,11 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     );
   }
 
+<<<<<<< HEAD
   PreferredSizeWidget _buildAppBar() => AppBar(
+=======
+  Widget _buildAppBar() => AppBar(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     title: Obx(() {
       if (controller.isLoaded.value && controller.showTitle.value) {
         return Text(controller.summary.title!);
@@ -362,7 +468,11 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     }),
     actions: [
       const SizedBox(width: 4),
+<<<<<<< HEAD
       if (!isPortrait) ratioWidget(maxWidth),
+=======
+      if (!isPortrait) ratioWidget(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       IconButton(
         tooltip: '浏览器打开',
         onPressed: () => PageUtils.inAppWebview(controller.url),
@@ -397,6 +507,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
               controller.stats.value != null &&
               controller.opusData?.modules.moduleBlocked == null)
             PopupMenuItem(
+<<<<<<< HEAD
               onTap: () async {
                 final summary = controller.summary;
                 try {
@@ -423,6 +534,9 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                   SmartDialog.showToast(e.toString());
                 }
               },
+=======
+              onTap: _onShareMsg,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               child: const Row(
                 spacing: 10,
                 mainAxisSize: .min,
@@ -438,6 +552,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     ],
   );
 
+<<<<<<< HEAD
   Widget _buildBottom() {
     if (!controller.showDynActionBar) {
       return fabButton;
@@ -686,12 +801,292 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
           () => PBadge(
             top: 12,
             right: 12,
+=======
+  Future<void> _onShareMsg() async {
+    final summary = controller.summary;
+    try {
+      if (summary.cover == null) {
+        if (!await controller.getArticleInfo(true)) {
+          return;
+        }
+      }
+      if (mounted) {
+        PageUtils.pmShare(
+          context,
+          content: {
+            "id": controller.commentId,
+            "title": "- 哔哩哔哩专栏",
+            "headline": summary.title!, // throw
+            "source": 6,
+            "thumb": summary.cover!,
+            "author": summary.author!.name,
+            "author_id": summary.author!.mid.toString(),
+          },
+        );
+      }
+    } catch (e) {
+      SmartDialog.showToast(e.toString());
+    }
+  }
+
+  Widget _buildBottom() {
+    late final primary = colorScheme.primary;
+    late final outline = colorScheme.outline;
+    late final btnStyle = ButtonStyle(
+      tapTargetSize: .padded,
+      overlayColor: overlayColor(outline),
+      foregroundColor: WidgetStatePropertyAll(outline),
+      padding: const WidgetStatePropertyAll(.symmetric(horizontal: 15)),
+    );
+
+    return Builder(
+      builder: (context) {
+        final padding = MediaQuery.viewPaddingOf(context);
+        return Padding(
+          padding: .only(left: padding.left, right: padding.right),
+          child: Obx(() {
+            final stats = controller.stats.value;
+
+            final fab = Padding(
+              padding: .only(
+                right: kFloatingActionButtonMargin,
+                bottom:
+                    kFloatingActionButtonMargin +
+                    (stats != null ? 0 : padding.bottom),
+              ),
+              child: replyButton,
+            );
+
+            if (stats == null) {
+              return Align(alignment: .bottomRight, child: fab);
+            }
+
+            Widget textIconButton({
+              required IconData icon,
+              required String text,
+              required DynamicStat? stat,
+              required VoidCallback onPressed,
+              IconData? activatedIcon,
+            }) {
+              final bool status;
+              final String count;
+              if (stat != null) {
+                status = stat.status ?? false;
+                count = stat.count != null
+                    ? NumUtils.numFormat(stat.count)
+                    : text;
+              } else {
+                status = false;
+                count = text;
+              }
+              final color = status ? primary : outline;
+              return TextButton.icon(
+                style: btnStyle,
+                onPressed: onPressed,
+                label: Text(count, style: TextStyle(color: color)),
+                icon: Icon(
+                  status ? activatedIcon : icon,
+                  size: 16,
+                  color: color,
+                ),
+              );
+            }
+
+            return Column(
+              mainAxisSize: .min,
+              crossAxisAlignment: .end,
+              children: [
+                fab,
+                Container(
+                  decoration: BoxDecoration(
+                    color: colorScheme.surface,
+                    border: Border(
+                      top: BorderSide(
+                        color: colorScheme.outline.withValues(alpha: 0.08),
+                      ),
+                    ),
+                  ),
+                  padding: .only(bottom: padding.bottom),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Builder(
+                          builder: (btnContext) {
+                            final forward = stats.forward;
+                            return textIconButton(
+                              text: '转发',
+                              icon: FontAwesomeIcons.shareFromSquare,
+                              stat: forward,
+                              onPressed: () => _onRepost(btnContext, forward),
+                            );
+                          },
+                        ),
+                      ),
+                      // Expanded(
+                      //   child: textIconButton(
+                      //     text: '分享',
+                      //     icon: CustomIcons.share_node,
+                      //     stat: null,
+                      //     onPressed: () => ShareUtils.shareText(controller.url),
+                      //   ),
+                      // ),
+                      Expanded(
+                        child: textIconButton(
+                          icon: FontAwesomeIcons.star,
+                          activatedIcon: FontAwesomeIcons.solidStar,
+                          text: '收藏',
+                          stat: stats.favorite,
+                          onPressed: controller.onFav,
+                        ),
+                      ),
+                      Expanded(
+                        child: textIconButton(
+                          icon: FontAwesomeIcons.comment,
+                          text: '评论',
+                          stat: stats.comment,
+                          onPressed: _jumpToComment,
+                        ),
+                      ),
+                      Expanded(
+                        child: textIconButton(
+                          icon: FontAwesomeIcons.thumbsUp,
+                          activatedIcon: FontAwesomeIcons.solidThumbsUp,
+                          text: '点赞',
+                          stat: stats.like,
+                          onPressed: controller.onLike,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            );
+          }),
+        );
+      },
+    );
+  }
+
+  void _onRepost(BuildContext btnContext, DynamicStat? forward) {
+    if (controller.opusData == null &&
+        controller.articleData?.dynIdStr == null) {
+      SmartDialog.showToast('err: ${controller.id}');
+      return;
+    }
+    final summary = controller.summary;
+    showModalBottomSheet(
+      context: context,
+      useSafeArea: true,
+      isScrollControlled: true,
+      builder: (context) => RepostPanel(
+        item: controller.opusData,
+        dynIdStr: controller.articleData?.dynIdStr,
+        pic: summary.cover,
+        title: summary.title,
+        uname: summary.author?.name,
+        replyInfo: (
+          oid: controller.oid,
+          replyType: controller.replyType,
+        ),
+        mentionItem: summary.author?.mentionItem,
+        onSuccess: forward == null
+            ? null
+            : () {
+                forward.count += 1;
+                btnContext.refresh();
+              },
+      ),
+    );
+  }
+
+  Widget _buildImageGallery(List<Pic> pics) {
+    final length = pics.length;
+    Widget child = Stack(
+      clipBehavior: .none,
+      children: [
+        PageView.builder(
+          physics: tabBarScrollPhysics,
+          horizontalDragGestureRecognizer:
+              CustomHorizontalDragGestureRecognizer.new,
+          onPageChanged: controller.topIndex.call,
+          itemCount: length,
+          itemBuilder: (context, index) {
+            final pic = pics[index];
+            Widget child = CachedNetworkImage(
+              width: .infinity,
+              gaplessPlayback: true,
+              fit: pic.isLongPic == true ? .cover : null,
+              imageUrl: ImageUtils.thumbnailUrl(pic.url, quality: 60),
+              fadeInDuration: const Duration(milliseconds: 120),
+              fadeOutDuration: const Duration(milliseconds: 120),
+              placeholder: (_, _) => Image.asset(Assets.loading),
+            );
+            if (!(pic.isLongPic ?? false) &&
+                pic.width != null &&
+                pic.height != null) {
+              child = AspectRatio(
+                aspectRatio: pic.width! / pic.height!,
+                child: child,
+              );
+            }
+            return GestureDetector(
+              behavior: .opaque,
+              onTap: () => PageUtils.imageView(
+                quality: 60,
+                imgList: pics.map((e) => SourceModel(url: e.url!)).toList(),
+                initialPage: index,
+              ),
+              child: fromHero(
+                tag: pic.url!,
+                child: Stack(
+                  clipBehavior: .none,
+                  alignment: .center,
+                  children: [
+                    child,
+                    if (pic.isLongPic == true)
+                      const PBadge(
+                        right: 12,
+                        bottom: 12,
+                        text: '长图',
+                        type: .primary,
+                      ),
+                  ],
+                ),
+              ),
+            );
+          },
+        ),
+        Obx(
+          () => PBadge(
+            top: 6,
+            right: 6,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             type: .gray,
             text: '${controller.topIndex.value + 1}/$length',
           ),
         ),
       ],
     );
+<<<<<<< HEAD
+=======
+    late final pic = pics.first;
+    if (pics.length == 1 && pic.width != null && pic.height != null) {
+      child = OpusGalleryLayout(
+        width: pic.width!,
+        height: pic.height!,
+        child: child,
+      );
+    } else {
+      child = AspectRatio(
+        aspectRatio: Style.aspectRatio16x9,
+        child: child,
+      );
+    }
+    return Padding(
+      padding: const .only(bottom: 10),
+      child: child,
+    );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   Widget? _buildAuthor() {
@@ -718,18 +1113,27 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                 child: Column(
                   crossAxisAlignment: .start,
                   children: [
+<<<<<<< HEAD
                     Text(
                       controller.summary.author?.name ?? '',
                       style: TextStyle(
                         fontSize: theme.textTheme.titleSmall!.fontSize,
                       ),
                     ),
+=======
+                    Text(controller.summary.author?.name ?? ''),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     if (pubTime != null)
                       Text(
                         DateFormatUtils.format(pubTime),
                         style: TextStyle(
+<<<<<<< HEAD
                           color: theme.colorScheme.outline,
                           fontSize: theme.textTheme.labelSmall!.fontSize,
+=======
+                          fontSize: 11,
+                          color: colorScheme.outline,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                         ),
                       ),
                   ],

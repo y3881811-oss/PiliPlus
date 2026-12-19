@@ -1,8 +1,15 @@
 import 'dart:convert' show jsonEncode;
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
+=======
+
+import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
+import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/grpc/bilibili/im/type.pbenum.dart';
 import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
@@ -195,16 +202,24 @@ abstract final class RequestUtils {
                     context: context,
                     useSafeArea: true,
                     isScrollControlled: true,
+<<<<<<< HEAD
                     constraints: BoxConstraints(
                       maxWidth: min(640, MediaQuery.shortestSideOf(context)),
                     ),
+=======
+                    constraints: const BoxConstraints(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     builder: (BuildContext context) {
                       final maxChildSize =
                           PlatformUtils.isMobile &&
                               !MediaQuery.isPortraitOf(context)
                           ? 1.0
                           : 0.7;
+<<<<<<< HEAD
                       return DraggableScrollableSheet(
+=======
+                      final child = DraggableScrollableSheet(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                         minChildSize: 0,
                         maxChildSize: 1,
                         snap: true,
@@ -219,6 +234,10 @@ abstract final class RequestUtils {
                           );
                         },
                       );
+<<<<<<< HEAD
+=======
+                      return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     },
                   );
                   if (result != null) {

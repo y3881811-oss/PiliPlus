@@ -1,23 +1,43 @@
+<<<<<<< HEAD
 import 'dart:math';
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/trending_header.dart';
+=======
+import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPlus/common/widgets/sliver/sliver_constrained_cross_axis.dart';
+import 'package:PiliPlus/common/widgets/sliver/trending_header.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/search/search_trending/list.dart';
 import 'package:PiliPlus/pages/search_trending/controller.dart';
 import 'package:PiliPlus/utils/color_utils.dart';
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/size_ext.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide ListTile;
+<<<<<<< HEAD
+=======
+import 'package:piliplus_share/resize_image/image.dart';
+
+const _kMaxExtent = 640.0;
+const _kHeaderRatio = 1125 / 528;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class SearchTrendingPage extends StatefulWidget {
   const SearchTrendingPage({super.key});
@@ -29,6 +49,7 @@ class SearchTrendingPage extends StatefulWidget {
 class _SearchTrendingPageState extends State<SearchTrendingPage> {
   final _controller = Get.putOrFind(SearchTrendingController.new);
 
+<<<<<<< HEAD
   late double _offset;
   final RxDouble _scrollRatio = 0.0.obs;
 
@@ -121,23 +142,119 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
             ),
           ),
         ],
+=======
+  bool _isCentered = false;
+  void _callback(bool isCentered) {
+    if (_isCentered == isCentered) return;
+    _isCentered = isCentered;
+    WidgetsBinding.instance.addPostFrameCallback((_) => _scrollRatio.refresh());
+  }
+
+  final RxDouble _scrollRatio = 0.0.obs;
+
+  late ColorScheme colorScheme;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    colorScheme = ColorScheme.of(context);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return SimpleScaffold(
+      extendBodyBehindAppBar: true,
+      appBar: Obx(
+        () {
+          final scrollRatio = _scrollRatio.value;
+          final flag = _isCentered || scrollRatio >= 0.5;
+          return AppBar(
+            title: Opacity(
+              opacity: scrollRatio,
+              child: Text(
+                'bilibili热搜',
+                style: flag ? null : const TextStyle(color: Colors.white),
+              ),
+            ),
+            backgroundColor: colorScheme.surface.withValues(alpha: scrollRatio),
+            foregroundColor: flag ? null : Colors.white,
+            systemOverlayStyle: flag
+                ? null
+                : const SystemUiOverlayStyle(
+                    statusBarBrightness: .dark,
+                    statusBarIconBrightness: .light,
+                  ),
+            shape: scrollRatio == 1
+                ? Border(
+                    bottom: BorderSide(
+                      color: colorScheme.outline.withValues(alpha: 0.1),
+                    ),
+                  )
+                : null,
+          );
+        },
+      ),
+      body: refreshIndicator(
+        onRefresh: _controller.onRefresh,
+        child: CustomScrollView(
+          slivers: [
+            CenteredSliverConstrainedCrossAxis(
+              callback: _callback,
+              maxExtent: _kMaxExtent,
+              sliver: ViewSliverSafeArea.all(
+                sliver: SliverMainAxisGroup(
+                  slivers: [
+                    Builder(
+                      builder: (context) => TrendingHeader(
+                        offset:
+                            kToolbarHeight +
+                            MediaQuery.viewPaddingOf(context).top,
+                        onScrollRatioChanged: _scrollRatio.call,
+                        child: AspectRatio(
+                          aspectRatio: _kHeaderRatio,
+                          child: ResizedImage.asset(
+                            filterQuality: .low,
+                            Assets.trendingBanner,
+                            gaplessPlayback: true,
+                          ),
+                        ),
+                      ),
+                    ),
+                    Obx(() => _buildBody(_controller.loadingState.value)),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ),
     );
   }
 
+<<<<<<< HEAD
   Widget _buildBody(
     ThemeData theme,
     LoadingState<List<SearchTrendingItemModel>?> loadingState,
   ) {
     switch (loadingState) {
       case Loading():
+=======
+  Widget _buildBody(LoadingState<List<SearchTrendingItemModel>?> loadingState) {
+    switch (loadingState) {
+      case Loading _:
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         return linearLoading;
       case Success(:final response):
         if (response != null && response.isNotEmpty) {
           final divider = Divider(
             height: 1,
             indent: 48,
+<<<<<<< HEAD
             color: theme.colorScheme.outline.withValues(alpha: 0.1),
+=======
+            color: colorScheme.outline.withValues(alpha: 0.1),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           );
           return SliverList.separated(
             itemCount: response.length,
@@ -161,7 +278,11 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
                           fontWeight: .bold,
                           color: ColourUtils.index2Color(
                             index - _controller.topCount,
+<<<<<<< HEAD
                             theme.colorScheme.outline,
+=======
+                            colorScheme.outline,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                           ),
                           fontSize: 17,
                           fontStyle: FontStyle.italic,
@@ -182,9 +303,15 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
                       const SizedBox(width: 4),
                       CachedNetworkImage(
                         height: 16,
+<<<<<<< HEAD
                         memCacheHeight: 16.cacheSize(context),
                         imageUrl: ImageUtils.thumbnailUrl(item.icon!),
                         placeholder: (_, _) => const SizedBox.shrink(),
+=======
+                        isCacheWidth: false,
+                        gaplessPlayback: true,
+                        imageUrl: ImageUtils.thumbnailUrl(item.icon!),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       ),
                     ] else if (item.showLiveIcon == true) ...[
                       const SizedBox(width: 4),

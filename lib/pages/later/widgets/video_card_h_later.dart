@@ -53,6 +53,7 @@ class VideoCardHLater extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -80,6 +81,26 @@ class VideoCardHLater extends StatelessWidget {
                     );
                   },
                 ),
+=======
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: videoItem.pic,
+                    isCacheWidth: videoItem.dimension?.isCacheWidth ?? true,
+                  ),
+                  ?videoItem.label,
+                  ...videoItem.progressIndicator(theme.colorScheme),
+                  Positioned.fill(
+                    child: selectMask(
+                      theme.colorScheme,
+                      videoItem.checked,
+                    ),
+                  ),
+                ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               const SizedBox(width: 10),
               content(context, theme),

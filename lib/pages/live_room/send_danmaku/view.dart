@@ -48,7 +48,11 @@ class _ReplyPageState extends CommonRichTextPubPageState<LiveSendDmPanel>
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     return ViewSafeArea(
+=======
+    return ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       child: Align(
         alignment: Alignment.bottomCenter,
         child: Container(

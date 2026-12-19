@@ -5,6 +5,11 @@ import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/selection_text.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/services/logger.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -105,7 +110,10 @@ class _LogsPageState extends State<LogsPage> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Scaffold(
       appBar: AppBar(
         title: const Text('日志'),
@@ -158,11 +166,17 @@ class _LogsPageState extends State<LogsPage> {
         ],
       ),
       body: logsContent.isNotEmpty || _deviceInfo != null
+<<<<<<< HEAD
           ? Padding(
               padding: EdgeInsets.only(
                 left: padding.left + 12,
                 right: padding.right + 12,
               ),
+=======
+          ? ViewSafeArea.horizontal(
+              minLeft: 12,
+              minRight: 12,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               child: CustomScrollView(
                 slivers: [
                   if (_deviceInfo != null)
@@ -172,6 +186,7 @@ class _LogsPageState extends State<LogsPage> {
                         child: _InfoCard(info: _deviceInfo!),
                       ),
                     ),
+<<<<<<< HEAD
                   SliverPadding(
                     padding: EdgeInsets.only(bottom: padding.bottom + 100),
                     sliver: SliverList.separated(
@@ -181,6 +196,15 @@ class _LogsPageState extends State<LogsPage> {
                       separatorBuilder: (_, _) => const SizedBox(height: 12),
                     ),
                   ),
+=======
+                  SliverList.separated(
+                    itemCount: logsContent.length,
+                    itemBuilder: (context, index) =>
+                        _ReportCard(report: logsContent[index]),
+                    separatorBuilder: (_, _) => const SizedBox(height: 12),
+                  ),
+                  const ViewSliverSafeArea.bottom(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ],
               ),
             )

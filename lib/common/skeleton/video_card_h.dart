@@ -15,6 +15,7 @@ class VideoCardHSkeleton extends StatelessWidget {
       child: Row(
         crossAxisAlignment: .start,
         children: [
+<<<<<<< HEAD
           AspectRatio(
             aspectRatio: Style.aspectRatio,
             child: DecoratedBox(
@@ -23,6 +24,14 @@ class VideoCardHSkeleton extends StatelessWidget {
                 borderRadius: Style.mdRadius,
               ),
             ),
+=======
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: color,
+              borderRadius: Style.mdRadius,
+            ),
+            child: const SizedBox(width: 160, height: 110),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
           Expanded(
             child: Padding(

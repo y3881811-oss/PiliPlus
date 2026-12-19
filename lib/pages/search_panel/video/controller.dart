@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 import 'dart:math';
 
+=======
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/search/video_search_type.dart';
 import 'package:PiliPlus/models/search/result.dart';
@@ -89,9 +94,13 @@ class SearchVideoController
       context: context,
       useSafeArea: true,
       isScrollControlled: true,
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
+=======
+      constraints: const BoxConstraints(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       builder: (context) => StatefulBuilder(
         builder: (context, setState) {
           final theme = Theme.of(context);
@@ -155,6 +164,7 @@ class SearchVideoController
             );
           }
 
+<<<<<<< HEAD
           return SingleChildScrollView(
             padding: EdgeInsets.only(
               top: 20,
@@ -284,6 +294,138 @@ class SearchVideoController
               ],
             ),
           );
+=======
+          final child = SingleChildScrollView(
+            child: ViewSafeArea.bottom(
+              minTop: 20,
+              minLeft: 16,
+              minRight: 16,
+              minBottom: 100,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const SizedBox(height: 10),
+                  const Text('发布时间', style: TextStyle(fontSize: 16)),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: VideoPubTimeType.values.map(
+                      (e) {
+                        final isCurr = e == pubTimeType;
+                        return SearchText(
+                          text: e.label,
+                          onTap: (text) {
+                            pubTimeType = e;
+                            DateTime now = DateTime.now();
+                            if (e == VideoPubTimeType.all) {
+                              pubBegin = null;
+                              pubEnd = null;
+                            } else {
+                              pubBegin =
+                                  DateTime(
+                                    now.year,
+                                    now.month,
+                                    now.day -
+                                        (e == VideoPubTimeType.day
+                                            ? 0
+                                            : e == VideoPubTimeType.week
+                                            ? 6
+                                            : 179),
+                                    0,
+                                    0,
+                                    0,
+                                  ).millisecondsSinceEpoch ~/
+                                  1000;
+                              pubEnd =
+                                  DateTime(
+                                    now.year,
+                                    now.month,
+                                    now.day,
+                                    23,
+                                    59,
+                                    59,
+                                  ).millisecondsSinceEpoch ~/
+                                  1000;
+                            }
+                            onSortSearch();
+                          },
+                          bgColor: isCurr
+                              ? theme.colorScheme.secondaryContainer
+                              : null,
+                          textColor: isCurr
+                              ? theme.colorScheme.onSecondaryContainer
+                              : null,
+                        );
+                      },
+                    ).toList(),
+                  ),
+                  const SizedBox(height: 8),
+                  Row(
+                    spacing: 8,
+                    children: [
+                      Expanded(child: dateWidget()),
+                      const Text('至', style: TextStyle(fontSize: 13)),
+                      Expanded(child: dateWidget(false)),
+                    ],
+                  ),
+                  const SizedBox(height: 20),
+                  const Text('内容时长', style: TextStyle(fontSize: 16)),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: VideoDurationType.values.map(
+                      (e) {
+                        final isCurr = e == videoDurationType;
+                        return SearchText(
+                          text: e.label,
+                          onTap: (_) {
+                            videoDurationType = e;
+                            onSortSearch(label: e.label);
+                          },
+                          bgColor: isCurr
+                              ? theme.colorScheme.secondaryContainer
+                              : null,
+                          textColor: isCurr
+                              ? theme.colorScheme.onSecondaryContainer
+                              : null,
+                        );
+                      },
+                    ).toList(),
+                  ),
+                  const SizedBox(height: 20),
+                  const Text('内容分区', style: TextStyle(fontSize: 16)),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: VideoZoneType.values.map(
+                      (e) {
+                        final isCurr = e == videoZoneType;
+                        return SearchText(
+                          text: e.label,
+                          onTap: (_) {
+                            videoZoneType = e;
+                            onSortSearch(label: e.label);
+                          },
+                          bgColor: isCurr
+                              ? theme.colorScheme.secondaryContainer
+                              : null,
+                          textColor: isCurr
+                              ? theme.colorScheme.onSecondaryContainer
+                              : null,
+                        );
+                      },
+                    ).toList(),
+                  ),
+                ],
+              ),
+            ),
+          );
+          return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         },
       ),
     );

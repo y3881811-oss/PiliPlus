@@ -34,6 +34,7 @@ class SeasonSeriesCard extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
+<<<<<<< HEAD
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               AspectRatio(
@@ -62,6 +63,27 @@ class SeasonSeriesCard extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 10),
+=======
+            spacing: 10,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: item.meta!.cover,
+                  ),
+                  PBadge(
+                    text:
+                        '${item.meta!.seasonId != null ? '合集' : '列表'}: ${item.meta!.total}',
+                    bottom: 6.0,
+                    right: 6.0,
+                  ),
+                ],
+              ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               content(context),
             ],
           ),

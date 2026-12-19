@@ -236,7 +236,10 @@ class ShutdownTimerService {
 
   void showScheduleExitDialog(
     BuildContext context, {
+<<<<<<< HEAD
     required bool isFullScreen,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     bool isLive = false,
   }) {
     const Set<int> scheduleTimeMinutes = {0, 15, 30, 45, 60};

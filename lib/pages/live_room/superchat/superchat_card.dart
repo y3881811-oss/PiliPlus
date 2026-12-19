@@ -42,10 +42,15 @@ class SuperChatCard extends StatefulWidget {
 class _SuperChatCardState extends State<SuperChatCard> {
   Timer? _timer;
   RxInt? _remains;
+<<<<<<< HEAD
+=======
+  late SuperChatItem item;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void initState() {
     super.initState();
+<<<<<<< HEAD
     if (!widget.persistentSC) {
       if (widget.item.expired) {
         _remove();
@@ -59,10 +64,39 @@ class _SuperChatCardState extends State<SuperChatCard> {
       } else {
         _remove();
       }
+=======
+    _init();
+  }
+
+  @override
+  void didUpdateWidget(SuperChatCard oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.item != oldWidget.item) {
+      _init();
+    }
+  }
+
+  void _init() {
+    item = widget.item;
+    if (widget.persistentSC) return;
+    _cancelTimer();
+    if (item.expired) {
+      _remove();
+      return;
+    }
+    final now = DateTime.now().millisecondsSinceEpoch ~/ 1000;
+    final offset = item.endTime - now;
+    if (offset > 0) {
+      _remains = offset.obs;
+      _startTimer();
+    } else {
+      _remove();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     }
   }
 
   void _remove() {
+<<<<<<< HEAD
     WidgetsBinding.instance.addPostFrameCallback((_) {
       Timer(const Duration(seconds: 1), _onRemove);
     });
@@ -72,6 +106,16 @@ class _SuperChatCardState extends State<SuperChatCard> {
     widget
       ..item.expired = true
       ..onRemove?.call();
+=======
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => Timer(const Duration(seconds: 1), _onRemove),
+    );
+  }
+
+  void _onRemove() {
+    item.expired = true;
+    widget.onRemove?.call();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   void _callback(_) {
@@ -153,7 +197,11 @@ class _SuperChatCardState extends State<SuperChatCard> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     return _build(item: widget.item, remains: _remains, showMenu: _showMenu);
+=======
+    return _build(item: item, remains: _remains, showMenu: _showMenu);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 }
 
@@ -232,7 +280,12 @@ Widget _build({
               ),
             ),
     ),
+<<<<<<< HEAD
     padding: const EdgeInsets.all(8),
+=======
+    height: _kTopHeight,
+    padding: const EdgeInsets.all(_kTopPadding),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     child: Row(
       spacing: 12,
       children: [
@@ -304,18 +357,35 @@ Widget _build({
   );
 }
 
+<<<<<<< HEAD
 Widget _avatar(String face, String? faceFrame) {
   const size = 45.0;
   final avatar = NetworkImgLayer(
     src: face,
     width: size,
     height: size,
+=======
+const _kAvatarSize = 45.0;
+const _kTopPadding = 8.0;
+const _kTopHeight = _kAvatarSize + 2 * _kTopPadding;
+
+Widget _avatar(String face, String? faceFrame) {
+  final avatar = NetworkImgLayer(
+    src: face,
+    width: _kAvatarSize,
+    height: _kAvatarSize,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     type: .avatar,
   );
   if (faceFrame != null && faceFrame.isNotEmpty) {
     const ratio = 1.16;
+<<<<<<< HEAD
     const pendantSize = size * ratio;
     const offset = ((1 - ratio) * size) / 2;
+=======
+    const pendantSize = _kAvatarSize * ratio;
+    const offset = ((1 - ratio) * _kAvatarSize) / 2;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Stack(
       clipBehavior: .none,
       alignment: .center,
@@ -328,7 +398,11 @@ Widget _avatar(String face, String? faceFrame) {
             width: pendantSize,
             height: pendantSize,
             src: faceFrame,
+<<<<<<< HEAD
             getPlaceHolder: () => const SizedBox.shrink(),
+=======
+            placeHolder: () => null,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         ),
       ],

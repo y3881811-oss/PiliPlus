@@ -17,6 +17,11 @@ class GlobalData {
 
   bool showMedal = Pref.showMedal;
 
+<<<<<<< HEAD
+=======
+  bool horizontalScreen = Pref.horizontalScreen;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   // 私有构造函数
   GlobalData._();
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/style.dart';
@@ -7,6 +8,14 @@ import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/vote.dart';
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+import 'package:PiliPlus/common/style.dart';
+import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
+import 'package:PiliPlus/models_new/article/article_view/ops.dart';
+import 'package:PiliPlus/pages/article/view.dart';
+import 'package:PiliPlus/pages/dynamics/widgets/vote.dart';
+import 'package:PiliPlus/utils/app_scheme.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:material_ui/material_ui.dart';
@@ -16,12 +25,18 @@ class ArticleOpus extends StatelessWidget {
     super.key,
     required this.reverse,
     required this._ops,
+<<<<<<< HEAD
     required this.maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   });
 
   final bool reverse;
   final List<ArticleOps>? _ops;
+<<<<<<< HEAD
   final double maxWidth;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   Widget build(BuildContext context) {
@@ -41,6 +56,7 @@ class ArticleOpus extends StatelessWidget {
             case Insert(:final card):
               if (card != null) {
                 if (card.url?.isNotEmpty == true) {
+<<<<<<< HEAD
                   double? width = card.width == null
                       ? null
                       : math.min(maxWidth, card.width!);
@@ -49,6 +65,9 @@ class ArticleOpus extends StatelessWidget {
                       : width * card.height! / card.width!;
                   width ??= maxWidth;
                   return GestureDetector(
+=======
+                  final child = GestureDetector(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     onTap: () {
                       switch (item.attributes?.clazz) {
                         case 'article-card card':
@@ -71,6 +90,7 @@ class ArticleOpus extends StatelessWidget {
                     child: ClipRRect(
                       borderRadius: Style.mdRadius,
                       child: CachedNetworkImage(
+<<<<<<< HEAD
                         width: width,
                         height: height,
                         gaplessPlayback: true,
@@ -80,6 +100,23 @@ class ArticleOpus extends StatelessWidget {
                       ),
                     ),
                   );
+=======
+                        gaplessPlayback: true,
+                        imageUrl: ImageUtils.thumbnailUrl(
+                          card.url,
+                          quality: 60,
+                        ),
+                      ),
+                    ),
+                  );
+                  if (card.width != null && card.height != null) {
+                    return AspectRatio(
+                      aspectRatio: card.width! / card.height!,
+                      child: child,
+                    );
+                  }
+                  return child;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 }
               }
           }

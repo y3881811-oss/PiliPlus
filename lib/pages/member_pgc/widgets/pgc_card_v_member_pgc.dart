@@ -28,6 +28,7 @@ class PgcCardVMemberPgc extends StatelessWidget {
           children: [
             AspectRatio(
               aspectRatio: Style.aspectRatio3x4,
+<<<<<<< HEAD
               child: LayoutBuilder(
                 builder: (context, boxConstraints) {
                   return NetworkImgLayer(
@@ -36,6 +37,11 @@ class PgcCardVMemberPgc extends StatelessWidget {
                     height: boxConstraints.maxHeight,
                   );
                 },
+=======
+              child: NetworkImgLayer.adaptive(
+                src: item.cover,
+                borderRadius: Style.mdRadius,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
             ),
             Padding(

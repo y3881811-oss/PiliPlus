@@ -71,7 +71,32 @@ class MemberCheeseItem extends StatelessWidget {
         ],
       );
     }
+<<<<<<< HEAD
     void onLongPress() => imageSaveDialog(title: item.title, cover: item.cover);
+=======
+
+    void onLongPress() => imageSaveDialog(title: item.title, cover: item.cover);
+
+    Widget cover = NetworkImgLayer(
+      width: 160,
+      height: 100,
+      src: item.cover,
+    );
+    if (item.marks?.isNotEmpty == true) {
+      cover = Stack(
+        clipBehavior: Clip.none,
+        children: [
+          cover,
+          PBadge(
+            right: 6,
+            top: 6,
+            text: item.marks!.join('|'),
+          ),
+        ],
+      );
+    }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Material(
       type: MaterialType.transparency,
       child: InkWell(
@@ -84,6 +109,7 @@ class MemberCheeseItem extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
+<<<<<<< HEAD
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               AspectRatio(
@@ -113,6 +139,12 @@ class MemberCheeseItem extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 10),
+=======
+            spacing: 10,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              cover,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               Expanded(child: child),
             ],
           ),

@@ -241,7 +241,11 @@ class PlayerFocus extends StatelessWidget {
           return true;
 
         case LogicalKeyboardKey.keyS:
+<<<<<<< HEAD
           if (hasPlayer && isFullScreen) {
+=======
+          if (hasPlayer && (isFullScreen || plPlayerController.isDesktopPip)) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             plPlayerController.takeScreenshot();
           }
           return true;

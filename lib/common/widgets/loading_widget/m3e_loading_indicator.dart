@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
  * This file is part of PiliPlus
  *
@@ -128,10 +129,24 @@ class _M3ELoadingIndicatorState extends State<M3ELoadingIndicator>
           size: widget.size,
         );
       },
+=======
+import 'package:material_ui/material_ui.dart';
+
+class M3ELoadingIndicator extends StatelessWidget {
+  const M3ELoadingIndicator({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return LoadingIndicator(
+      polygons: _indeterminatePolygons,
+      color: ColorScheme.of(context).secondaryFixedDim,
+      constraints: const BoxConstraints(minWidth: 60.0, minHeight: 60.0),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 }
 
+<<<<<<< HEAD
 class RawM3ELoadingIndicator extends LeafRenderObjectWidget {
   const RawM3ELoadingIndicator({
     super.key,
@@ -255,3 +270,15 @@ class RenderM3ELoadingIndicator extends RenderBox {
     context.canvas.drawPath(path, _paint);
   }
 }
+=======
+final List<RoundedPolygon> _indeterminatePolygons =
+    List<RoundedPolygon>.unmodifiable(<RoundedPolygon>[
+      MaterialShapes.cookie9Sided,
+      MaterialShapes.pentagon,
+      MaterialShapes.pill,
+      MaterialShapes.sunny,
+      MaterialShapes.cookie4Sided,
+      MaterialShapes.oval,
+      MaterialShapes.softBurst,
+    ]);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2

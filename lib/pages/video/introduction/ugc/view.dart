@@ -1,11 +1,23 @@
+<<<<<<< HEAD
+=======
+import 'dart:async' show StreamSubscription;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/animated_height.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/expandable.dart';
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
+=======
+import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
+import 'package:PiliPlus/common/widgets/expandable.dart';
+import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
@@ -28,6 +40,10 @@ import 'package:PiliPlus/pages/video/introduction/ugc/controller.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/action_item.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/page.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/season.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/video/introduction/ugc/widgets/ugc_intro_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/bili_colors.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
@@ -53,6 +69,7 @@ class UgcIntroPanel extends StatefulWidget {
   const UgcIntroPanel({
     super.key,
     required this.heroTag,
+<<<<<<< HEAD
     required this.showAiBottomSheet,
     required this.showEpisodes,
     required this.onShowMemberPage,
@@ -65,6 +82,19 @@ class UgcIntroPanel extends StatefulWidget {
   final ValueChanged<int?> onShowMemberPage;
   final bool isPortrait;
   final bool isHorizontal;
+=======
+    required this.isPortrait,
+    required this.showAiBottomSheet,
+    required this.showEpisodes,
+    required this.onShowMemberPage,
+  });
+
+  final String heroTag;
+  final bool isPortrait;
+  final Function showAiBottomSheet;
+  final ShowEpisodes showEpisodes;
+  final ValueChanged<int> onShowMemberPage;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   State<UgcIntroPanel> createState() => _UgcIntroPanelState();
@@ -72,9 +102,15 @@ class UgcIntroPanel extends StatefulWidget {
 
 class _UgcIntroPanelState extends State<UgcIntroPanel> {
   late ColorScheme colorScheme;
+<<<<<<< HEAD
   late final UgcIntroController introController;
   late final VideoDetailController videoDetailCtr =
       Get.find<VideoDetailController>(tag: widget.heroTag);
+=======
+  late final StreamSubscription _listener;
+  late final UgcIntroController introController;
+  late final videoDetailCtr = introController.videoDetailCtr;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void initState() {
@@ -83,6 +119,10 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
       UgcIntroController.new,
       tag: widget.heroTag,
     );
+<<<<<<< HEAD
+=======
+    _listener = introController.videoDetail.listen((_) => setState(() {}));
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
@@ -92,6 +132,7 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
   }
 
   @override
+<<<<<<< HEAD
   Widget build(BuildContext context) {
     final isPortrait = widget.isPortrait;
     final isHorizontal = !isPortrait && widget.isHorizontal;
@@ -209,6 +250,112 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
             ),
           );
         },
+=======
+  void dispose() {
+    _listener.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final isPortrait = widget.isPortrait;
+    final videoDetail = introController.videoDetail.value;
+    final isLoading = videoDetail.bvid == null;
+
+    final user = _buildOwnerInfo(isPortrait, videoDetail);
+
+    Widget stat = _buildInfo(videoDetail.stat, videoDetail.pubdate);
+    if (introController.enableAi) {
+      stat = Stack(clipBehavior: .none, children: [stat, _aiBtn]);
+    }
+
+    final body = GestureDetector(
+      onTap: isLoading
+          ? null
+          : () => {feedBack(), introController.expand.toggle()},
+      child: TranslucentColumn(
+        crossAxisAlignment: .start,
+        children: [
+          const SizedBox(height: 8),
+          _buildTitle(isLoading, !isPortrait, videoDetail),
+          const SizedBox(height: 8),
+          stat,
+          if (introController.showArgueMsg)
+            if (videoDetail.argueInfo?.argueMsg case final argueMsg?
+                when argueMsg.isNotEmpty) ...[
+              const SizedBox(height: 2),
+              _buildArgueInfo(argueMsg),
+            ],
+          if (!isPortrait && PlatformUtils.isDesktop)
+            ..._infos(videoDetail)
+          else
+            Obx(
+              () => AnimatedHeightWidgetExt(
+                expand: introController.expand.value,
+                duration: const Duration(milliseconds: 300),
+                child: TranslucentColumn(
+                  mainAxisSize: .min,
+                  crossAxisAlignment: .start,
+                  children: _infos(videoDetail),
+                ),
+              ),
+            ),
+          Obx(
+            () => introController.status.value
+                ? const SizedBox.shrink()
+                : Center(
+                    child: TextButton.icon(
+                      icon: const Icon(Icons.refresh),
+                      onPressed: () {
+                        introController
+                          ..status.value = true
+                          ..queryVideoIntro();
+                        if (videoDetailCtr.videoUrl.isNullOrEmpty &&
+                            !videoDetailCtr.isQuerying) {
+                          videoDetailCtr.queryVideoUrl();
+                        }
+                      },
+                      label: const Text("点此重新加载"),
+                    ),
+                  ),
+          ),
+        ],
+      ),
+    );
+
+    final actions = actionGrid(isLoading, videoDetail.stat);
+
+    Widget? season, part;
+    if (!isLoading &&
+        (isPortrait ||
+            !videoDetailCtr.plPlayerController.horizontalSeasonPanel)) {
+      if (videoDetail.hasSeason) {
+        season = SeasonPanel(
+          showEpisodes: widget.showEpisodes,
+          ugcIntroController: introController,
+        );
+      }
+      if (videoDetail.hasParts) {
+        part = PagePanel(
+          ugcIntroController: introController,
+          bvid: introController.bvid,
+          showEpisodes: widget.showEpisodes,
+        );
+      }
+    }
+
+    return SliverPadding(
+      padding: const .fromLTRB(Style.safeSpace, 10, Style.safeSpace, 0),
+      sliver: SliverUgcIntro(
+        child: UgcIntroLayout(
+          isPortrait: isPortrait,
+          user: user,
+          body: body,
+          actions: actions,
+          season: season,
+          part: part,
+        ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ),
     );
   }
@@ -466,12 +613,16 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
     );
   }
 
+<<<<<<< HEAD
   Widget actionGrid(
     BuildContext context,
     bool isLoading,
     UgcIntroController introController,
     VideoStat? stat,
   ) {
+=======
+  Widget actionGrid(bool isLoading, VideoStat? stat) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return SizedBox(
       height: 48,
       child: Row(
@@ -711,6 +862,7 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
   }
 
   Widget _buildOwnerInfo(
+<<<<<<< HEAD
     bool isLoading,
     bool isPortrait,
     bool isHorizontal,
@@ -766,6 +918,45 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
             ),
           ),
         ],
+=======
+    bool isPortrait,
+    VideoDetailData videoDetail,
+  ) {
+    final mid = videoDetail.owner?.mid;
+    if (videoDetail.staff case final staff? when staff.isNotEmpty) {
+      return SingleChildScrollView(
+        scrollDirection: .horizontal,
+        hitTestBehavior: .translucent,
+        physics: ReloadScrollPhysics(controller: introController),
+        child: Row(
+          spacing: 25,
+          children: staff.map((e) => _buildStaff(isPortrait, mid, e)).toList(),
+        ),
+      );
+    }
+    return Row(
+      children: [
+        Expanded(
+          child: Align(
+            alignment: .centerLeft,
+            child: _buildAvatar(
+              () {
+                if (mid != null) {
+                  feedBack();
+                  if (!isPortrait && introController.horizontalMemberPage) {
+                    widget.onShowMemberPage(mid);
+                  } else {
+                    Get.toNamed(
+                      '/member?mid=$mid&from_view_aid=${videoDetailCtr.aid}',
+                    );
+                  }
+                }
+              },
+            ),
+          ),
+        ),
+        followButton(context),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ],
     );
   }
@@ -784,7 +975,11 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
         if (item.mid == ownerMid &&
             !isPortrait &&
             introController.horizontalMemberPage) {
+<<<<<<< HEAD
           widget.onShowMemberPage(ownerMid);
+=======
+          widget.onShowMemberPage(ownerMid!);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         } else {
           onTap();
         }
@@ -803,8 +998,12 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
                 src: item.face,
                 width: 35,
                 height: 35,
+<<<<<<< HEAD
                 fadeInDuration: Duration.zero,
                 fadeOutDuration: Duration.zero,
+=======
+                fadeInDuration: .zero,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               if (item.official?.type case final type? when type != -1)
                 Positioned(

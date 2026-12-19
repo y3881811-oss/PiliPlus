@@ -23,8 +23,13 @@ android {
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
+<<<<<<< HEAD
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+=======
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     }
 
     defaultConfig {
@@ -93,7 +98,11 @@ android {
 
 kotlin {
     compilerOptions {
+<<<<<<< HEAD
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+=======
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     }
 }
 

@@ -65,7 +65,11 @@ class _ReplySearchPageState extends State<ReplySearchPage> {
           onSubmitted: (value) => _controller.submit(),
         ),
       ),
+<<<<<<< HEAD
       body: ViewSafeArea(
+=======
+      body: ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: Column(
           children: [
             TabBar(

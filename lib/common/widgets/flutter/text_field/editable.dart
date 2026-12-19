@@ -18,11 +18,42 @@ import 'dart:ui'
         TextBox;
 
 import 'package:PiliPlus/common/widgets/flutter/text_field/controller.dart';
+<<<<<<< HEAD
 import 'package:characters/characters.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart' hide RenderEditable;
 import 'package:flutter/services.dart';
+=======
+import 'package:characters/characters.dart' show StringCharacters;
+import 'package:flutter/foundation.dart'
+    show
+        ValueListenable,
+        ValueNotifier,
+        ChangeNotifier,
+        defaultTargetPlatform,
+        TargetPlatform,
+        UniqueKey,
+        clampDouble,
+        protected,
+        visibleForTesting;
+import 'package:flutter/gestures.dart'
+    show
+        TapGestureRecognizer,
+        DoubleTapGestureRecognizer,
+        LongPressGestureRecognizer,
+        GestureLongPressCallback,
+        HitTestTarget,
+        TapDownDetails;
+import 'package:flutter/rendering.dart' hide RenderEditable;
+import 'package:flutter/services.dart'
+    show
+        TextLayoutMetrics,
+        TextSelectionDelegate,
+        TextEditingValue,
+        SelectionChangedCause,
+        FloatingCursorDragState;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 const double _kCaretGap = 1.0; // pixels
 const double _kCaretHeightOffset = 2.0; // pixels
@@ -254,7 +285,11 @@ class RenderEditable extends RenderBox
   /// the number of lines. By default, it is 1, meaning this is a single-line
   /// text field. If it is not null, it must be greater than zero.
   ///
+<<<<<<< HEAD
   /// Use [ViewportOffset.zero] for the [offset] if there is no need for
+=======
+  /// Use [ViewportOffset.zero] for the [_offset] if there is no need for
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   /// scrolling.
   RenderEditable({
     InlineSpan? text,
@@ -264,8 +299,13 @@ class RenderEditable extends RenderBox
     Color? backgroundCursorColor,
     ValueNotifier<bool>? showCursor,
     bool? hasFocus,
+<<<<<<< HEAD
     required LayerLink startHandleLayerLink,
     required LayerLink endHandleLayerLink,
+=======
+    required this._startHandleLayerLink,
+    required this._endHandleLayerLink,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     int? maxLines = 1,
     int? minLines,
     bool expands = false,
@@ -279,6 +319,7 @@ class RenderEditable extends RenderBox
     double textScaleFactor = 1.0,
     TextScaler textScaler = TextScaler.noScaling,
     TextSelection? selection,
+<<<<<<< HEAD
     required ViewportOffset offset,
     this.ignorePointer = false,
     bool readOnly = false,
@@ -287,12 +328,23 @@ class RenderEditable extends RenderBox
     TextWidthBasis textWidthBasis = TextWidthBasis.parent,
     String obscuringCharacter = '•',
     bool obscureText = false,
+=======
+    required this._offset,
+    this.ignorePointer = false,
+    this._readOnly = false,
+    this._forceLine = true,
+    TextHeightBehavior? textHeightBehavior,
+    TextWidthBasis textWidthBasis = TextWidthBasis.parent,
+    String obscuringCharacter = '•',
+    this._obscureText = false,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     Locale? locale,
     double cursorWidth = 1.0,
     double? cursorHeight,
     Radius? cursorRadius,
     bool paintCursorAboveText = false,
     Offset cursorOffset = Offset.zero,
+<<<<<<< HEAD
     double devicePixelRatio = 1.0,
     ui.BoxHeightStyle selectionHeightStyle = ui.BoxHeightStyle.max,
     ui.BoxWidthStyle selectionWidthStyle = ui.BoxWidthStyle.tight,
@@ -301,6 +353,16 @@ class RenderEditable extends RenderBox
     TextRange? promptRectRange,
     Color? promptRectColor,
     Clip clipBehavior = Clip.hardEdge,
+=======
+    this._devicePixelRatio = 1.0,
+    ui.BoxHeightStyle selectionHeightStyle = ui.BoxHeightStyle.tight,
+    ui.BoxWidthStyle selectionWidthStyle = ui.BoxWidthStyle.tight,
+    this._enableInteractiveSelection,
+    this.floatingCursorAddedMargin = const EdgeInsets.fromLTRB(4, 4, 4, 5),
+    TextRange? promptRectRange,
+    Color? promptRectColor,
+    this._clipBehavior = Clip.hardEdge,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required this.textSelectionDelegate,
     RenderEditablePainter? painter,
     RenderEditablePainter? foregroundPainter,
@@ -341,6 +403,7 @@ class RenderEditable extends RenderBox
        _minLines = minLines,
        _expands = expands,
        _selection = selection,
+<<<<<<< HEAD
        _offset = offset,
        _cursorWidth = cursorWidth,
        _cursorHeight = cursorHeight,
@@ -354,6 +417,12 @@ class RenderEditable extends RenderBox
        _readOnly = readOnly,
        _forceLine = forceLine,
        _clipBehavior = clipBehavior,
+=======
+       _cursorWidth = cursorWidth,
+       _cursorHeight = cursorHeight,
+       _paintCursorOnTop = paintCursorAboveText,
+       _obscuringCharacter = obscuringCharacter,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
        _hasFocus = hasFocus ?? false,
        _disposeShowCursor = showCursor == null {
     assert(!_showCursor.value || cursorColor != null);
@@ -593,6 +662,11 @@ class RenderEditable extends RenderBox
 
   /// Controls how wide the selection highlight boxes are computed to be.
   ///
+<<<<<<< HEAD
+=======
+  /// Defaults to [ui.BoxWidthStyle.tight].
+  ///
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   /// See [ui.BoxWidthStyle] for details on available styles.
   ui.BoxWidthStyle get selectionWidthStyle =>
       _selectionPainter.selectionWidthStyle;
@@ -2979,9 +3053,13 @@ class RenderEditable extends RenderBox
 }
 
 class _RenderEditableCustomPaint extends RenderBox {
+<<<<<<< HEAD
   _RenderEditableCustomPaint({RenderEditablePainter? painter})
     : _painter = painter,
       super();
+=======
+  _RenderEditableCustomPaint({this._painter}) : super();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   RenderEditable? get parent => super.parent as RenderEditable?;
@@ -3092,9 +3170,13 @@ abstract class RenderEditablePainter extends ChangeNotifier {
 }
 
 class _TextHighlightPainter extends RenderEditablePainter {
+<<<<<<< HEAD
   _TextHighlightPainter({TextRange? highlightedRange, Color? highlightColor})
     : _highlightedRange = highlightedRange,
       _highlightColor = highlightColor;
+=======
+  _TextHighlightPainter() : _highlightColor = null, _highlightedRange = null;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   final Paint highlightPaint = Paint();
 

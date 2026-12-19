@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/assets.dart';
@@ -8,15 +9,34 @@ import 'package:PiliPlus/common/widgets/image/cached_network_svg_image.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
+=======
+import 'package:PiliPlus/common/assets.dart';
+import 'package:PiliPlus/common/widgets/badge.dart';
+import 'package:PiliPlus/common/widgets/button/style.dart';
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
+import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
+import 'package:PiliPlus/common/widgets/image/cached_network_svg_image.dart';
+import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPlus/common/widgets/image/opus_image_layout.dart';
+import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart';
+import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
+import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/models/dynamics/article_content_model.dart'
     show ArticleContentModel, Rich, Style, Word, Node;
 import 'package:PiliPlus/models/dynamics/result.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/vote.dart';
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+import 'package:PiliPlus/pages/article/widgets/dyn_blocked_layout.dart';
+import 'package:PiliPlus/pages/dynamics/widgets/vote.dart';
+import 'package:PiliPlus/utils/app_scheme.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
@@ -38,7 +58,10 @@ import 'package:re_highlight/styles/github.dart';
 class OpusContent extends StatelessWidget {
   final List<ArticleContentModel> opus;
   final ValueGetter<List<SourceModel>> images;
+<<<<<<< HEAD
   final double maxWidth;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   final String opusId;
   final bool reverse;
 
@@ -46,7 +69,10 @@ class OpusContent extends StatelessWidget {
     super.key,
     required this.opus,
     required this.images,
+<<<<<<< HEAD
     required this.maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required this.opusId,
     required this.reverse,
   });
@@ -105,6 +131,18 @@ class OpusContent extends StatelessWidget {
                     size: iconSize,
                   ),
                 );
+<<<<<<< HEAD
+=======
+              case 'RICH_TEXT_NODE_TYPE_OPUS':
+                icon = WidgetSpan(
+                  alignment: .middle,
+                  child: Icon(
+                    Icons.article_outlined,
+                    color: color,
+                    size: iconSize,
+                  ),
+                );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               case 'RICH_TEXT_NODE_TYPE_VOTE':
                 icon = WidgetSpan(
                   alignment: .middle,
@@ -182,7 +220,12 @@ class OpusContent extends StatelessWidget {
               style: _getStyle(rich.style, color: color),
               children: [
                 ?icon,
+<<<<<<< HEAD
                 if (isRich) const TextSpan(text: ' '),
+=======
+                if (isRich)
+                  const TextSpan(text: ' ', style: TextStyle(height: 1)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 TextSpan(
                   text: '${rich.text}',
                   recognizer: NoDeadlineTapGestureRecognizer()
@@ -228,8 +271,26 @@ class OpusContent extends StatelessWidget {
           ),
         );
       default:
+<<<<<<< HEAD
         return _getSpan(
           item.word,
+=======
+        if (item.link case final link?) {
+          return TextSpan(
+            text: link.showText,
+            style: _getStyle(
+              link.style,
+              color: colorScheme.primary,
+              fontSize: link.effectiveFontSize,
+            ),
+            recognizer: NoDeadlineTapGestureRecognizer()
+              ..onTap = () => PiliScheme.routePushFromUrl(link.link!),
+          );
+        }
+        return _getSpan(
+          item.word,
+          brightness: colorScheme.brightness,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           surfaceLuminance: surfaceLuminance,
           defaultColor: isQuote ? colorScheme.onSurfaceVariant : null,
         );
@@ -254,10 +315,18 @@ class OpusContent extends StatelessWidget {
   static TextSpan _getSpan(
     Word? word, {
     Color? defaultColor,
+<<<<<<< HEAD
     required ValueGetter<double> surfaceLuminance,
   }) {
     Color? color;
     if (word?.color case final c?) {
+=======
+    required Brightness brightness,
+    required ValueGetter<double> surfaceLuminance,
+  }) {
+    Color? color;
+    if (word?.adaptiveColor(brightness) case final c?) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       final tmpColor = Color(c);
       double max = tmpColor.computeLuminance();
       double min = surfaceLuminance();
@@ -360,6 +429,7 @@ class OpusContent extends StatelessWidget {
               final pics = element.pic!.pics!;
               if (pics.length == 1) {
                 final pic = pics.first;
+<<<<<<< HEAD
                 double? width = pic.width == null
                     ? null
                     : math.min(maxWidth, pic.width!);
@@ -373,6 +443,11 @@ class OpusContent extends StatelessWidget {
                   gaplessPlayback: true,
                   memCacheWidth: width.cacheSize(context),
                   imageUrl: ImageUtils.thumbnailUrl(pic.url!, 60),
+=======
+                Widget child = CachedNetworkImage(
+                  gaplessPlayback: true,
+                  imageUrl: ImageUtils.thumbnailUrl(pic.url!, quality: 60),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   fadeInDuration: const Duration(milliseconds: 120),
                   fadeOutDuration: const Duration(milliseconds: 120),
                   placeholder: (_, _) => Image.asset(Assets.loading),
@@ -383,8 +458,21 @@ class OpusContent extends StatelessWidget {
                     child: child,
                   );
                 }
+<<<<<<< HEAD
                 final images = this.images();
                 return GestureDetector(
+=======
+                if (pic.width != null && pic.height != null) {
+                  child = OpusImageLayout(
+                    width: pic.width!,
+                    height: pic.height!,
+                    child: child,
+                  );
+                }
+                final images = this.images();
+                child = GestureDetector(
+                  behavior: .translucent,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   onTap: () => PageUtils.imageView(
                     imgList: images,
                     initialPage: images.indexWhere((e) => e.url == pic.url),
@@ -393,6 +481,25 @@ class OpusContent extends StatelessWidget {
                   ),
                   child: child,
                 );
+<<<<<<< HEAD
+=======
+                if (pic.comment != null) {
+                  child = Column(
+                    spacing: 6,
+                    mainAxisSize: .min,
+                    crossAxisAlignment: .stretch,
+                    children: [
+                      child,
+                      Text(
+                        pic.comment!,
+                        textAlign: .center,
+                        style: TextStyle(color: colorScheme.outline),
+                      ),
+                    ],
+                  );
+                }
+                return child;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               } else {
                 return ImageGridView(
                   picArr: pics
@@ -412,11 +519,17 @@ class OpusContent extends StatelessWidget {
                 return CachedNetworkImage(
                   fit: .contain,
                   height: height,
+<<<<<<< HEAD
                   width: maxWidth,
                   gaplessPlayback: true,
                   memCacheWidth: maxWidth.cacheSize(context),
                   imageUrl: ImageUtils.thumbnailUrl(pic.url!),
                   placeholder: (_, _) => const SizedBox.shrink(),
+=======
+                  isCacheWidth: height != null,
+                  gaplessPlayback: true,
+                  imageUrl: ImageUtils.thumbnailUrl(pic.url!),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 );
               } else {
                 return const Divider();
@@ -466,6 +579,10 @@ class OpusContent extends StatelessWidget {
                           if (item.word != null) {
                             return _getSpan(
                               item.word,
+<<<<<<< HEAD
+=======
+                              brightness: colorScheme.brightness,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                               surfaceLuminance: getSurfaceLuminance,
                             );
                           }
@@ -919,6 +1036,7 @@ class OpusContent extends StatelessWidget {
                                 overflow: .ellipsis,
                               ),
                             ),
+<<<<<<< HEAD
                             if (info.content?.isNotEmpty ?? false)
                               Text(
                                 info.content!,
@@ -929,6 +1047,18 @@ class OpusContent extends StatelessWidget {
                                   color: colorScheme.outline,
                                 ),
                               ),
+=======
+                            // if (info.content?.isNotEmpty ?? false)
+                            //   Text(
+                            //     info.content!,
+                            //     maxLines: 1,
+                            //     overflow: .ellipsis,
+                            //     style: TextStyle(
+                            //       fontSize: 13,
+                            //       color: colorScheme.outline,
+                            //     ),
+                            //   ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                             Text.rich(
                               TextSpan(
                                 children:
@@ -945,7 +1075,14 @@ class OpusContent extends StatelessWidget {
                                             TextSpan(text: info.reply!),
                                         ]
                                         .expand((e) sync* {
+<<<<<<< HEAD
                                           yield const TextSpan(text: ' ');
+=======
+                                          yield const TextSpan(
+                                            text: ' ',
+                                            style: TextStyle(height: 1),
+                                          );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                                           yield e;
                                         })
                                         .skip(1)
@@ -1219,6 +1356,10 @@ class OpusContent extends StatelessWidget {
                         .map<TextSpan>(
                           (item) => _getSpan(
                             item.word,
+<<<<<<< HEAD
+=======
+                            brightness: colorScheme.brightness,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                             surfaceLuminance: getSurfaceLuminance,
                           ),
                         )
@@ -1257,6 +1398,7 @@ Widget moduleBlockedItem(
 ) {
   late final isDarkMode = colorScheme.isDark;
 
+<<<<<<< HEAD
   BoxDecoration? bgImg(double width) {
     return moduleBlocked.bgImg == null
         ? null
@@ -1418,6 +1560,88 @@ Widget moduleBlockedItem(
         ),
       );
     },
+=======
+  final isType1 = moduleBlocked.blockedType == 1;
+  final bgImg = moduleBlocked.bgImg;
+  final icon = moduleBlocked.icon;
+  final button = moduleBlocked.button;
+  final title = moduleBlocked.title;
+  final hintMessage = moduleBlocked.hintMessage;
+  return DynBlockedLayout(
+    blockedType: moduleBlocked.blockedType,
+    backgroundColor: isDarkMode
+        ? colorScheme.surfaceContainerHighest
+        : colorScheme.surfaceContainerHigh,
+    background: bgImg == null
+        ? null
+        : CachedNetworkImage(
+            fit: .fill,
+            imageUrl: ImageUtils.thumbnailUrl(bgImg.imgDay),
+          ),
+    icon: icon == null
+        ? null
+        : CachedNetworkImage(
+            fit: .contain,
+            gaplessPlayback: true,
+            imageUrl: ImageUtils.thumbnailUrl(
+              isDarkMode ? icon.imgDark : icon.imgDay,
+            ),
+          ),
+    title: !isType1 && title != null ? Text(title) : null,
+    subtitle: hintMessage == null
+        ? null
+        : Text(
+            hintMessage,
+            textAlign: isType1 ? .center : null,
+            style: TextStyle(
+              fontSize: isType1 ? null : 13,
+              color: colorScheme.outline,
+            ),
+          ),
+    button: button == null
+        ? null
+        : FilledButton.tonal(
+            style: ButtonStyle(
+              tapTargetSize: .shrinkWrap,
+              visualDensity: isType1
+                  ? const VisualDensity(vertical: -2.5)
+                  : const VisualDensity(vertical: -3, horizontal: -4),
+              shape: isType1
+                  ? null
+                  : const WidgetStatePropertyAll(
+                      RoundedRectangleBorder(
+                        borderRadius: .all(.circular(6)),
+                      ),
+                    ),
+              padding: isType1
+                  ? null
+                  : const WidgetStatePropertyAll(.symmetric(horizontal: 10)),
+              overlayColor: overlayColor(Colors.white),
+              foregroundColor: const WidgetStatePropertyAll(Colors.white),
+              backgroundColor: WidgetStatePropertyAll(colorScheme.btnColor),
+            ),
+            onPressed: () {
+              final jumpUrl = button.jumpUrl;
+              if (jumpUrl != null && jumpUrl.isNotEmpty) {
+                PiliScheme.routePushFromUrl(jumpUrl);
+              }
+            },
+            child: Row(
+              mainAxisSize: .min,
+              children: [
+                if (button.icon?.isNotEmpty == true)
+                  CachedNetworkImage(
+                    height: 16,
+                    isCacheWidth: false,
+                    gaplessPlayback: true,
+                    color: Colors.white,
+                    imageUrl: ImageUtils.safeThumbnailUrl(button.icon),
+                  ),
+                Text(button.text ?? ''),
+              ],
+            ),
+          ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   );
 }
 

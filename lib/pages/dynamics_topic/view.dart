@@ -1,16 +1,30 @@
 import 'package:PiliPlus/common/assets.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/dynamic_sliver_app_bar.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
+=======
+import 'package:PiliPlus/common/widgets/button/style.dart';
+import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/dynamic_sliver_app_bar.dart';
+import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_pinned_header.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+import 'package:PiliPlus/http/constants.dart';
+import 'package:PiliPlus/http/loading_state.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_feed/fold_card_item.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_feed/item.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_top/top_details.dart';
@@ -18,7 +32,11 @@ import 'package:PiliPlus/pages/common/fab_mixin.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/dynamic_panel.dart';
 import 'package:PiliPlus/pages/dynamics_create/view.dart';
 import 'package:PiliPlus/pages/dynamics_topic/controller.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/global_data.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
@@ -33,6 +51,10 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
 import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import 'package:material_ui/material_ui.dart';
+<<<<<<< HEAD
+=======
+import 'package:piliplus_share/resize_image/image.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class DynTopicPage extends StatefulWidget {
   const DynTopicPage({super.key});
@@ -43,7 +65,10 @@ class DynTopicPage extends StatefulWidget {
 
 class _DynTopicPageState extends State<DynTopicPage>
     with DynMixin, SingleTickerProviderStateMixin, BaseFabMixin, FabMixin {
+<<<<<<< HEAD
   late EdgeInsets padding;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late ColorScheme colorScheme;
   final DynTopicController _controller = Get.put(
     DynTopicController(),
@@ -54,7 +79,10 @@ class _DynTopicPageState extends State<DynTopicPage>
   void didChangeDependencies() {
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
@@ -67,6 +95,7 @@ class _DynTopicPageState extends State<DynTopicPage>
             controller: _controller.scrollController,
             physics: const AlwaysScrollableScrollPhysics(),
             slivers: [
+<<<<<<< HEAD
               Obx(
                 () => _buildAppBar(
                   colorScheme,
@@ -74,17 +103,28 @@ class _DynTopicPageState extends State<DynTopicPage>
                   _controller.topState.value,
                 ),
               ),
+=======
+              Obx(() => _buildAppBar(_controller.topState.value)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               Obx(() {
                 final allSortBy = _controller.topicSortByConf.value?.allSortBy;
                 if (allSortBy != null && allSortBy.isNotEmpty) {
                   return SliverPinnedHeader(
                     backgroundColor: colorScheme.surface,
+<<<<<<< HEAD
                     child: Padding(
                       padding: EdgeInsets.only(
                         left: 12 + padding.left,
                         top: 6,
                         bottom: 6,
                       ),
+=======
+                    child: ViewSafeArea.only(
+                      left: true,
+                      minLeft: 12,
+                      minTop: 6,
+                      minBottom: 6,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       child: Builder(
                         builder: (context) {
                           return ToggleButtons(
@@ -94,11 +134,19 @@ class _DynTopicPageState extends State<DynTopicPage>
                               minWidth: 54,
                               minHeight: 24,
                             ),
+<<<<<<< HEAD
                             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                             borderRadius: const .all(.circular(25)),
                             onPressed: (index) {
                               _controller.onSort(allSortBy[index].sortBy!);
                               (context as Element).markNeedsBuild();
+=======
+                            tapTargetSize: .shrinkWrap,
+                            borderRadius: const .all(.circular(25)),
+                            onPressed: (index) {
+                              _controller.onSort(allSortBy[index].sortBy!);
+                              context.refresh();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                             },
                             isSelected: allSortBy
                                 .map((e) => e.sortBy == _controller.sortBy)
@@ -126,12 +174,16 @@ class _DynTopicPageState extends State<DynTopicPage>
                 }
                 return const SliverToBoxAdapter();
               }),
+<<<<<<< HEAD
               SliverPadding(
                 padding: EdgeInsets.only(
                   left: padding.left,
                   right: padding.right,
                   bottom: padding.bottom + 100,
                 ),
+=======
+              ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 sliver: buildPage(
                   Obx(() => _buildBody(_controller.loadingState.value)),
                 ),
@@ -142,11 +194,17 @@ class _DynTopicPageState extends State<DynTopicPage>
       ),
       fab: SlideTransition(
         position: fabAnimation,
+<<<<<<< HEAD
         child: Padding(
           padding: .only(
             right: kFloatingActionButtonMargin + padding.right,
             bottom: kFloatingActionButtonMargin + padding.bottom,
           ),
+=======
+        child: ViewSafeArea.fab(
+          minRight: kFloatingActionButtonMargin,
+          minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           child: FloatingActionButton.extended(
             onPressed: () {
               if (_controller.isLogin) {
@@ -169,6 +227,7 @@ class _DynTopicPageState extends State<DynTopicPage>
     );
   }
 
+<<<<<<< HEAD
   Widget _buildAppBar(
     ColorScheme colorScheme,
     EdgeInsets padding,
@@ -311,6 +370,189 @@ class _DynTopicPageState extends State<DynTopicPage>
               const SizedBox(height: 6),
             ],
           ),
+=======
+  Widget _buildAppBar(LoadingState<TopDetails?> topState) {
+    return switch (topState) {
+      Loading() => const SliverAppBar(),
+      Success(:final response) when response != null => DynamicSliverAppBar.medium(
+        onPerformLayout: (value, padding) =>
+            _controller.appbarOffset = value.height - kToolbarHeight - padding,
+        title: IgnorePointer(child: Text(response.topicItem!.name)),
+        flexibleSpace: Stack(
+          clipBehavior: .none,
+          children: [
+            Positioned.fill(
+              child: ResizedImage.asset(
+                fit: .cover,
+                Assets.topicHeader,
+                filterQuality: .low,
+                gaplessPlayback: true,
+              ),
+            ),
+            ViewSafeArea.horizontal(
+              minLeft: 12,
+              minRight: 12,
+              top: true,
+              child: Column(
+                crossAxisAlignment: .start,
+                children: [
+                  Container(
+                    height: kToolbarHeight,
+                    alignment: .centerLeft,
+                    margin: const .only(left: 45, right: 78),
+                    child: GestureDetector(
+                      behavior: .opaque,
+                      onTap: () => Get.toNamed(
+                        '/member?mid=${response.topicCreator!.uid}',
+                      ),
+                      child: Row(
+                        spacing: 10,
+                        mainAxisSize: .min,
+                        children: [
+                          NetworkImgLayer(
+                            width: 28,
+                            height: 28,
+                            src: response.topicCreator!.face!,
+                            type: .avatar,
+                          ),
+                          Flexible(
+                            child: Text(
+                              response.topicCreator!.name!,
+                              maxLines: 1,
+                              overflow: .ellipsis,
+                            ),
+                          ),
+                          Text(
+                            ' 发起',
+                            style: TextStyle(color: colorScheme.outline),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  Text(
+                    response.topicItem!.name,
+                    style: const TextStyle(
+                      fontSize: 16,
+                      fontWeight: .bold,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  SelectionText(
+                    response.topicItem!.description!,
+                    style: TextStyle(color: colorScheme.onSurfaceVariant),
+                  ),
+                  const SizedBox(height: 10),
+                  Row(
+                    children: [
+                      Text(
+                        '${NumUtils.numFormat(response.topicItem!.view)}浏览 · ${NumUtils.numFormat(response.topicItem!.discuss)}讨论',
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: colorScheme.outline,
+                        ),
+                      ),
+                      const Spacer(),
+                      Obx(() {
+                        final isLike = _controller.isLike.value;
+                        WidgetStateProperty<Color>? overlayColor_;
+                        WidgetStateProperty<Color>? foregroundColor;
+                        if (!isLike) {
+                          overlayColor_ = overlayColor(
+                            colorScheme.onSurfaceVariant,
+                          );
+                          foregroundColor = WidgetStatePropertyAll(
+                            colorScheme.onSurfaceVariant,
+                          );
+                        }
+                        return OutlinedButton.icon(
+                          style: ButtonStyle(
+                            tapTargetSize: .shrinkWrap,
+                            visualDensity: const .new(
+                              horizontal: -4,
+                              vertical: -4,
+                            ),
+                            side: WidgetStatePropertyAll(
+                              BorderSide(
+                                width: 1,
+                                color: colorScheme.outline.withValues(
+                                  alpha: 0.2,
+                                ),
+                              ),
+                            ),
+                            overlayColor: overlayColor_,
+                            foregroundColor: foregroundColor,
+                            padding: const WidgetStatePropertyAll(
+                              .symmetric(horizontal: 10),
+                            ),
+                          ),
+                          onPressed: _controller.onLike,
+                          icon: _controller.isLike.value
+                              ? const Icon(
+                                  FontAwesomeIcons.solidThumbsUp,
+                                  size: 13,
+                                )
+                              : const Icon(FontAwesomeIcons.thumbsUp, size: 13),
+                          label: Text(
+                            NumUtils.numFormat(response.topicItem!.like),
+                            style: const TextStyle(fontSize: 13),
+                            textScaler: TextScaler.noScaling,
+                          ),
+                        );
+                      }),
+                      const SizedBox(width: 10),
+                      Obx(() {
+                        final isFav = _controller.isFav.value;
+                        WidgetStateProperty<Color>? overlayColor_;
+                        WidgetStateProperty<Color>? foregroundColor;
+                        if (!isFav) {
+                          overlayColor_ = overlayColor(
+                            colorScheme.onSurfaceVariant,
+                          );
+                          foregroundColor = WidgetStatePropertyAll(
+                            colorScheme.onSurfaceVariant,
+                          );
+                        }
+                        return OutlinedButton.icon(
+                          style: ButtonStyle(
+                            tapTargetSize: .shrinkWrap,
+                            visualDensity: const .new(
+                              horizontal: -4,
+                              vertical: -4,
+                            ),
+                            side: WidgetStatePropertyAll(
+                              BorderSide(
+                                width: 1,
+                                color: colorScheme.outline.withValues(
+                                  alpha: 0.2,
+                                ),
+                              ),
+                            ),
+                            overlayColor: overlayColor_,
+                            foregroundColor: foregroundColor,
+                            padding: const WidgetStatePropertyAll(
+                              .symmetric(horizontal: 10),
+                            ),
+                          ),
+                          onPressed: _controller.onFav,
+                          icon: _controller.isFav.value
+                              ? const Icon(FontAwesomeIcons.solidStar, size: 13)
+                              : const Icon(FontAwesomeIcons.star, size: 13),
+                          label: Text(
+                            NumUtils.numFormat(response.topicItem!.fav),
+                            style: const TextStyle(fontSize: 13),
+                            textScaler: TextScaler.noScaling,
+                          ),
+                        );
+                      }),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                ],
+              ),
+            ),
+          ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
         actions: [
           IconButton(
@@ -321,6 +563,7 @@ class _DynTopicPageState extends State<DynTopicPage>
             icon: const Icon(MdiIcons.share),
           ),
           PopupMenuButton(
+<<<<<<< HEAD
             itemBuilder: (context) {
               return [
                 PopupMenuItem(
@@ -343,6 +586,28 @@ class _DynTopicPageState extends State<DynTopicPage>
                 ),
               ];
             },
+=======
+            itemBuilder: (context) => [
+              PopupMenuItem(
+                onTap: _controller.onFav,
+                child: Text(
+                  '${_controller.isFav.value ? '取消' : ''}收藏',
+                ),
+              ),
+              PopupMenuItem(
+                child: const Text('举报'),
+                onTap: () {
+                  if (!_controller.isLogin) {
+                    SmartDialog.showToast('账号未登录');
+                    return;
+                  }
+                  PageUtils.inAppWebview(
+                    '${HttpString.baseUrl}/h5/topic-active/topic-report?topic_id=${_controller.topicId}&topic_name=${_controller.topicName}&${ThemeUtils.themeUrl(colorScheme.isDark)}',
+                  );
+                },
+              ),
+            ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
           const SizedBox(width: 4),
         ],

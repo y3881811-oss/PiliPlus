@@ -2,9 +2,16 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+import 'package:PiliPlus/http/constants.dart';
+import 'package:PiliPlus/http/loading_state.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models_new/article/article_list/article.dart';
 import 'package:PiliPlus/models_new/article/article_list/list.dart';
 import 'package:PiliPlus/pages/article_list/controller.dart';
@@ -31,32 +38,45 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
   );
 
   bool _reverse = false;
+<<<<<<< HEAD
   late EdgeInsets padding;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late ColorScheme colorScheme;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
   Widget build(BuildContext context) {
     return Material(
+<<<<<<< HEAD
       color: colorScheme.surface,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       child: refreshIndicator(
         onRefresh: _controller.onRefresh,
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
             Obx(() => _buildHeader(_controller.list.value)),
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
                 left: padding.left,
                 right: padding.right,
                 bottom: padding.bottom + 100,
               ),
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(
                 () => _buildBody(_controller.loadingState.value),
               ),
@@ -68,11 +88,20 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
   }
 
   @override
+<<<<<<< HEAD
   Widget get gridSkeleton => SliverPadding(
     padding: EdgeInsets.only(
       top: padding.top + kToolbarHeight + 120,
     ),
     sliver: super.gridSkeleton,
+=======
+  Widget get gridSkeleton => SliverSafeArea(
+    top: true,
+    sliver: SliverPadding(
+      padding: const .only(top: kToolbarHeight + 120),
+      sliver: super.gridSkeleton,
+    ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   );
 
   Widget _buildBody(LoadingState<List<ArticleListItemModel>?> loadingState) {
@@ -99,16 +128,24 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
     if (item == null) {
       return const SliverToBoxAdapter();
     }
+<<<<<<< HEAD
     late final style = TextStyle(color: colorScheme.onSurfaceVariant);
     late final divider = TextSpan(
       text: '  |  ',
       style: TextStyle(color: colorScheme.outline.withValues(alpha: 0.7)),
+=======
+    late final style = TextStyle(fontSize: 13, color: colorScheme.outline);
+    late final divider = TextSpan(
+      text: '  |  ',
+      style: TextStyle(color: colorScheme.outlineVariant),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
     return SliverAppBar.medium(
       title: Text(item.name!),
       pinned: true,
       expandedHeight: kToolbarHeight + 127,
       flexibleSpace: FlexibleSpaceBar(
+<<<<<<< HEAD
         background: Container(
           height: 120,
           margin: EdgeInsets.only(
@@ -120,10 +157,25 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               if (item.imageUrl?.isNotEmpty == true) ...[
+=======
+        background: ViewSafeArea.only(
+          left: true,
+          top: true,
+          minLeft: 12,
+          minRight: 12,
+          minBottom: 7,
+          minTop: kToolbarHeight,
+          child: Row(
+            spacing: 10,
+            crossAxisAlignment: .start,
+            children: [
+              if (item.imageUrl?.isNotEmpty == true)
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 NetworkImgLayer(
                   width: 91,
                   height: 120,
                   src: item.imageUrl,
+<<<<<<< HEAD
                   borderRadius: const BorderRadius.all(
                     Radius.circular(6),
                   ),
@@ -192,6 +244,80 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
                     ),
                   ),
                 ],
+=======
+                  borderRadius: const .all(.circular(6)),
+                ),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: .start,
+                  children: [
+                    Text(
+                      item.name!,
+                      maxLines: 1,
+                      overflow: .ellipsis,
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: .bold,
+                      ),
+                    ),
+                    if (_controller.author != null) ...[
+                      const SizedBox(height: 10),
+                      GestureDetector(
+                        behavior: .opaque,
+                        onTap: () => Get.toNamed(
+                          '/member?mid=${_controller.author!.mid}',
+                        ),
+                        child: Row(
+                          spacing: 8,
+                          mainAxisSize: .min,
+                          children: [
+                            NetworkImgLayer(
+                              width: 20,
+                              height: 20,
+                              type: .avatar,
+                              src: _controller.author!.face,
+                            ),
+                            Flexible(child: Text(_controller.author!.name!)),
+                          ],
+                        ),
+                      ),
+                    ],
+                    const Spacer(),
+                    Text.rich(
+                      TextSpan(
+                        children: [
+                          TextSpan(
+                            text:
+                                '${NumUtils.numFormat(item.articlesCount)}篇专栏',
+                          ),
+                          divider,
+                          TextSpan(
+                            text: '${NumUtils.numFormat(item.words)}个字',
+                          ),
+                          divider,
+                          TextSpan(
+                            text: '${NumUtils.numFormat(item.read)}次阅读',
+                          ),
+                        ],
+                        style: style,
+                      ),
+                    ),
+                    Text.rich(
+                      TextSpan(
+                        children: [
+                          TextSpan(
+                            text:
+                                '${DateFormatUtils.dateFormat(item.updateTime)}更新',
+                          ),
+                          divider,
+                          TextSpan(text: '文集号: ${item.id}'),
+                        ],
+                        style: style,
+                      ),
+                    ),
+                  ],
+                ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
             ],
           ),

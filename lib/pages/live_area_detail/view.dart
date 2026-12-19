@@ -2,6 +2,11 @@ import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/live/live_area_list/area_item.dart';
@@ -32,6 +37,17 @@ class LiveAreaDetailPage extends StatefulWidget {
 class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
   late final LiveAreaDetailController _controller;
 
+<<<<<<< HEAD
+=======
+  late ThemeData theme;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    theme = Theme.of(context);
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   void initState() {
     super.initState();
@@ -42,8 +58,11 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final ThemeData theme = Theme.of(context);
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return SimpleScaffold(
       appBar: AppBar(
         title: Text(widget.parentName),
@@ -55,21 +74,30 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
           const SizedBox(width: 16),
         ],
       ),
+<<<<<<< HEAD
       body: Padding(
         padding: EdgeInsets.only(left: padding.left, right: padding.right),
         child: Obx(
           () =>
               _buildBody(theme, padding.bottom, _controller.loadingState.value),
         ),
+=======
+      body: ViewSafeArea.horizontal(
+        child: Obx(() => _buildBody(_controller.loadingState.value)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ),
     );
   }
 
+<<<<<<< HEAD
   Widget _buildBody(
     ThemeData theme,
     double bottom,
     LoadingState<List<AreaItem>?> loadingState,
   ) {
+=======
+  Widget _buildBody(LoadingState<List<AreaItem>?> loadingState) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return switch (loadingState) {
       Loading() => const SizedBox.shrink(),
       Success(:final response) =>
@@ -118,8 +146,12 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                         iconSize: 20,
                         tooltip: '显示菜单',
                         icon: const Icon(Icons.menu),
+<<<<<<< HEAD
                         onPressed: () =>
                             _showTags(context, theme, bottom, response),
+=======
+                        onPressed: () => _showTags(response),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       ),
                     ],
                   ),
@@ -182,12 +214,16 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
     );
   }
 
+<<<<<<< HEAD
   void _showTags(
     BuildContext context,
     ThemeData theme,
     double bottom,
     List<AreaItem> list,
   ) {
+=======
+  void _showTags(List<AreaItem> list) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     showModalBottomSheet(
       context: context,
       useSafeArea: true,
@@ -217,6 +253,7 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                   ],
                 ),
                 Expanded(
+<<<<<<< HEAD
                   child: GridView.builder(
                     controller: scrollController,
                     padding: EdgeInsets.only(
@@ -241,6 +278,35 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                         },
                       );
                     },
+=======
+                  child: CustomScrollView(
+                    controller: scrollController,
+                    slivers: [
+                      ViewSliverSafeArea.bottom(
+                        minTop: 12,
+                        sliver: SliverGrid.builder(
+                          itemCount: list.length,
+                          gridDelegate:
+                              const SliverGridDelegateWithMaxCrossAxisExtent(
+                                maxCrossAxisExtent: 100,
+                                mainAxisSpacing: 10,
+                                crossAxisSpacing: 10,
+                                mainAxisExtent: 80,
+                              ),
+                          itemBuilder: (_, index) {
+                            return _tagItem(
+                              theme: theme,
+                              item: list[index],
+                              onTap: () {
+                                Get.back();
+                                _controller.tabController?.index = index;
+                              },
+                            );
+                          },
+                        ),
+                      ),
+                    ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                 ),
               ],

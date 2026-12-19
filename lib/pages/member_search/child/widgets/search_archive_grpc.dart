@@ -1,6 +1,10 @@
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image/image_save.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
@@ -70,6 +74,7 @@ class SearchArchiveGrpc extends StatelessWidget {
                 vertical: 5,
               ),
               child: Row(
+<<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   AspectRatio(
@@ -107,6 +112,36 @@ class SearchArchiveGrpc extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 10),
+=======
+                spacing: 10,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      NetworkImgLayer(
+                        width: 160,
+                        height: 100,
+                        src: arc.pic,
+                      ),
+                      if (item.isPugv)
+                        const PBadge(
+                          text: '课堂',
+                          top: 6.0,
+                          right: 6.0,
+                        ),
+                      if (arc.duration > Int64.ZERO)
+                        PBadge(
+                          text: DurationUtils.formatDuration(
+                            arc.duration.toInt(),
+                          ),
+                          right: 6.0,
+                          bottom: 6.0,
+                          type: PBadgeType.gray,
+                        ),
+                    ],
+                  ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   content(context, regTitle),
                 ],
               ),

@@ -16,7 +16,11 @@
 /// @docImport 'text_selection_toolbar_layout_delegate.dart';
 library;
 
+<<<<<<< HEAD
 import 'dart:async';
+=======
+import 'dart:async' show Timer, scheduleMicrotask;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'dart:io' show Platform;
 import 'dart:math' as math;
 import 'dart:ui' as ui hide TextStyle;
@@ -26,11 +30,20 @@ import 'package:PiliPlus/common/widgets/flutter/text_field/editable.dart';
 import 'package:PiliPlus/common/widgets/flutter/text_field/spell_check.dart';
 import 'package:PiliPlus/common/widgets/flutter/text_field/text_selection.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
+<<<<<<< HEAD
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart'
     hide RenderEditable, VerticalCaretMovementRun;
 import 'package:flutter/scheduler.dart';
+=======
+import 'package:flutter/foundation.dart'
+    show kIsWeb, defaultTargetPlatform, listEquals, clampDouble, kReleaseMode;
+import 'package:flutter/gestures.dart' show DragStartBehavior;
+import 'package:flutter/rendering.dart'
+    hide RenderEditable, VerticalCaretMovementRun;
+import 'package:flutter/scheduler.dart' show SchedulerBinding;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart'
     hide
@@ -454,7 +467,11 @@ class EditableText extends StatefulWidget {
     SmartQuotesType? smartQuotesType,
     this.enableSuggestions = true,
     required this.style,
+<<<<<<< HEAD
     StrutStyle? strutStyle,
+=======
+    this._strutStyle,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required this.cursorColor,
     required this.backgroundCursorColor,
     this.textAlign = TextAlign.start,
@@ -586,7 +603,10 @@ class EditableText extends StatefulWidget {
              spellCheckConfiguration.misspelledTextStyle != null,
          'spellCheckConfiguration must specify a misspelledTextStyle if spell check behavior is desired',
        ),
+<<<<<<< HEAD
        _strutStyle = strutStyle,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
        keyboardType =
            keyboardType ??
            _inferKeyboardType(autofillHints: autofillHints, maxLines: maxLines),
@@ -1042,12 +1062,31 @@ class EditableText extends StatefulWidget {
   /// of editing, such as when pressing the "done" button on the keyboard. That
   /// default behavior can be overridden. See [onEditingComplete] for details.
   ///
+<<<<<<< HEAD
   /// {@tool dartpad}
   /// This example shows how onChanged could be used to check the TextField's
   /// current value each time the user inserts or deletes a character.
   ///
   /// ** See code in examples/api/lib/widgets/editable_text/editable_text.on_changed.0.dart **
   /// {@end-tool}
+=======
+  /// <callout-box>
+  ///
+  /// This example shows how onChanged could be used to check the TextField's
+  /// current value each time the user inserts or deletes a character.
+  ///
+  // TODO(framework): Replace the following block with a @dartpad directive
+  // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
+  /// <small>
+  ///
+  /// To see it in action, copy and run this code snippet on [DartPad](https://dartpad.dev/).
+  ///
+  /// </small>
+  ///
+  /// {@example /examples/api/lib/widgets/editable_text/editable_text.on_changed.0.dart#body}
+  ///
+  /// </callout-box>
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   /// {@endtemplate}
   ///
   /// ## Handling emojis and other complex characters
@@ -1591,13 +1630,31 @@ class EditableText extends StatefulWidget {
   /// Additionally, set [ContentInsertionConfiguration.allowedMimeTypes]
   /// to limit the allowable mime types for inserted content.
   ///
+<<<<<<< HEAD
   /// {@tool dartpad}
+=======
+  /// <callout-box>
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ///
   /// This example shows how to access the data for inserted content in your
   /// `TextField`.
   ///
+<<<<<<< HEAD
   /// ** See code in examples/api/lib/widgets/editable_text/editable_text.on_content_inserted.0.dart **
   /// {@end-tool}
+=======
+  // TODO(framework): Replace the following block with a @dartpad directive
+  // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
+  /// <small>
+  ///
+  /// To see it in action, copy and run this code snippet on [DartPad](https://dartpad.dev/).
+  ///
+  /// </small>
+  ///
+  /// {@example /examples/api/lib/widgets/editable_text/editable_text.on_content_inserted.0.dart#body}
+  ///
+  /// </callout-box>
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ///
   /// If [contentInsertionConfiguration] is not provided, by default
   /// an empty list of mime types will be sent to the Flutter Engine.
@@ -1641,6 +1698,7 @@ class EditableText extends StatefulWidget {
   /// [contextMenuBuilder] is ignored and the
   /// [TextSelectionControls.buildToolbar] method is used instead.
   ///
+<<<<<<< HEAD
   /// {@tool dartpad}
   /// This example shows how to customize the menu, in this case by keeping the
   /// default buttons for the platform but modifying their appearance.
@@ -1654,6 +1712,41 @@ class EditableText extends StatefulWidget {
   ///
   /// ** See code in examples/api/lib/material/context_menu/editable_text_toolbar_builder.1.dart **
   /// {@end-tool}
+=======
+  /// <callout-box>
+  ///
+  /// This example shows how to customize the menu, in this case by keeping the
+  /// default buttons for the platform but modifying their appearance.
+  ///
+  // TODO(framework): Replace the following block with a @dartpad directive
+  // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
+  /// <small>
+  ///
+  /// To see it in action, copy and run this code snippet on [DartPad](https://dartpad.dev/).
+  ///
+  /// </small>
+  ///
+  /// {@example /examples/api/lib/widgets/context_menu/editable_text_toolbar_builder.0.dart#body}
+  ///
+  /// </callout-box>
+  ///
+  /// <callout-box>
+  ///
+  /// This example shows how to show a custom button only when an email address
+  /// is currently selected.
+  ///
+  // TODO(framework): Replace the following block with a @dartpad directive
+  // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
+  /// <small>
+  ///
+  /// To see it in action, copy and run this code snippet on [DartPad](https://dartpad.dev/).
+  ///
+  /// </small>
+  ///
+  /// {@example /examples/api/lib/widgets/context_menu/editable_text_toolbar_builder.1.dart#body}
+  ///
+  /// </callout-box>
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ///
   /// See also:
   ///   * [AdaptiveTextSelectionToolbar], which builds the default text selection
@@ -1674,9 +1767,15 @@ class EditableText extends StatefulWidget {
   /// [TextStyle] used to style text with misspelled words.
   ///
   /// Spell check is disabled for password input, including when [obscureText]
+<<<<<<< HEAD
   /// is true, [keyboardType] is [TextInputType.visiblePassword], or
   /// [autofillHints] contains [AutofillHints.password] or
   /// [AutofillHints.newPassword].
+=======
+  /// is true, [keyboardType] is [TextInputType.visiblePassword],
+  /// [TextInputType.password] is true, or [autofillHints] contains
+  /// [AutofillHints.password] or [AutofillHints.newPassword].
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ///
   /// If the [SpellCheckService] is left null, spell check is disabled by
   /// default unless the [DefaultSpellCheckService] is supported, in which case
@@ -1713,6 +1812,7 @@ class EditableText extends StatefulWidget {
 
   /// The default value for [selectionWidthStyle].
   ///
+<<<<<<< HEAD
   /// On web platforms, this defaults to [ui.BoxWidthStyle.max] for Apple platforms running
   /// Safari (webkit) based browsers and [ui.BoxWidthStyle.tight] for all others.
   ///
@@ -1729,6 +1829,11 @@ class EditableText extends StatefulWidget {
     // }
     return ui.BoxWidthStyle.tight;
   }
+=======
+  /// Returns [ui.BoxWidthStyle.tight] on all platforms.
+  static ui.BoxWidthStyle get defaultSelectionWidthStyle =>
+      ui.BoxWidthStyle.tight;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   /// The default value for [stylusHandwritingEnabled].
   static const bool defaultStylusHandwritingEnabled = true;
@@ -1795,42 +1900,74 @@ class EditableText extends StatefulWidget {
         if (onCut != null)
           ContextMenuButtonItem(
             onPressed: onCut,
+<<<<<<< HEAD
             type: ContextMenuButtonType.cut,
+=======
+            kind: ContextMenuButtonKind.cut,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onCopy != null)
           ContextMenuButtonItem(
             onPressed: onCopy,
+<<<<<<< HEAD
             type: ContextMenuButtonType.copy,
+=======
+            kind: ContextMenuButtonKind.copy,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onPaste != null)
           ContextMenuButtonItem(
             onPressed: onPaste,
+<<<<<<< HEAD
             type: ContextMenuButtonType.paste,
+=======
+            kind: ContextMenuButtonKind.paste,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onShare != null && showShareBeforeSelectAll)
           ContextMenuButtonItem(
             onPressed: onShare,
+<<<<<<< HEAD
             type: ContextMenuButtonType.share,
+=======
+            kind: ContextMenuButtonKind.share,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onSelectAll != null)
           ContextMenuButtonItem(
             onPressed: onSelectAll,
+<<<<<<< HEAD
             type: ContextMenuButtonType.selectAll,
+=======
+            kind: ContextMenuButtonKind.selectAll,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onLookUp != null)
           ContextMenuButtonItem(
             onPressed: onLookUp,
+<<<<<<< HEAD
             type: ContextMenuButtonType.lookUp,
+=======
+            kind: ContextMenuButtonKind.lookUp,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onSearchWeb != null)
           ContextMenuButtonItem(
             onPressed: onSearchWeb,
+<<<<<<< HEAD
             type: ContextMenuButtonType.searchWeb,
+=======
+            kind: ContextMenuButtonKind.searchWeb,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
         if (onShare != null && !showShareBeforeSelectAll)
           ContextMenuButtonItem(
             onPressed: onShare,
+<<<<<<< HEAD
             type: ContextMenuButtonType.share,
+=======
+            kind: ContextMenuButtonKind.share,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
       ]);
     }
@@ -1840,7 +1977,11 @@ class EditableText extends StatefulWidget {
       resultButtonItem.add(
         ContextMenuButtonItem(
           onPressed: onLiveTextInput,
+<<<<<<< HEAD
           type: ContextMenuButtonType.liveTextInput,
+=======
+          kind: ContextMenuButtonKind.liveTextInput,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
       );
     }
@@ -1912,6 +2053,10 @@ class EditableText extends StatefulWidget {
             AutofillHints.creditCardNumber:
                 TextInputType.number, // Couldn't test.
             AutofillHints.email: TextInputType.emailAddress,
+<<<<<<< HEAD
+=======
+            AutofillHints.emailOTPCode: TextInputType.text,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             AutofillHints.familyName: TextInputType.name,
             AutofillHints.fullStreetAddress: TextInputType.name,
             AutofillHints.givenName: TextInputType.name,
@@ -1980,6 +2125,10 @@ class EditableText extends StatefulWidget {
       AutofillHints.creditCardSecurityCode: TextInputType.number,
       AutofillHints.creditCardType: TextInputType.text,
       AutofillHints.email: TextInputType.emailAddress,
+<<<<<<< HEAD
+=======
+      AutofillHints.emailOTPCode: TextInputType.text,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       AutofillHints.familyName: TextInputType.name,
       AutofillHints.fullStreetAddress: TextInputType.streetAddress,
       AutofillHints.gender: TextInputType.text,
@@ -2898,6 +3047,10 @@ class EditableTextState extends State<EditableText>
   }) {
     return obscureText ||
         keyboardType == TextInputType.visiblePassword ||
+<<<<<<< HEAD
+=======
+        keyboardType.password == true ||
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         (autofillHints?.any(
               (String hint) =>
                   hint == AutofillHints.password ||
@@ -2924,28 +3077,44 @@ class EditableTextState extends State<EditableText>
           onPressed: () {
             cutSelection(SelectionChangedCause.toolbar);
           },
+<<<<<<< HEAD
           type: ContextMenuButtonType.cut,
+=======
+          kind: ContextMenuButtonKind.cut,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
       if (toolbarOptions.copy && copyEnabled)
         ContextMenuButtonItem(
           onPressed: () {
             copySelection(SelectionChangedCause.toolbar);
           },
+<<<<<<< HEAD
           type: ContextMenuButtonType.copy,
+=======
+          kind: ContextMenuButtonKind.copy,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
       if (toolbarOptions.paste && pasteEnabled)
         ContextMenuButtonItem(
           onPressed: () async {
             await _pasteTextWithReporting(SelectionChangedCause.toolbar);
           },
+<<<<<<< HEAD
           type: ContextMenuButtonType.paste,
+=======
+          kind: ContextMenuButtonKind.paste,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
       if (toolbarOptions.selectAll && selectAllEnabled)
         ContextMenuButtonItem(
           onPressed: () {
             selectAll(SelectionChangedCause.toolbar);
           },
+<<<<<<< HEAD
           type: ContextMenuButtonType.selectAll,
+=======
+          kind: ContextMenuButtonKind.selectAll,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
     ];
   }
@@ -3992,12 +4161,22 @@ class EditableTextState extends State<EditableText>
   bool get _hasFocus => widget.focusNode.hasFocus;
   bool get _isMultiline => widget.maxLines != 1;
 
+<<<<<<< HEAD
   /// Flag to track whether this [EditableText] was in focus when [onTapOutside]
   /// was called.
   ///
   /// This is used to determine whether [onTapUpOutside] should be called.
   /// The reason [_hasFocus] can't be used directly is because [onTapOutside]
   /// might unfocus this [EditableText] and block the [onTapUpOutside] call.
+=======
+  /// Flag to track whether this [EditableText] was in focus when
+  /// [EditableText.onTapOutside] was called.
+  ///
+  /// This is used to determine whether [EditableText.onTapUpOutside] should be
+  /// called. The reason [_hasFocus] can't be used directly is because
+  /// [EditableText.onTapOutside] might unfocus this [EditableText] and block
+  /// the [EditableText.onTapUpOutside] call.
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   bool _hadFocusOnTapDown = false;
 
   // Finds the closest scroll offset to the current scroll offset that fully
@@ -4414,6 +4593,7 @@ class EditableTextState extends State<EditableText>
       }
 
       switch (SchedulerBinding.instance.schedulerPhase) {
+<<<<<<< HEAD
         case SchedulerPhase.idle:
         case SchedulerPhase.postFrameCallbacks:
           // During these scheduler phases we cannot guarantee
@@ -4422,6 +4602,16 @@ class EditableTextState extends State<EditableText>
         case SchedulerPhase.transientCallbacks:
         case SchedulerPhase.midFrameMicrotasks:
         case SchedulerPhase.persistentCallbacks:
+=======
+        case .idle:
+        case .postFrameCallbacks:
+          // During these scheduler phases we cannot guarantee
+          // there will be a frame after, so we use scheduleFrameCallback.
+          SchedulerBinding.instance.scheduleFrameCallback(scheduleToolbar);
+        case .transientCallbacks:
+        case .midFrameMicrotasks:
+        case .persistentCallbacks:
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           // During an active frame we can still schedule
           // a post-frame callback to be run after the
           // current frame.
@@ -5217,11 +5407,27 @@ class EditableTextState extends State<EditableText>
   ) {
     // Compare the current TextEditingValue with the pre-format new
     // TextEditingValue value, in case the formatter would reject the change.
+<<<<<<< HEAD
     final shouldShowCaret =
         cause != .drag &&
         (widget.readOnly
             ? _value.selection != value.selection
             : _value != value);
+=======
+    // Do not automatically scroll to the caret during a selection drag.
+    // Viewport scrolling is instead managed downstream by _bringIntoViewBySelectionState
+    // (called via _formatAndSetValue), which ensures the active handle is kept in view.
+    // Bypassing the default caret auto-scroll here prevents conflicts that would snap
+    // the viewport back to the opposite, static selection end.
+    // TODO(Renzo-Olivares): Remove this special case once the caret reveal paths are
+    // consolidated, https://github.com/flutter/flutter/issues/192595.
+    final bool shouldShowCaret =
+        (widget.readOnly
+            ? _value.selection != value.selection
+            : _value != value) &&
+        cause != SelectionChangedCause.drag;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     if (shouldShowCaret) {
       scheduleShowCaretOnScreen(withAnimation: true);
     }
@@ -6076,9 +6282,13 @@ class EditableTextState extends State<EditableText>
                       // either case, glowing or stretching.
                       scrollBehavior:
                           widget.scrollBehavior ??
+<<<<<<< HEAD
                           ScrollConfiguration.of(
                             context,
                           ).copyWith(
+=======
+                          ScrollConfiguration.of(context).copyWith(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                             scrollbars: _isMultiline,
                             overscroll: false,
                           ),
@@ -6124,9 +6334,13 @@ class EditableTextState extends State<EditableText>
                                   minLines: widget.minLines,
                                   expands: widget.expands,
                                   strutStyle: widget.strutStyle.merge(
+<<<<<<< HEAD
                                     StrutStyle(
                                       height: lineHeightScaleFactor,
                                     ),
+=======
+                                    StrutStyle(height: lineHeightScaleFactor),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                                   ),
                                   selectionColor:
                                       _selectionOverlay

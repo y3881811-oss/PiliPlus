@@ -79,6 +79,7 @@ class VideoCardHMemberVideo extends StatelessWidget {
                 vertical: 5,
               ),
               child: Row(
+<<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   AspectRatio(
@@ -175,12 +176,93 @@ class VideoCardHMemberVideo extends StatelessWidget {
                               ),
                             ] else if (videoItem.duration > 0)
                               PBadge(
+=======
+                spacing: 10,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      NetworkImgLayer(
+                        width: 160,
+                        height: 100,
+                        src: videoItem.cover,
+                      ),
+                      if (fromViewAid == videoItem.param)
+                        const Positioned.fill(
+                          child: DecoratedBox(
+                            decoration: BoxDecoration(
+                              borderRadius: Style.mdRadius,
+                              color: Colors.black54,
+                            ),
+                            child: Center(
+                              child: Text(
+                                '上次观看',
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 15,
+                                  letterSpacing: 5,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      if (videoItem.badges?.isNotEmpty == true)
+                        PBadge(
+                          text: videoItem.badges!
+                              .map((item) => item.text)
+                              .join('|'),
+                          right: 6.0,
+                          top: 6.0,
+                          type: videoItem.badges!.first.text == '充电专属'
+                              ? PBadgeType.error
+                              : PBadgeType.primary,
+                        ),
+                      if (videoItem.history != null) ...[
+                        Builder(
+                          builder: (context) {
+                            try {
+                              return Positioned(
+                                left: 0,
+                                right: 0,
+                                bottom: 0,
+                                child: VideoProgressIndicator(
+                                  color: theme.colorScheme.primary,
+                                  backgroundColor:
+                                      theme.colorScheme.secondaryContainer,
+                                  progress:
+                                      videoItem.history!.progress! /
+                                      videoItem.history!.duration!,
+                                ),
+                              );
+                            } catch (_) {
+                              return const SizedBox.shrink();
+                            }
+                          },
+                        ),
+                        Builder(
+                          builder: (context) {
+                            try {
+                              return PBadge(
+                                text:
+                                    videoItem.history!.progress ==
+                                        videoItem.history!.duration
+                                    ? '已看完'
+                                    : '${DurationUtils.formatDuration(videoItem.history!.progress)}/${DurationUtils.formatDuration(videoItem.history!.duration)}',
+                                right: 6.0,
+                                bottom: 6.0,
+                                type: PBadgeType.gray,
+                              );
+                            } catch (_) {
+                              return PBadge(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                                 text: DurationUtils.formatDuration(
                                   videoItem.duration,
                                 ),
                                 right: 6.0,
                                 bottom: 6.0,
                                 type: PBadgeType.gray,
+<<<<<<< HEAD
                               ),
                           ],
                         );
@@ -188,6 +270,23 @@ class VideoCardHMemberVideo extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 10),
+=======
+                              );
+                            }
+                          },
+                        ),
+                      ] else if (videoItem.duration > 0)
+                        PBadge(
+                          text: DurationUtils.formatDuration(
+                            videoItem.duration,
+                          ),
+                          right: 6.0,
+                          bottom: 6.0,
+                          type: PBadgeType.gray,
+                        ),
+                    ],
+                  ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   content(context, theme),
                 ],
               ),

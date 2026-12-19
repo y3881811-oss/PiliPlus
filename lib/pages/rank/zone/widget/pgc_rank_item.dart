@@ -33,10 +33,15 @@ class PgcRankItem extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
+<<<<<<< HEAD
+=======
+            spacing: 10,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               AspectRatio(
                 aspectRatio: Style.aspectRatio3x4,
+<<<<<<< HEAD
                 child: LayoutBuilder(
                   builder: (context, constraints) {
                     return NetworkImgLayer(
@@ -51,6 +56,13 @@ class PgcRankItem extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 10),
+=======
+                child: NetworkImgLayer.adaptive(
+                  src: item.cover,
+                  borderRadius: const .all(.circular(6)),
+                ),
+              ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

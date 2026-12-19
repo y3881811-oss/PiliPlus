@@ -8,6 +8,10 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart';
 import 'package:PiliPlus/common/widgets/sliver_wrap.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/enum_with_label.dart';
@@ -44,7 +48,10 @@ class _BlackListPageState extends State<BlackListPage>
     with SingleTickerProviderStateMixin {
   late final TabController _tabController;
   final _blackListController = Get.put(BlackListController());
+<<<<<<< HEAD
   late EdgeInsets padding;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void initState() {
@@ -56,12 +63,15 @@ class _BlackListPageState extends State<BlackListPage>
   }
 
   @override
+<<<<<<< HEAD
   void didChangeDependencies() {
     super.didChangeDependencies();
     padding = MediaQuery.viewPaddingOf(context);
   }
 
   @override
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   void dispose() {
     _tabController.dispose();
     super.dispose();
@@ -102,7 +112,11 @@ class _BlackListPageState extends State<BlackListPage>
         key: const PageStorageKey(_BlockType.online),
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
+<<<<<<< HEAD
           ViewSliverSafeArea(
+=======
+          ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             sliver: Obx(
               () => _buildBody(_blackListController.loadingState.value),
             ),
@@ -167,11 +181,17 @@ class _BlackListPageState extends State<BlackListPage>
 
   Widget get _local {
     return ScaffoldLayout(
+<<<<<<< HEAD
       fab: Padding(
         padding: .only(
           right: kFloatingActionButtonMargin + padding.right,
           bottom: kFloatingActionButtonMargin + padding.bottom,
         ),
+=======
+      fab: ViewSafeArea.fab(
+        minRight: kFloatingActionButtonMargin,
+        minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: Column(
           spacing: kFloatingActionButtonMargin,
           mainAxisSize: .min,
@@ -193,8 +213,13 @@ class _BlackListPageState extends State<BlackListPage>
         key: const PageStorageKey(_BlockType.local),
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
+<<<<<<< HEAD
           ViewSliverSafeArea(
             bottom: 180,
+=======
+          ViewSliverSafeArea.all(
+            minBottom: 180,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             sliver: SliverPadding(
               padding: const .fromLTRB(12, 12, 12, 0),
               sliver: SliverFixedWrap(

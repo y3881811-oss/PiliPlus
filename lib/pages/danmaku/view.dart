@@ -8,7 +8,10 @@ import 'package:PiliPlus/plugin/pl_player/models/play_status.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/danmaku_options.dart';
 import 'package:PiliPlus/utils/danmaku_utils.dart';
 import 'package:canvas_danmaku/canvas_danmaku.dart';
+<<<<<<< HEAD
 import 'package:get/get.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:material_ui/material_ui.dart';
 
 /// 传入播放器控制器，监听播放进度，加载对应弹幕
@@ -18,7 +21,10 @@ class PlDanmaku extends StatefulWidget {
   final bool isPipMode;
   final bool isFullScreen;
   final bool isFileSource;
+<<<<<<< HEAD
   final Size size;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   const PlDanmaku({
     super.key,
@@ -27,7 +33,10 @@ class PlDanmaku extends StatefulWidget {
     this.isPipMode = false,
     required this.isFullScreen,
     required this.isFileSource,
+<<<<<<< HEAD
     required this.size,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   });
 
   @override
@@ -77,6 +86,12 @@ class _PlDanmakuState extends State<PlDanmaku> {
         ),
       );
     }
+<<<<<<< HEAD
+=======
+    if (widget.cid != oldWidget.cid) {
+      _plDanmakuController.reset(widget.cid);
+    }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   // 播放器状态监听
@@ -174,6 +189,7 @@ class _PlDanmakuState extends State<PlDanmaku> {
       notFullscreen: widget.notFullscreen,
       speed: playerController.playbackSpeed,
     );
+<<<<<<< HEAD
     return Obx(
       () => AnimatedOpacity(
         opacity: playerController.enableShowDanmaku.value
@@ -188,6 +204,13 @@ class _PlDanmakuState extends State<PlDanmaku> {
           size: widget.size,
         ),
       ),
+=======
+    return DanmakuScreen<DanmakuExtra>(
+      createdController: (e) {
+        playerController.danmakuController = _controller = e;
+      },
+      option: option,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 }

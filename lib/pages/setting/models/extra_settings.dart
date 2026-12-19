@@ -1,11 +1,18 @@
 import 'dart:io' show Platform, Directory;
 
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart'
     show RefreshIndicator, displacement, refreshDragExtent;
 import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart'
     show deviceTouchSlop, touchSlopH;
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart'
     show ImageGridView, ImageModel;
 import 'package:PiliPlus/http/fav.dart';
@@ -315,12 +322,22 @@ void _showDownPathDialog(BuildContext context, VoidCallback setState) {
         DialogOption(
           onPressed: () async {
             Get.back();
+<<<<<<< HEAD
             final path = await FilePicker.getDirectoryPath(
+=======
+            final uri = await FilePicker.pickDirectory(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               initialDirectory: Directory(downloadPath).existsSync()
                   ? downloadPath
                   : null,
             );
+<<<<<<< HEAD
             if (path == null || path == downloadPath) return;
+=======
+            if (uri == null) return;
+            final path = uri.toFilePath();
+            if (path == downloadPath) return;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             downloadPath = path;
             setState();
             Get.find<DownloadService>().initDownloadList();

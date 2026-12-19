@@ -86,10 +86,17 @@ $TextPainterPatch = "lib/scripts/text_painter.patch"
 
 $SliverPatch = "lib/scripts/sliver.patch"
 
+<<<<<<< HEAD
 $RefreshIndicatorPatch = "lib/scripts/refresh_indicator.patch"
 
 $MediaQueryPatch = "lib/scripts/media_query.patch"
 
+=======
+$MediaQueryPatch = "lib/scripts/media_query.patch"
+
+$HeroPatch = "lib/scripts/hero.patch"
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 # TODO: remove
 # https://github.com/flutter/flutter/issues/124078
 # https://github.com/flutter/flutter/pull/183261
@@ -132,8 +139,13 @@ $patches = @($ModalBarrierPatch, $TextSelectionPatch, $MouseCursorPatch,
             $SelectableRegionPatch, $EditableTextPatch, $TextFieldPatch,
             $ScrollPositionPatch, $ScrollablePatch, $ScrollableGesturePatch,
             $DraggableScrollableSheetPatch, $ScaffoldPatch, $TextPatch,
+<<<<<<< HEAD
             $TextPainterPatch, $SliverPatch, $RefreshIndicatorPatch,
             $DoubleTapGesturePatch, $MediaQueryPatch)
+=======
+            $TextPainterPatch, $SliverPatch,$DoubleTapGesturePatch,
+            $MediaQueryPatch, $HeroPatch)
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 switch ($platform.ToLower()) {
     "android" {
@@ -209,6 +221,7 @@ $TextFieldPatchMaterial = "lib/scripts/material/text_field.patch"
 
 $ScaffoldPatchMaterial = "lib/scripts/material/scaffold.patch"
 
+<<<<<<< HEAD
 $RefreshIndicatorPatchMaterial = "lib/scripts/material/refresh_indicator.patch"
 
 $TabsPatchMaterial = "lib/scripts/material/tabs.patch"
@@ -216,6 +229,15 @@ $TabsPatchMaterial = "lib/scripts/material/tabs.patch"
 $patches_material = @($ModalBarrierPatchMaterial, $NavigationDrawerPatchMaterial, $PopupMenuPatchMaterial,
                     $FABPatchMaterial, $TextFieldPatchMaterial, $ScaffoldPatchMaterial, $RefreshIndicatorPatchMaterial,
                     $TabsPatchMaterial)
+=======
+$TabsPatchMaterial = "lib/scripts/material/tabs.patch"
+
+$HeroControllerPatchMaterial = "lib/scripts/material/hero_controller.patch"
+
+$patches_material = @($ModalBarrierPatchMaterial, $NavigationDrawerPatchMaterial, $PopupMenuPatchMaterial,
+                    $FABPatchMaterial, $TextFieldPatchMaterial, $ScaffoldPatchMaterial, $TabsPatchMaterial,
+                    $HeroControllerPatchMaterial)
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 $PubCacheDir = "~/.pub-cache"
 

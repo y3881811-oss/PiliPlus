@@ -70,11 +70,15 @@ class _MainReplyPageState extends State<MainReplyPage>
       body: fabAnimWrapper(
         child: refreshIndicator(
           onRefresh: controller.onRefresh,
+<<<<<<< HEAD
           child: Padding(
             padding: EdgeInsets.only(
               left: padding.left,
               right: padding.right,
             ),
+=======
+          child: ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             child: CustomScrollView(
               physics: const AlwaysScrollableScrollPhysics(),
               slivers: [
@@ -87,11 +91,17 @@ class _MainReplyPageState extends State<MainReplyPage>
       ),
       fab: SlideTransition(
         position: fabAnimation,
+<<<<<<< HEAD
         child: Padding(
           padding: .only(
             right: kFloatingActionButtonMargin + padding.right,
             bottom: kFloatingActionButtonMargin + padding.bottom,
           ),
+=======
+        child: ViewSafeArea.fab(
+          minRight: kFloatingActionButtonMargin,
+          minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           child: FloatingActionButton(
             heroTag: null,
             onPressed: () {
@@ -209,7 +219,11 @@ class _MainReplyPageState extends State<MainReplyPage>
             ),
           ),
         ),
+<<<<<<< HEAD
         body: ViewSafeArea(
+=======
+        body: ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           child: VideoReplyReplyPanel(
             enableSlide: false,
             id: id,

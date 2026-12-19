@@ -1,4 +1,8 @@
 import 'package:PiliPlus/models_new/live/live_feed_index/card_list.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class LiveIndexData {
   List<LiveCardList>? cardList;
@@ -26,6 +30,11 @@ class LiveIndexData {
             areaItem = LiveCardList.fromJson(json);
             break;
           case 'small_card_v1':
+<<<<<<< HEAD
+=======
+            final mid = json['card_data']?['small_card_v1']?['uid'];
+            if (GlobalData().blackMids.contains(mid)) continue;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             (cardList ??= <LiveCardList>[]).add(LiveCardList.fromJson(json));
             break;
         }

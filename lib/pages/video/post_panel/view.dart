@@ -6,6 +6,11 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/sponsor_block.dart';
 import 'package:PiliPlus/models/common/sponsor_block/action_type.dart';
@@ -248,8 +253,11 @@ class _PostPanelState extends State<PostPanel>
 
   double currentPos() => plPlayerController.positionInMilliseconds / 1000;
 
+<<<<<<< HEAD
   late double bottom;
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   Widget buildPage() {
     return SimpleScaffold(
@@ -295,11 +303,17 @@ class _PostPanelState extends State<PostPanel>
       body: enableSlide ? slideList() : buildList(),
       fab: list.isEmpty
           ? null
+<<<<<<< HEAD
           : Padding(
               padding: .only(
                 right: kFloatingActionButtonMargin,
                 bottom: kFloatingActionButtonMargin + bottom,
               ),
+=======
+          : ViewSafeArea.bottom(
+              minRight: kFloatingActionButtonMargin,
+              minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               child: FloatingActionButton(
                 tooltip: '提交',
                 onPressed: () => showDialog(
@@ -334,7 +348,10 @@ class _PostPanelState extends State<PostPanel>
     super.didChangeDependencies();
     final controller = PrimaryScrollController.of(context);
     _key = ValueKey(controller.hashCode);
+<<<<<<< HEAD
     bottom = MediaQuery.viewPaddingOf(context).bottom;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
@@ -342,6 +359,7 @@ class _PostPanelState extends State<PostPanel>
     if (list.isEmpty) {
       return scrollableError;
     }
+<<<<<<< HEAD
     return ListView.builder(
       key: _key,
       physics: const AlwaysScrollableScrollPhysics(),
@@ -350,6 +368,22 @@ class _PostPanelState extends State<PostPanel>
       itemBuilder: (context, index) {
         return _buildItem(index, list[index]);
       },
+=======
+    return CustomScrollView(
+      key: _key,
+      physics: const AlwaysScrollableScrollPhysics(),
+      slivers: [
+        ViewSliverSafeArea.bottom(
+          minBottom: 88,
+          sliver: SliverList.builder(
+            itemCount: list.length,
+            itemBuilder: (context, index) {
+              return _buildItem(index, list[index]);
+            },
+          ),
+        ),
+      ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 

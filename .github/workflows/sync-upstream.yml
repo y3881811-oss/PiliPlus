@@ -1,0 +1,109 @@
+name: Sync Upstream
+
+# 每天自动检查上游 bggRGjQaUbCoE/PiliPlus 是否有更新；
+# 若有更新，在本 fork 里开一个 PR 由你 review 后合并（不会直接覆盖 main）。
+on:
+  schedule:
+    - cron: '0 4 * * *'   # UTC 04:00 = 北京时间 12:00
+  workflow_dispatch:     # 也可在 Actions 页面手动点 Run workflow
+
+# 说明：同步会 push 含 workflow 文件的提交到本 fork。
+# GITHUB_TOKEN 无权创建/修改 workflow 文件（GitHub 限制），
+# 因此 checkout / gh / push 统一使用有 workflow scope 的 PAT（secrets.SYNC_PAT）。
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_PAT }}
+
+      - name: 配置 git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: 检查上游更新并开 PR
+        id: sync
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_PAT }}
+        run: |
+          set -e
+          git remote add upstream https://github.com/bggRGjQaUbCoE/PiliPlus.git
+          git fetch upstream main --depth=1
+
+          BASE_SHA=$(git rev-parse HEAD)
+          UP_SHA=$(git rev-parse FETCH_HEAD)
+
+          echo "fork main : $BASE_SHA"
+          echo "upstream  : $UP_SHA"
+
+          if [ "$BASE_SHA" = "$UP_SHA" ]; then
+            echo "已是最新，无需同步"
+            exit 0
+          fi
+
+          BRANCH="sync/upstream-$(date +%Y%m%d-%H%M)"
+          git checkout -b "$BRANCH"
+
+          # 合并上游；有冲突就提交冲突状态，留到 PR 中人工解决
+          if ! git merge FETCH_HEAD --no-edit -m "chore: sync upstream (${UP_SHA:0:8})" --allow-unrelated-histories; then
+            echo "merge 有冲突，将冲突状态提交到分支，PR 中人工解决"
+            git add -A
+            git commit -m "chore: sync upstream with conflicts (manual resolution needed)" --no-verify || true
+          fi
+
+          git push origin "$BRANCH"
+
+          BODY="自动检测到此 fork 落后于 bggRGjQaUbCoE/PiliPlus。fork main: $BASE_SHA；上游 main: $UP_SHA。请 review 后合并，如有冲突请在 PR 分支解决。"
+
+          # 若已存在任何开放的同步 PR，就不再开新的，避免每天堆积重复 PR
+          EXISTING=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --search "同步上游更新 in:title" --json number,headRefName --jq '.[0].number' 2>/dev/null || true)
+          if [ -n "$EXISTING" ]; then
+            echo "已存在同步 PR #$EXISTING，不再开新 PR"
+            # 当前分支若没有对应 PR，删掉它，避免留下无用分支
+            CUR_PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$BRANCH" --json number --jq '.[0].number' 2>/dev/null || true)
+            if [ -z "$CUR_PR" ]; then
+              echo "删除无 PR 的当前分支: $BRANCH"
+              git checkout -q main 2>/dev/null || true
+              gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH" >/dev/null 2>&1 || true
+            fi
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" \
+              --base main --head "$BRANCH" \
+              --title "chore: 同步上游更新 (${UP_SHA:0:8})" \
+              --body "$BODY" || echo "PR 创建失败，请检查"
+          fi
+
+          echo "current_branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+      - name: 清理旧的同步分支
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_PAT }}
+        run: |
+          set -e
+          # 保留：当前分支 + 仍有关联开放 PR 的分支；其余 sync/upstream-* 全部删除
+          OPEN_HEADS=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json headRefName --jq '.[].headRefName')
+          gh api "repos/$GITHUB_REPOSITORY/branches?per_page=100" --jq '.[].name'             | grep '^sync/upstream-' || true
+          for b in $(gh api "repos/$GITHUB_REPOSITORY/branches?per_page=100" --jq '.[].name' | grep '^sync/upstream-' || true); do
+            if [ "$b" = "${{ steps.sync.outputs.current_branch }}" ]; then
+              echo "跳过当前分支: $b"
+              continue
+            fi
+            if echo "$OPEN_HEADS" | grep -qx "$b"; then
+              echo "跳过有开放 PR 的分支: $b"
+              continue
+            fi
+            echo "删除旧同步分支: $b"
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$b" >/dev/null 2>&1               && echo "  已删除 $b" || echo "  删除失败 $b（可能不存在）"
+          done

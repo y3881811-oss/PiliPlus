@@ -1,6 +1,10 @@
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/grpc/bilibili/app/im/v1.pb.dart'
     show IMSettingType, Setting;
 import 'package:PiliPlus/http/loading_state.dart';
@@ -164,6 +168,7 @@ class _WhisperSettingsPageState extends State<WhisperSettingsPage> {
         return Builder(
           builder: (context) {
             final keys = response.keys.toList()..sort();
+<<<<<<< HEAD
             return ListView.separated(
               padding: EdgeInsets.only(
                 bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -179,6 +184,27 @@ class _WhisperSettingsPageState extends State<WhisperSettingsPage> {
                 );
               },
               separatorBuilder: (context, index) => divider,
+=======
+            return CustomScrollView(
+              slivers: [
+                ViewSliverSafeArea.bottom(
+                  sliver: SliverList.separated(
+                    itemCount: keys.length,
+                    itemBuilder: (context, index) {
+                      final key = keys[index];
+                      final item = response[key]!;
+                      return ImSettingsItem(
+                        item: item,
+                        onSet: () => onSet(key, response, item),
+                        onRedirect: () =>
+                            onRedirect(theme, key, response, item),
+                      );
+                    },
+                    separatorBuilder: (context, index) => divider,
+                  ),
+                ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             );
           },
         );

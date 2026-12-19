@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+import 'dart:ui' as ui show Hyphens;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/flutter/text/text.dart';
 import 'package:PiliPlus/common/widgets/text_ellipsis/rich_text_ellipsis.dart';
 import 'package:material_ui/material_ui.dart';
@@ -13,13 +18,20 @@ class TextEllipsis extends BaseText {
     super.locale,
     super.softWrap,
     super.overflow,
+<<<<<<< HEAD
     super.textScaleFactor,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.textScaler,
     super.maxLines,
     super.semanticsLabel,
     super.semanticsIdentifier,
     super.textWidthBasis,
     super.textHeightBehavior,
+<<<<<<< HEAD
+=======
+    super.hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.selectionColor,
   });
 
@@ -33,13 +45,20 @@ class TextEllipsis extends BaseText {
     super.locale,
     super.softWrap,
     super.overflow,
+<<<<<<< HEAD
     super.textScaleFactor,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.textScaler,
     super.maxLines,
     super.semanticsLabel,
     super.semanticsIdentifier,
     super.textWidthBasis,
     super.textHeightBehavior,
+<<<<<<< HEAD
+=======
+    super.hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.selectionColor,
   }) : super.rich();
 
@@ -55,6 +74,10 @@ class TextEllipsis extends BaseText {
     StrutStyle? strutStyle,
     required TextWidthBasis textWidthBasis,
     TextHeightBehavior? textHeightBehavior,
+<<<<<<< HEAD
+=======
+    required ui.Hyphens hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required Color selectionColor,
     required TextSpan text,
   }) {
@@ -69,6 +92,10 @@ class TextEllipsis extends BaseText {
       strutStyle: strutStyle,
       textWidthBasis: textWidthBasis,
       textHeightBehavior: textHeightBehavior,
+<<<<<<< HEAD
+=======
+      hyphens: hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       selectionColor: selectionColor,
       text: text,
     );

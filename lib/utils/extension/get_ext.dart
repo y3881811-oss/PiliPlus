@@ -27,4 +27,14 @@ extension GetExt on GetInterface {
     preventDuplicates: preventDuplicates,
     parameters: parameters,
   );
+<<<<<<< HEAD
+=======
+
+  S? safeFind<S>({String? tag}) {
+    try {
+      return find<S>(tag: tag);
+    } catch (_) {}
+    return null;
+  }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 }

@@ -31,6 +31,7 @@ class PgcCardVPgcIndex extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             AspectRatio(
               aspectRatio: Style.aspectRatio3x4,
               child: LayoutBuilder(
@@ -64,6 +65,34 @@ class PgcCardVPgcIndex extends StatelessWidget {
                   );
                 },
               ),
+=======
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                AspectRatio(
+                  aspectRatio: Style.aspectRatio3x4,
+                  child: NetworkImgLayer.adaptive(
+                    src: item.cover,
+                    borderRadius: Style.mdRadius,
+                  ),
+                ),
+                PBadge(
+                  text: item.badge,
+                  top: 6,
+                  right: 6,
+                  bottom: null,
+                  left: null,
+                ),
+                PBadge(
+                  text: item.order,
+                  top: null,
+                  right: null,
+                  bottom: 6,
+                  left: 6,
+                  type: PBadgeType.gray,
+                ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
             content(context),
           ],

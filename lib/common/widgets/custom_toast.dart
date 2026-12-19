@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -11,6 +15,7 @@ class CustomToast extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
     return Container(
       margin: .only(
         bottom: MediaQuery.viewPaddingOf(context).bottom + 30,
@@ -25,6 +30,22 @@ class CustomToast extends StatelessWidget {
         style: TextStyle(
           fontSize: 13,
           color: colorScheme.onPrimaryContainer,
+=======
+    return ViewSafeArea.bottom(
+      minBottom: 30,
+      child: Container(
+        padding: const .symmetric(horizontal: 17, vertical: 10),
+        decoration: BoxDecoration(
+          color: colorScheme.primaryContainer.withValues(alpha: toastOpacity),
+          borderRadius: const .all(.circular(20)),
+        ),
+        child: Text(
+          msg,
+          style: TextStyle(
+            fontSize: 13,
+            color: colorScheme.onPrimaryContainer,
+          ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
       ),
     );

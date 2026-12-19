@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/stateful_builder.dart';
 import 'package:PiliPlus/models/common/account_type.dart';
 import 'package:PiliPlus/pages/setting/models/model.dart';

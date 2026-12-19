@@ -3,6 +3,10 @@ import 'package:PiliPlus/common/sliver_single_child_delegate.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/grpc/bilibili/app/im/v1.pb.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/pages/whisper/widgets/item.dart';
@@ -77,10 +81,14 @@ class _WhisperSecPageState extends State<WhisperSecPage> {
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
                 bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
               ),
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],

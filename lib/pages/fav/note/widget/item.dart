@@ -53,6 +53,7 @@ class FavNoteItem extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               if (item.pic?.isNotEmpty == true)
+<<<<<<< HEAD
                 AspectRatio(
                   aspectRatio: Style.aspectRatio,
                   child: LayoutBuilder(
@@ -75,6 +76,23 @@ class FavNoteItem extends StatelessWidget {
                       );
                     },
                   ),
+=======
+                Stack(
+                  clipBehavior: Clip.none,
+                  children: [
+                    NetworkImgLayer(
+                      width: 160,
+                      height: 100,
+                      src: item.pic,
+                    ),
+                    Positioned.fill(
+                      child: selectMask(
+                        colorScheme,
+                        item.checked,
+                      ),
+                    ),
+                  ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
               Expanded(
                 child: Column(

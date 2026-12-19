@@ -52,6 +52,12 @@ class PgcIntroController extends CommonIntroController {
   late PgcInfoModel pgcItem;
   late PgcEpisodeType episodeType;
 
+<<<<<<< HEAD
+=======
+  @override
+  bool get hasEpisodes => episodes.length > 1;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ScrollController? seasonController;
 
   @override

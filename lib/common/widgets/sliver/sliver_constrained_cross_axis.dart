@@ -5,14 +5,27 @@ import 'package:material_ui/material_ui.dart';
 class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
   const CenteredSliverConstrainedCrossAxis({
     super.key,
+<<<<<<< HEAD
+=======
+    this.callback,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required super.maxExtent,
     required super.sliver,
   });
 
+<<<<<<< HEAD
+=======
+  final ValueChanged<bool>? callback;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   Widget build(BuildContext context) {
     return SliverZeroFlexParentDataWidget(
       sliver: _CenteredSliverConstrainedCrossAxis(
+<<<<<<< HEAD
+=======
+        callback: callback,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         maxExtent: maxExtent,
         sliver: sliver,
       ),
@@ -22,20 +35,46 @@ class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
 
 class _CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis_ {
   const _CenteredSliverConstrainedCrossAxis({
+<<<<<<< HEAD
+=======
+    this.callback,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required super.maxExtent,
     required super.sliver,
   });
 
+<<<<<<< HEAD
+=======
+  final ValueChanged<bool>? callback;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   CenteredRenderSliverConstrainedCrossAxis createRenderObject(
     BuildContext context,
   ) {
+<<<<<<< HEAD
     return CenteredRenderSliverConstrainedCrossAxis(maxExtent: maxExtent);
+=======
+    return CenteredRenderSliverConstrainedCrossAxis(
+      callback: callback,
+      maxExtent: maxExtent,
+    );
+  }
+
+  @override
+  void updateRenderObject(
+    BuildContext context,
+    CenteredRenderSliverConstrainedCrossAxis renderObject,
+  ) {
+    super.updateRenderObject(context, renderObject);
+    renderObject.callback = callback;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 }
 
 class CenteredRenderSliverConstrainedCrossAxis
     extends RenderSliverConstrainedCrossAxis {
+<<<<<<< HEAD
   CenteredRenderSliverConstrainedCrossAxis({required super.maxExtent});
 
   Offset _offset = .zero;
@@ -47,6 +86,27 @@ class CenteredRenderSliverConstrainedCrossAxis
       (constraints.crossAxisExtent - geometry!.crossAxisExtent!) / 2,
       0.0,
     );
+=======
+  CenteredRenderSliverConstrainedCrossAxis({
+    this.callback,
+    required super.maxExtent,
+  });
+
+  Offset _offset = .zero;
+
+  ValueChanged<bool>? callback;
+
+  @override
+  void performLayout() {
+    super.performLayout();
+    if (constraints.crossAxisExtent > maxExtent) {
+      _offset = Offset((constraints.crossAxisExtent - maxExtent) / 2, 0.0);
+      callback?.call(true);
+    } else {
+      _offset = .zero;
+      callback?.call(false);
+    }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override

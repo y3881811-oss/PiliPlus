@@ -1,10 +1,16 @@
 import 'dart:async';
 import 'dart:convert' show utf8, jsonDecode;
 import 'dart:io' show Platform, File;
+<<<<<<< HEAD
 import 'dart:math' show min;
 import 'dart:ui';
 
 import 'package:PiliPlus/common/style.dart';
+=======
+
+import 'package:PiliPlus/common/style.dart';
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/progress_bar/segment_progress_bar.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
@@ -40,13 +46,20 @@ import 'package:PiliPlus/pages/common/publish/publish_route.dart';
 import 'package:PiliPlus/pages/search/widgets/search_text.dart';
 import 'package:PiliPlus/pages/sponsor_block/block_mixin.dart';
 import 'package:PiliPlus/pages/video/download_panel/view.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/video/introduction/local/controller.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/video/introduction/pgc/controller.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/controller.dart';
 import 'package:PiliPlus/pages/video/medialist/view.dart';
 import 'package:PiliPlus/pages/video/note/view.dart';
 import 'package:PiliPlus/pages/video/post_panel/view.dart';
 import 'package:PiliPlus/pages/video/send_danmaku/view.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/video/widgets/header_control.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/models/data_source.dart';
 import 'package:PiliPlus/plugin/pl_player/models/heart_beat_type.dart';
@@ -98,6 +111,10 @@ class VideoDetailController extends GetxController
   @override
   late final isUgc = videoType == VideoType.ugc;
   VideoType? _actualVideoType;
+<<<<<<< HEAD
+=======
+  late final localIntroCtr = Get.find<LocalIntroController>(tag: heroTag);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   late final ugcIntroCtr = Get.find<UgcIntroController>(tag: heroTag);
   late final pgcIntroCtr = Get.find<PgcIntroController>(tag: heroTag);
 
@@ -161,7 +178,17 @@ class VideoDetailController extends GetxController
     player.setProperty('video-rotate', _rotate.toString());
   }
 
+<<<<<<< HEAD
   late final headerCtrKey = GlobalKey<TimeBatteryMixin>();
+=======
+  VoidCallback? onShowSettingSheet;
+  AnimationController? _toolbarAnimCtr;
+  AnimationController get toolbarAnimCtr =>
+      _toolbarAnimCtr ??= AnimationController(
+        vsync: this,
+        duration: const Duration(milliseconds: 100),
+      );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   Box setting = GStorage.setting;
 
@@ -190,6 +217,7 @@ class VideoDetailController extends GetxController
   ScrollController? _scrollCtr;
   ScrollController get scrollCtr => _scrollCtr ??= ScrollController();
 
+<<<<<<< HEAD
   late bool isExpanding = false;
   late bool isCollapsing = false;
 
@@ -204,11 +232,29 @@ class VideoDetailController extends GetxController
         vsync: this,
         duration: const Duration(milliseconds: 200),
       )..addListener(_animListener));
+=======
+  late double minVideoHeight;
+  late double maxVideoHeight;
+  late double videoHeight;
+  double? tmpVideoHeight;
+  late double lastPinnedHeight = maxVideoHeight;
+
+  void onSetVideoConstraints(
+    double videoHeight,
+    double minVideoHeight,
+    double maxVideoHeight,
+  ) {
+    this.videoHeight = videoHeight;
+    this.minVideoHeight = minVideoHeight;
+    this.maxVideoHeight = maxVideoHeight;
+  }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   void refreshPage() {
     scrollKey.currentState?.refresh();
   }
 
+<<<<<<< HEAD
   void _animListener() {
     if (animationController.isForwardOrCompleted) {
       _calcAnimHeight();
@@ -238,6 +284,13 @@ class VideoDetailController extends GetxController
   }
 
   bool _needAnimOnDimensionChanged(bool isVertical) {
+=======
+  void animToTop([_]) {
+    scrollKey.currentState?.animToTop();
+  }
+
+  bool _needRefreshOnDimensionChanged(bool isVertical) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     if (isFullScreen) {
       if (PlatformUtils.isMobile) {
         plPlayerController.changeOrientation(isVertical: isVertical);
@@ -269,6 +322,7 @@ class VideoDetailController extends GetxController
           return;
         }
       }
+<<<<<<< HEAD
       final isVertical = height > width;
       if (_scrollCtr?.hasClients != true) {
         videoHeight = isVertical ? maxVideoHeight : minVideoHeight;
@@ -291,12 +345,35 @@ class VideoDetailController extends GetxController
               );
             }
             this.videoHeight = maxVideoHeight;
+=======
+      final newIsVertical = height > width;
+      if (_scrollCtr?.hasClients != true) {
+        videoHeight = newIsVertical ? maxVideoHeight : minVideoHeight;
+        if (isVertical.rawValue != newIsVertical) {
+          isVertical.value = newIsVertical;
+          _needRefreshOnDimensionChanged(newIsVertical);
+        }
+        return;
+      }
+      if (isVertical.rawValue != newIsVertical) {
+        isVertical.value = newIsVertical;
+        final newVideoHeight = newIsVertical ? maxVideoHeight : minVideoHeight;
+        if (videoHeight != newVideoHeight) {
+          if (newVideoHeight > videoHeight) {
+            // current minVideoHeight
+            videoHeight = maxVideoHeight;
+            if (_needRefreshOnDimensionChanged(newIsVertical)) {
+              tmpVideoHeight = maxVideoHeight;
+              refreshPage();
+            }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           } else {
             // current maxVideoHeight
             final currentHeight = (maxVideoHeight - scrollCtr.offset)
                 .toPrecision(2);
             double minVideoHeightPrecise = minVideoHeight.toPrecision(2);
             if (currentHeight == minVideoHeightPrecise) {
+<<<<<<< HEAD
               this.videoHeight = minVideoHeight;
               if (_needAnimOnDimensionChanged(isVertical)) {
                 isExpanding = true;
@@ -320,13 +397,40 @@ class VideoDetailController extends GetxController
                 );
               }
               this.videoHeight = minVideoHeight;
+=======
+              videoHeight = minVideoHeight;
+              if (_needRefreshOnDimensionChanged(newIsVertical)) {
+                tmpVideoHeight = minVideoHeight;
+                refreshPage();
+              }
+            } else if (currentHeight < minVideoHeightPrecise) {
+              // expand
+              videoHeight = minVideoHeight;
+              if (_needRefreshOnDimensionChanged(newIsVertical)) {
+                tmpVideoHeight = minVideoHeight;
+                refreshPage();
+              }
+            } else {
+              // collapse
+              videoHeight = minVideoHeight;
+              if (_needRefreshOnDimensionChanged(newIsVertical)) {
+                tmpVideoHeight = minVideoHeight;
+                refreshPage();
+              }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             }
           }
         }
       } else {
+<<<<<<< HEAD
         if (scrollCtr.offset != 0) {
           isExpanding = true;
           animationController.forward(from: 1 - scrollCtr.offset / videoHeight);
+=======
+        if (scrollCtr.offset != 0 && autoPlay) {
+          tmpVideoHeight = maxVideoHeight;
+          refreshPage();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         }
       }
     } catch (_) {}
@@ -585,7 +689,11 @@ class VideoDetailController extends GetxController
   int get currPosInMilliseconds =>
       defaultST?.inMilliseconds ?? plPlayerController.positionInMilliseconds;
   @override
+<<<<<<< HEAD
   Future<void> seekTo(Duration duration) => plPlayerController.seekTo(duration);
+=======
+  Future<void> onSeek(Duration duration) => plPlayerController.seekTo(duration);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   Widget buildItem(Object item, Animation<double> animation) {
@@ -764,7 +872,11 @@ class VideoDetailController extends GetxController
     await plPlayerController.setDataSource(
       isFileSource
           ? FileSource(
+<<<<<<< HEAD
               dir: args['dirPath'],
+=======
+              dir: entry.entryDirPath,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               typeTag: entry.typeTag!,
               isMp4: entry.mediaType == 1,
               hasDashAudio: entry.hasDashAudio,
@@ -1299,11 +1411,19 @@ class VideoDetailController extends GetxController
     introScrollCtr = null;
     tabCtr.dispose();
     _scrollCtr?.dispose();
+<<<<<<< HEAD
     animController
       ?..removeListener(_animListener)
       ..dispose();
     subtitles.clear();
     vttSubtitles.clear();
+=======
+    subtitles.clear();
+    vttSubtitles.clear();
+    _toolbarAnimCtr?.dispose();
+    _toolbarAnimCtr = null;
+    onShowSettingSheet = null;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.onClose();
   }
 
@@ -1450,7 +1570,11 @@ class VideoDetailController extends GetxController
   void toAudioPage() {
     int? id;
     int? extraId;
+<<<<<<< HEAD
     PlaylistSource from = PlaylistSource.UP_ARCHIVE;
+=======
+    PlaylistSource from = .UP_ARCHIVE;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     if (isPlayAll) {
       id = args['mediaId'];
       extraId = sourceType.extraId;
@@ -1460,7 +1584,11 @@ class VideoDetailController extends GetxController
         id = ugcIntroCtr.videoDetail.value.ugcSeason?.id;
         if (id != null) {
           extraId = 8;
+<<<<<<< HEAD
           from = PlaylistSource.MEDIA_LIST;
+=======
+          from = .MEDIA_LIST;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         }
       } catch (_) {}
     }
@@ -1473,7 +1601,17 @@ class VideoDetailController extends GetxController
       heroTag: _autoPlay.value ? heroTag : null,
       start: playedTime,
       audioUrl: audioUrl,
+<<<<<<< HEAD
       extraId: extraId,
+=======
+      grpc: false,
+      extraId: extraId,
+      offline: isFileSource,
+      playlist: isFileSource
+          ? List<BiliDownloadEntryInfo>.from(localIntroCtr.list)
+          : null,
+      index: isFileSource ? localIntroCtr.index.rawValue : null,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
@@ -1519,22 +1657,36 @@ class VideoDetailController extends GetxController
           .followedBy(downloadService.waitDownloadQueue)
           .map((e) => e.cid)
           .toSet();
+<<<<<<< HEAD
       final targetCid = isUgc ? ugcIntroCtr.seasonCid ?? cid.value : cid.value;
+=======
+      final targetCid = isUgc && videoDetail?.hasSeason == true
+          ? ugcIntroCtr.seasonCid ?? cid.value
+          : cid.value;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       final index = episodes.indexWhere((e) => e.cid == targetCid);
 
       showModalBottomSheet(
         context: context,
         useSafeArea: true,
         isScrollControlled: true,
+<<<<<<< HEAD
         constraints: BoxConstraints(
           maxWidth: min(640, MediaQuery.shortestSideOf(context)),
         ),
+=======
+        constraints: const BoxConstraints(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         builder: (context) {
           final maxChildSize =
               PlatformUtils.isMobile && !MediaQuery.isPortraitOf(context)
               ? 1.0
               : 0.7;
+<<<<<<< HEAD
           return DraggableScrollableSheet(
+=======
+          final child = DraggableScrollableSheet(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             snap: true,
             expand: false,
             minChildSize: 0,
@@ -1553,6 +1705,10 @@ class VideoDetailController extends GetxController
               cidSet: cidSet,
             ),
           );
+<<<<<<< HEAD
+=======
+          return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         },
       );
     }

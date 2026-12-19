@@ -3,6 +3,10 @@ import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/grpc/bilibili/app/im/v1.pb.dart'
     show KeywordBlockingItem;
 import 'package:PiliPlus/http/loading_state.dart';
@@ -94,12 +98,19 @@ class _WhisperBlockPageState extends State<WhisperBlockPage> {
                       ),
                     ),
                   ),
+<<<<<<< HEAD
                   Padding(
                     padding: EdgeInsets.only(
                       left: 25,
                       right: 25,
                       bottom: MediaQuery.viewPaddingOf(context).bottom + 10,
                     ),
+=======
+                  ViewSafeArea.bottom(
+                    minLeft: 25,
+                    minRight: 25,
+                    minBottom: 10,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     child: FilledButton.tonal(
                       onPressed: _onAdd,
                       child: const Row(

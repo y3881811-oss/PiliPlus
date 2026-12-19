@@ -30,12 +30,20 @@ class MemberShopItem extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             LayoutBuilder(
               builder: (context, constraints) => NetworkImgLayer(
                 borderRadius: const .vertical(top: .circular(6)),
                 src: item.cover?.url,
                 width: constraints.maxWidth,
                 height: constraints.maxWidth,
+=======
+            AspectRatio(
+              aspectRatio: 1,
+              child: NetworkImgLayer.adaptive(
+                src: item.cover?.url,
+                borderRadius: const .vertical(top: .circular(6)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
             ),
             Padding(

@@ -10,6 +10,10 @@ import 'package:flutter/rendering.dart'
         RenderBoxContainerDefaultsMixin,
         BoxHitTestResult;
 import 'package:material_ui/material_ui.dart';
+<<<<<<< HEAD
+=======
+import 'package:piliplus_share/resize_image/image.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class SliverHotKeyword extends StatelessWidget {
   final List<SearchTrendingItemModel> hotSearchList;
@@ -27,9 +31,12 @@ class SliverHotKeyword extends StatelessWidget {
       color: ColorScheme.of(context).outline,
     );
 
+<<<<<<< HEAD
     late final cacheHeight = (MediaQuery.devicePixelRatioOf(context) * 15.0)
         .round();
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return SliverToBoxAdapter(
       child: _HotKeywordGrid(
         mainAxisSpacing: 5,
@@ -65,19 +72,31 @@ class SliverHotKeyword extends StatelessWidget {
                               padding: const .only(left: 4),
                               child: CachedNetworkImage(
                                 height: 15,
+<<<<<<< HEAD
                                 memCacheHeight: cacheHeight,
                                 imageUrl: ImageUtils.thumbnailUrl(i.icon!),
                                 placeholder: (_, _) => const SizedBox.shrink(),
+=======
+                                isCacheWidth: false,
+                                imageUrl: ImageUtils.thumbnailUrl(i.icon!),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                               ),
                             )
                           else if (i.showLiveIcon == true)
                             Padding(
                               padding: const .only(left: 4),
+<<<<<<< HEAD
                               child: Image.asset(
                                 Assets.livingRect,
                                 width: 48,
                                 height: 15,
                                 cacheHeight: cacheHeight,
+=======
+                              child: ResizedImage.asset(
+                                Assets.livingRect,
+                                width: 48,
+                                height: 15,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                               ),
                             )
                           else if (i.recommendReason?.isNotEmpty == true)

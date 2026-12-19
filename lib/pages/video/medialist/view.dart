@@ -7,6 +7,10 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/image_save.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models/common/badge_type.dart';
 import 'package:PiliPlus/models/common/stat_type.dart';
 import 'package:PiliPlus/models_new/media_list/media_list.dart';
@@ -145,11 +149,16 @@ class _MediaListPanelState extends State<MediaListPanel>
       controller: scrollController,
       physics: const AlwaysScrollableScrollPhysics(),
       slivers: [
+<<<<<<< HEAD
         SliverPadding(
           padding: EdgeInsets.only(
             top: 7,
             bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
           ),
+=======
+        ViewSliverSafeArea.bottom(
+          minTop: 7,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           sliver: Obx(
             () => SliverFixedExtentList.builder(
               itemExtent: 112,

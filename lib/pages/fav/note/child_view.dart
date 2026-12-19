@@ -2,6 +2,11 @@ import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/fav/fav_note/list.dart';
 import 'package:PiliPlus/pages/fav/note/controller.dart';
@@ -37,7 +42,10 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
   Widget build(BuildContext context) {
     super.build(context);
     final theme = Theme.of(context);
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return PgcLayout(
       body: refreshIndicator(
         onRefresh: _favNoteController.onRefresh,
@@ -45,8 +53,12 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
           controller: _favNoteController.scrollController,
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(bottom: padding.bottom + 100),
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(
                 () => _buildBody(_favNoteController.loadingState.value),
               ),
@@ -60,8 +72,12 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
               ? const Offset(0, -1)
               : Offset.zero,
           duration: const Duration(milliseconds: 150),
+<<<<<<< HEAD
           child: Container(
             padding: .only(bottom: padding.bottom),
+=======
+          child: DecoratedBox(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             decoration: BoxDecoration(
               color: theme.colorScheme.onInverseSurface,
               border: Border(
@@ -71,6 +87,7 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
                 ),
               ),
             ),
+<<<<<<< HEAD
             child: Row(
               children: [
                 const SizedBox(width: 16),
@@ -127,6 +144,66 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
                 ),
                 const SizedBox(width: 16),
               ],
+=======
+            child: ViewSafeArea.bottom(
+              child: Row(
+                children: [
+                  const SizedBox(width: 16),
+                  iconButton(
+                    size: 32,
+                    tooltip: '取消',
+                    context: context,
+                    icon: const Icon(Icons.clear),
+                    onPressed: _favNoteController.onDisable,
+                  ),
+                  const SizedBox(width: 12),
+                  Obx(
+                    () => Checkbox(
+                      value: _favNoteController.allSelected.value,
+                      onChanged: (value) {
+                        _favNoteController.handleSelect(
+                          checked: !_favNoteController.allSelected.value,
+                          disableSelect: false,
+                        );
+                      },
+                    ),
+                  ),
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () => _favNoteController.handleSelect(
+                      checked: !_favNoteController.allSelected.value,
+                      disableSelect: false,
+                    ),
+                    child: const Padding(
+                      padding: EdgeInsets.only(
+                        top: 14,
+                        bottom: 14,
+                        right: 12,
+                      ),
+                      child: Text('全选'),
+                    ),
+                  ),
+                  const Spacer(),
+                  FilledButton.tonal(
+                    style: TextButton.styleFrom(
+                      visualDensity: VisualDensity.compact,
+                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                    ),
+                    onPressed: () {
+                      if (_favNoteController.checkedCount != 0) {
+                        showConfirmDialog(
+                          context: context,
+                          title: const Text('确定删除已选中的笔记吗？'),
+                          onConfirm: _favNoteController.onRemove,
+                        );
+                      }
+                    },
+                    child: const Text('删除'),
+                  ),
+                  const SizedBox(width: 16),
+                ],
+              ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
           ),
         ),

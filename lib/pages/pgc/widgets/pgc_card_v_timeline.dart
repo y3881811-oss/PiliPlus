@@ -32,6 +32,7 @@ class PgcCardVTimeline extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             AspectRatio(
               aspectRatio: Style.aspectRatio3x4,
               child: LayoutBuilder(
@@ -62,6 +63,31 @@ class PgcCardVTimeline extends StatelessWidget {
                   );
                 },
               ),
+=======
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                AspectRatio(
+                  aspectRatio: Style.aspectRatio3x4,
+                  child: NetworkImgLayer.adaptive(
+                    src: item.cover,
+                    borderRadius: Style.mdRadius,
+                  ),
+                ),
+                if (item.follow == 1)
+                  const PBadge(
+                    text: '已追番',
+                    right: 6,
+                    top: 6,
+                  ),
+                PBadge(
+                  text: '${item.pubTime}',
+                  left: 6,
+                  bottom: 6,
+                  type: PBadgeType.gray,
+                ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
             content(context),
           ],

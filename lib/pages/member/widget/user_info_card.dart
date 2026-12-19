@@ -1,6 +1,10 @@
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/avatars.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/button/style.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
@@ -18,12 +22,21 @@ import 'package:PiliPlus/models_new/space/space/followings_followed_upper.dart';
 import 'package:PiliPlus/models_new/space/space/images.dart';
 import 'package:PiliPlus/models_new/space/space/live.dart';
 import 'package:PiliPlus/models_new/space/space/pr_info.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/models_new/space/space/space_tag.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models_new/space/space/top.dart';
 import 'package:PiliPlus/pages/fan/view.dart';
 import 'package:PiliPlus/pages/follow/view.dart';
 import 'package:PiliPlus/pages/follow_type/followed/view.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/member/widget/header_layout_widget.dart';
 import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
+=======
+import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
+import 'package:PiliPlus/pages/member/widget/profile_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/member_guard/view.dart';
 import 'package:PiliPlus/pages/member_upower_rank/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
@@ -31,7 +44,11 @@ import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/bili_colors.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 import 'package:PiliPlus/utils/color_utils.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
@@ -81,6 +98,7 @@ class UserInfoCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final colorScheme = Theme.of(context).colorScheme;
     final isLight = colorScheme.isLight;
     final width = MediaQuery.widthOf(context);
@@ -93,6 +111,48 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+=======
+    final colorScheme = ColorScheme.of(context);
+    final isLight = colorScheme.isLight;
+    final isPortrait = MediaQuery.isPortraitOf(context);
+
+    return ViewSafeArea.horizontal(
+      top: !isPortrait,
+      child: ProfileLayout(
+        header: isPortrait ? _buildHeader(context, colorScheme, isLight) : null,
+        avatar: _buildAvatar(colorScheme),
+        actions: _buildActions(colorScheme),
+        userInfo: Padding(
+          padding: const .symmetric(horizontal: 20),
+          child: Column(
+            crossAxisAlignment: .start,
+            children: _buildUserInfo(context, colorScheme, isLight, isPortrait),
+          ),
+        ),
+        prInfo: card.prInfo?.content?.isNotEmpty == true
+            ? buildPrInfo(context, colorScheme, isLight, card.prInfo!)
+            : null,
+      ),
+    );
+  }
+
+  Widget _buildHeader(BuildContext context, ColorScheme scheme, bool isLight) {
+    final imgUrls = images.collectionTopSimple?.top?.imgUrls;
+    return imgUrls != null && imgUrls.isNotEmpty
+        ? _buildCollectionHeader(context, scheme, isLight, imgUrls)
+        : _buildCommonHeader(
+            context,
+            isLight,
+            (isLight
+                    ? images.imgUrl
+                    : images.nightImgurl.isNullOrEmpty
+                    ? images.imgUrl
+                    : images.nightImgurl)
+                .http2https,
+          );
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget _countWidget({
     required ColorScheme colorScheme,
     required UserInfoType type,
@@ -100,19 +160,31 @@ class UserInfoCard extends StatelessWidget {
     int? count;
     VoidCallback? onTap;
     switch (type) {
+<<<<<<< HEAD
       case UserInfoType.fan:
+=======
+      case .fan:
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         count = card.fans;
         onTap = () => FansPage.toFansPage(
           mid: card.mid,
           name: card.name,
         );
+<<<<<<< HEAD
       case UserInfoType.follow:
+=======
+      case .follow:
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         count = card.attention;
         onTap = () => FollowPage.toFollowPage(
           mid: card.mid,
           name: card.name,
         );
+<<<<<<< HEAD
       case UserInfoType.like:
+=======
+      case .like:
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         count = card.likes?.likeNum;
     }
     void onShowCount() => SmartDialog.showToast(
@@ -148,7 +220,11 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
   List<Widget> _buildLeft(
+=======
+  List<Widget> _buildUserInfo(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     BuildContext context,
     ColorScheme colorScheme,
     bool isLight,
@@ -196,6 +272,7 @@ class UserInfoCard extends StatelessWidget {
         }
       }
     }
+<<<<<<< HEAD
     return Padding(
       padding: const .only(left: 20, right: 20),
       child: Wrap(
@@ -262,12 +339,82 @@ class UserInfoCard extends StatelessWidget {
           ?liveMedal,
         ],
       ),
+=======
+    return Wrap(
+      spacing: 8,
+      runSpacing: 8,
+      crossAxisAlignment: .center,
+      children: [
+        GestureDetector(
+          onTap: () => Utils.copyText(card.name!),
+          child: Text(
+            card.name!,
+            strutStyle: const StrutStyle(
+              height: 1,
+              leading: 0,
+              fontSize: 17,
+              fontWeight: .bold,
+            ),
+            style: TextStyle(
+              height: 1,
+              fontSize: 17,
+              fontWeight: .bold,
+              color: (card.vip?.status ?? -1) > 0 && card.vip?.type == 2
+                  ? colorScheme.vipColor
+                  : null,
+            ),
+          ),
+        ),
+        BiliUtils.levelPicture(
+          card.levelInfo!.currentLevel!,
+          isSeniorMember: card.levelInfo?.identity == 2,
+          height: 11,
+        ),
+        if (card.vip?.status == 1)
+          Container(
+            padding: const .symmetric(horizontal: 8, vertical: 3),
+            decoration: BoxDecoration(
+              borderRadius: Style.mdRadius,
+              color: colorScheme.vipColor,
+            ),
+            child: Text(
+              card.vip?.label?.text ?? '大会员',
+              strutStyle: const StrutStyle(
+                height: 1,
+                leading: 0,
+                fontSize: 10,
+                fontWeight: .bold,
+              ),
+              style: const TextStyle(
+                height: 1,
+                fontSize: 10,
+                color: Colors.white,
+                fontWeight: .bold,
+              ),
+            ),
+          ),
+        // if (card.nameplate?.imageSmall?.isNotEmpty ?? false)
+        //   CachedNetworkImage(
+        //     imageUrl: ImageUtils.thumbnailUrl(card.nameplate!.imageSmall!),
+        //     height: 20,
+        //     placeholder: (context, url) {
+        //       return const SizedBox.shrink();
+        //     },
+        //   ),
+        ?liveMedal,
+      ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
   Widget _buildVerify(ColorScheme colorScheme) {
+<<<<<<< HEAD
     return Container(
       margin: const .only(left: 20, top: 8, right: 20),
+=======
+    Widget child = Container(
+      margin: const .only(top: 8),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       padding: const .symmetric(horizontal: 5, vertical: 2),
       decoration: BoxDecoration(
         borderRadius: const .all(.circular(12)),
@@ -297,7 +444,11 @@ class UserInfoCard extends StatelessWidget {
                         ),
                 ),
               ),
+<<<<<<< HEAD
               const TextSpan(text: ' '),
+=======
+              const TextSpan(text: ' ', style: TextStyle(height: 1)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ],
             TextSpan(
               text: card.officialVerify!.spliceTitle!,
@@ -311,6 +462,7 @@ class UserInfoCard extends StatelessWidget {
         ),
       ),
     );
+<<<<<<< HEAD
   }
 
   Widget _buildSign() {
@@ -318,6 +470,18 @@ class UserInfoCard extends StatelessWidget {
       padding: const .only(left: 20, top: 6, right: 20),
       child: SelectionText(
         card.sign!.trim().replaceAll(RegExp(r'\n{2,}'), '\n'),
+=======
+    return child;
+  }
+
+  static final _regex = RegExp(r'\n{2,}');
+
+  Widget _buildSign() {
+    return Padding(
+      padding: const .only(top: 6),
+      child: SelectionText(
+        card.sign!.trim().replaceAll(_regex, '\n'),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         style: const TextStyle(fontSize: 14),
       ),
     );
@@ -325,6 +489,7 @@ class UserInfoCard extends StatelessWidget {
 
   Widget _buildExtraInfo(ColorScheme colorScheme) {
     final style = TextStyle(
+<<<<<<< HEAD
       fontSize: 12,
       height: 1,
       color: colorScheme.outline,
@@ -332,6 +497,15 @@ class UserInfoCard extends StatelessWidget {
     const strutStyle = StrutStyle(leading: 0, height: 1, fontSize: 12);
     return Padding(
       padding: const .only(left: 20, top: 8, right: 20),
+=======
+      height: 1,
+      fontSize: 12,
+      color: colorScheme.outline,
+    );
+    const strutStyle = StrutStyle(height: 1, leading: 0, fontSize: 12);
+    return Padding(
+      padding: const .only(top: 8),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       child: Wrap(
         spacing: 10,
         runSpacing: 8,
@@ -346,6 +520,7 @@ class UserInfoCard extends StatelessWidget {
             ),
           ),
           ...?card.spaceTag?.map(
+<<<<<<< HEAD
             (item) {
               final hasUri = item.uri?.isNotEmpty ?? false;
               final child = Text(
@@ -393,11 +568,73 @@ class UserInfoCard extends StatelessWidget {
                 );
               },
             ),
+=======
+            (tag) => _buildSpaceTag(colorScheme, tag, style, strutStyle),
+          ),
+          if (hasMedal) _buildMedal(style, strutStyle),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ],
       ),
     );
   }
 
+<<<<<<< HEAD
+=======
+  Widget _buildMedal(TextStyle style, StrutStyle strutStyle) {
+    return Builder(
+      builder: (context) {
+        final medalName = card.medalName;
+        final hasMedalName = medalName != null;
+        return GestureDetector(
+          onTap: hasMedalName
+              ? () => Utils.copyText(medalName)
+              : () async {
+                  final res = await LiveHttp.liveMedalName(card.mid!);
+                  if (res case Success(:final response)) {
+                    if (response != null) {
+                      card.medalName = response;
+                      // ignore: use_build_context_synchronously
+                      context.refresh();
+                    }
+                  } else {
+                    res.toast();
+                  }
+                },
+          child: Text(
+            '粉丝勋章${hasMedalName ? ': $medalName' : ''}',
+            style: style,
+            strutStyle: strutStyle,
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _buildSpaceTag(
+    ColorScheme colorScheme,
+    SpaceTag tag,
+    TextStyle style,
+    StrutStyle strutStyle,
+  ) {
+    final uri = tag.uri;
+    final hasUri = uri != null && uri.isNotEmpty;
+    final child = Text(
+      tag.title ?? '',
+      style: hasUri
+          ? TextStyle(fontSize: 12, color: colorScheme.secondary)
+          : style,
+      strutStyle: strutStyle,
+    );
+    if (hasUri) {
+      return GestureDetector(
+        onTap: () => PiliScheme.routePushFromUrl(uri),
+        child: child,
+      );
+    }
+    return child;
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget _buildBanWidget(ColorScheme colorScheme, bool isLight) {
     return Container(
       width: .infinity,
@@ -405,7 +642,11 @@ class UserInfoCard extends StatelessWidget {
         borderRadius: const .all(.circular(6)),
         color: isLight ? colorScheme.errorContainer : colorScheme.error,
       ),
+<<<<<<< HEAD
       margin: const .only(left: 20, top: 8, right: 20),
+=======
+      margin: const .only(top: 8),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       padding: const .symmetric(horizontal: 8, vertical: 4),
       child: Text.rich(
         TextSpan(
@@ -434,6 +675,7 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
   Column _buildRight(ColorScheme colorScheme) => Column(
     spacing: 5,
     mainAxisSize: .min,
@@ -554,6 +796,135 @@ class UserInfoCard extends StatelessWidget {
       ),
     ],
   );
+=======
+  Column _buildActions(ColorScheme colorScheme) {
+    WidgetStateProperty<Color>? overlayColor_;
+    WidgetStateProperty<Color>? foregroundColor;
+    WidgetStateProperty<Color>? backgroundColor;
+    if (relation != 0) {
+      overlayColor_ = overlayColor(colorScheme.outline);
+      foregroundColor = WidgetStatePropertyAll(colorScheme.outline);
+      backgroundColor = WidgetStatePropertyAll(colorScheme.onInverseSurface);
+    }
+    final follotBtn = FilledButton.tonal(
+      onPressed: !isOwner && relation == -1 ? null : onFollow,
+      style: ButtonStyle(
+        tapTargetSize: .padded,
+        padding: const WidgetStatePropertyAll(.zero),
+        visualDensity: const VisualDensity(vertical: -1.8),
+        overlayColor: overlayColor_,
+        foregroundColor: foregroundColor,
+        backgroundColor: backgroundColor,
+      ),
+      child: Text.rich(
+        TextSpan(
+          children: [
+            if (relation == -1) ...[
+              WidgetSpan(
+                alignment: .middle,
+                child: Icon(
+                  Icons.block,
+                  size: 16,
+                  color: colorScheme.outline,
+                ),
+              ),
+              const TextSpan(text: ' ', style: TextStyle(height: 1)),
+            ] else if (relation != 0 && relation != 128) ...[
+              WidgetSpan(
+                alignment: .middle,
+                child: Icon(
+                  Icons.sort,
+                  size: 16,
+                  color: colorScheme.outline,
+                ),
+              ),
+              const TextSpan(text: ' ', style: TextStyle(height: 1)),
+            ],
+            TextSpan(
+              text: isOwner
+                  ? '编辑资料'
+                  : switch (relation) {
+                      0 || -1 => '关注',
+                      1 => '悄悄关注',
+                      2 => '已关注',
+                      // 3 => '回关',
+                      4 || 6 => '已互关',
+                      128 => '移除黑名单',
+                      -10 => '特别关注', // 该状态码并不是官方状态码
+                      _ => relation.toString(),
+                    },
+            ),
+          ],
+        ),
+      ),
+    );
+
+    return Column(
+      spacing: 5,
+      mainAxisSize: .min,
+      children: [
+        Row(
+          children: UserInfoType.values
+              .map(
+                (e) => Expanded(
+                  child: _countWidget(
+                    colorScheme: colorScheme,
+                    type: e,
+                  ),
+                ),
+              )
+              .expand((child) sync* {
+                yield const SizedBox(
+                  height: 15,
+                  width: 1,
+                  child: VerticalDivider(),
+                );
+                yield child;
+              })
+              .skip(1)
+              .toList(),
+        ),
+        Row(
+          spacing: 10,
+          mainAxisSize: .min,
+          children: [
+            if (!isOwner)
+              IconButton.outlined(
+                onPressed: () {
+                  if (Accounts.main.isLogin) {
+                    int mid = int.parse(card.mid!);
+                    Get.toNamed(
+                      '/whisperDetail',
+                      arguments: {
+                        'talkerId': mid,
+                        'name': card.name,
+                        'face': card.face,
+                        'mid': mid,
+                        'isLive': live?.liveStatus == 1,
+                      },
+                    );
+                  }
+                },
+                icon: const Icon(Icons.mail_outline, size: 21),
+                style: ButtonStyle(
+                  visualDensity: .compact,
+                  tapTargetSize: .shrinkWrap,
+                  padding: const WidgetStatePropertyAll(.zero),
+                  side: WidgetStatePropertyAll(
+                    BorderSide(
+                      width: 1.0,
+                      color: colorScheme.outline.withValues(alpha: 0.3),
+                    ),
+                  ),
+                ),
+              ),
+            Expanded(child: follotBtn),
+          ],
+        ),
+      ],
+    );
+  }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   Widget _buildAvatar(ColorScheme scheme) {
     final pendant = card.pendant?.image;
@@ -586,6 +957,7 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
   Column _buildV(
     BuildContext context,
     ColorScheme scheme,
@@ -623,20 +995,31 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget _buildCollectionHeader(
     BuildContext context,
     ColorScheme scheme,
     bool isLight,
     List<TopImage> imgUrls,
+<<<<<<< HEAD
     double width,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ) {
     if (imgUrls.length == 1) {
       final img = imgUrls.first;
       final title = img.title;
+<<<<<<< HEAD
       Widget child = _buildHeader(
         context,
         isLight,
         width,
+=======
+      Widget child = _buildCommonHeader(
+        context,
+        isLight,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         img.header,
         filter: false,
         fullCover: img.fullCover,
@@ -644,6 +1027,10 @@ class UserInfoCard extends StatelessWidget {
       );
       if (title != null) {
         return Stack(
+<<<<<<< HEAD
+=======
+          fit: .passthrough,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           clipBehavior: .none,
           children: [
             child,
@@ -658,15 +1045,25 @@ class UserInfoCard extends StatelessWidget {
       return child;
     }
     final controller = headerControllerBuilder();
+<<<<<<< HEAD
     final memCacheWidth = width.cacheSize(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return GestureDetector(
       behavior: .opaque,
       onTap: () => PageUtils.imageView(
         initialPage: controller.page?.round() ?? 0,
         imgList: imgUrls.map((e) => SourceModel(url: e.fullCover)).toList(),
         onPageChanged: controller.jumpToPage,
+<<<<<<< HEAD
       ),
       child: Stack(
+=======
+        tag: hashCode.toString(),
+      ),
+      child: Stack(
+        fit: .passthrough,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         clipBehavior: .none,
         children: [
           SizedBox(
@@ -679,6 +1076,7 @@ class UserInfoCard extends StatelessWidget {
               itemBuilder: (context, index) {
                 final img = imgUrls[index];
                 return fromHero(
+<<<<<<< HEAD
                   tag: img.fullCover,
                   child: CachedNetworkImage(
                     fit: .cover,
@@ -687,6 +1085,14 @@ class UserInfoCard extends StatelessWidget {
                     height: kHeaderHeight,
                     width: width,
                     memCacheWidth: memCacheWidth,
+=======
+                  tag: '${img.fullCover}$hashCode',
+                  child: CachedNetworkImage(
+                    fit: .cover,
+                    height: kHeaderHeight,
+                    gaplessPlayback: true,
+                    alignment: Alignment(0.0, img.dy),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     imageUrl: ImageUtils.thumbnailUrl(img.header),
                     fadeInDuration: const Duration(milliseconds: 120),
                     fadeOutDuration: const Duration(milliseconds: 120),
@@ -721,10 +1127,16 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
   Widget _buildHeader(
     BuildContext context,
     bool isLight,
     double width,
+=======
+  Widget _buildCommonHeader(
+    BuildContext context,
+    bool isLight,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     String imgUrl, {
     bool filter = true,
     String? fullCover,
@@ -733,16 +1145,28 @@ class UserInfoCard extends StatelessWidget {
     final img = fullCover ?? imgUrl;
     return GestureDetector(
       behavior: .opaque,
+<<<<<<< HEAD
       onTap: () => PageUtils.imageView(imgList: [SourceModel(url: img)]),
       child: fromHero(
         tag: img,
+=======
+      onTap: () => PageUtils.imageView(
+        imgList: [SourceModel(url: img)],
+        tag: hashCode.toString(),
+      ),
+      child: fromHero(
+        tag: '$img$hashCode',
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: CachedNetworkImage(
           fit: .cover,
           alignment: alignment,
           height: kHeaderHeight,
           gaplessPlayback: true,
+<<<<<<< HEAD
           width: width,
           memCacheWidth: width.cacheSize(context),
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           imageUrl: ImageUtils.thumbnailUrl(imgUrl),
           placeholder: (_, _) =>
               const SizedBox(width: .infinity, height: kHeaderHeight),
@@ -779,7 +1203,10 @@ class UserInfoCard extends StatelessWidget {
         : null;
 
     Widget child = Container(
+<<<<<<< HEAD
       margin: const .only(top: 8),
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       padding: const .symmetric(horizontal: 16, vertical: 10),
       color: ColourUtils.parseColor(
         isLight ? prInfo.bgColor : prInfo.bgColorNight,
@@ -789,9 +1216,15 @@ class UserInfoCard extends StatelessWidget {
           if (icon != null) ...[
             CachedNetworkImage(
               height: 20,
+<<<<<<< HEAD
               memCacheHeight: 20.cacheSize(context),
               imageUrl: ImageUtils.thumbnailUrl(icon),
               placeholder: (_, _) => const SizedBox.shrink(),
+=======
+              isCacheWidth: false,
+              gaplessPlayback: true,
+              imageUrl: ImageUtils.thumbnailUrl(icon),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               fadeInDuration: .zero,
               fadeOutDuration: .zero,
             ),
@@ -815,13 +1248,18 @@ class UserInfoCard extends StatelessWidget {
     );
     if (prInfo.url?.isNotEmpty ?? false) {
       return GestureDetector(
+<<<<<<< HEAD
         onTap: () => PageUtils.handleWebview(prInfo.url!),
+=======
+        onTap: () => PiliScheme.routePushFromUrl(prInfo.url!),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: child,
       );
     }
     return child;
   }
 
+<<<<<<< HEAD
   Column _buildH(BuildContext context, ColorScheme scheme, bool isLight) =>
       Column(
         mainAxisSize: .min,
@@ -861,6 +1299,8 @@ class UserInfoCard extends StatelessWidget {
         ],
       );
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget _buildChargeItem(
     ColorScheme colorScheme,
     List<Owner>? list,
@@ -941,12 +1381,23 @@ class UserInfoCard extends StatelessWidget {
       if (children.length == 1) {
         child = children.first;
       } else {
+<<<<<<< HEAD
         child = isPortrait
             ? Row(mainAxisAlignment: .spaceBetween, children: children)
             : Wrap(spacing: 10, runSpacing: 6, children: children);
       }
       return Padding(
         padding: const .only(left: 20, right: 20, top: 6),
+=======
+        child = Row(
+          spacing: isPortrait ? 0 : 10,
+          mainAxisAlignment: isPortrait ? .spaceBetween : .start,
+          children: children,
+        );
+      }
+      return Padding(
+        padding: const .only(top: 6),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: child,
       );
     }
@@ -961,7 +1412,11 @@ class UserInfoCard extends StatelessWidget {
     final flag = list.length > 3;
     if (flag) list = list.sublist(0, 3);
     Widget child = Padding(
+<<<<<<< HEAD
       padding: const .only(left: 20, top: 6, right: 20),
+=======
+      padding: const .only(top: 6),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       child: Row(
         mainAxisSize: .min,
         children: [

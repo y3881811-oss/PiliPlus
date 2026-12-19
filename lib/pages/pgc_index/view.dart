@@ -3,7 +3,12 @@ import 'package:PiliPlus/common/widgets/animated_height.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/self_sized_horizontal_list.dart';
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_index_condition/data.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_index_condition/sort.dart';
@@ -29,6 +34,19 @@ class _PgcIndexPageState extends State<PgcIndexPage>
     with AutomaticKeepAliveClientMixin {
   late final PgcIndexController _ctr;
 
+<<<<<<< HEAD
+=======
+  late double tagHeight;
+  late ColorScheme colorScheme;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    colorScheme = ColorScheme.of(context);
+    tagHeight = MediaQuery.textScalerOf(context).scale(14) + 2 * 6;
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   void initState() {
     super.initState();
@@ -44,6 +62,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   @override
   Widget build(BuildContext context) {
     super.build(context);
+<<<<<<< HEAD
     final theme = Theme.of(context);
     return widget.indexType == null
         ? SimpleScaffold(
@@ -58,6 +77,17 @@ class _PgcIndexPageState extends State<PgcIndexPage>
     LoadingState<PgcIndexConditionData> loadingState,
   ) {
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+    return widget.indexType == null
+        ? SimpleScaffold(
+            appBar: AppBar(title: const Text('索引')),
+            body: Obx(() => _buildBody(_ctr.conditionState.value)),
+          )
+        : Obx(() => _buildBody(_ctr.conditionState.value));
+  }
+
+  Widget _buildBody(LoadingState<PgcIndexConditionData> loadingState) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return switch (loadingState) {
       Loading() => m3eLoading,
       Success(:final response) => Builder(
@@ -66,8 +96,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
               (response.order?.isNotEmpty == true ? 1 : 0) +
               (response.filter?.length ?? 0);
           if (count == 0) return const SizedBox.shrink();
+<<<<<<< HEAD
           return Padding(
             padding: EdgeInsets.only(left: padding.left, right: padding.right),
+=======
+          return ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             child: CustomScrollView(
               controller: _ctr.scrollController,
               slivers: [
@@ -80,6 +114,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                             curve: Curves.easeInOut,
                             expand: _ctr.isExpand.value,
                             duration: const Duration(milliseconds: 200),
+<<<<<<< HEAD
                             child: _buildSortsWidget(theme, count, response),
                           ),
                         )
@@ -92,6 +127,17 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                     top: 12,
                     bottom: padding.bottom + 100,
                   ),
+=======
+                            child: _buildSortsWidget(count, response),
+                          ),
+                        )
+                      : _buildSortsWidget(count, response),
+                ),
+                ViewSliverSafeArea.bottom(
+                  minLeft: Style.safeSpace,
+                  minTop: Style.safeSpace,
+                  minRight: Style.safeSpace,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   sliver: Obx(() => _buildList(_ctr.loadingState.value)),
                 ),
               ],
@@ -109,7 +155,10 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   }
 
   Widget _buildSortWidget(
+<<<<<<< HEAD
     ThemeData theme,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     int index,
     PgcIndexConditionData data,
     Object item,
@@ -136,6 +185,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
     }
 
     return SearchText(
+<<<<<<< HEAD
       bgColor: isCurr
           ? theme.colorScheme.secondaryContainer
           : Colors.transparent,
@@ -144,6 +194,15 @@ class _PgcIndexPageState extends State<PgcIndexPage>
           : theme.colorScheme.onSurfaceVariant,
       text: text,
       padding: const .symmetric(horizontal: 6, vertical: 3),
+=======
+      height: 1,
+      bgColor: isCurr ? colorScheme.secondaryContainer : Colors.transparent,
+      textColor: isCurr
+          ? colorScheme.onSecondaryContainer
+          : colorScheme.onSurfaceVariant,
+      text: text,
+      padding: const .all(6),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       onTap: (_) => _ctr
         ..indexParams[key] = value
         ..onReload(),
@@ -151,12 +210,20 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   }
 
   Widget _buildSortsWidget(
+<<<<<<< HEAD
     ThemeData theme,
     int count,
     PgcIndexConditionData data,
   ) => Column(
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.start,
+=======
+    int count,
+    PgcIndexConditionData data,
+  ) => Column(
+    mainAxisSize: .min,
+    crossAxisAlignment: .start,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     children: [
       ...List.generate(
         count > 5
@@ -172,6 +239,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                     : data.filter![index - 1].values
               : data.filter![index].values;
           if (item != null && item.isNotEmpty) {
+<<<<<<< HEAD
             return Obx(() {
               // ignore: invalid_use_of_protected_member
               final indexParams = _ctr.indexParams.value;
@@ -190,6 +258,29 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                 itemCount: item.length,
               );
             });
+=======
+            return SizedBox(
+              height: isFirst ? tagHeight : tagHeight + 10,
+              child: Obx(() {
+                // ignore: invalid_use_of_protected_member
+                final indexParams = _ctr.indexParams.value;
+                return ListView.separated(
+                  scrollDirection: .horizontal,
+                  padding: isFirst
+                      ? const .symmetric(horizontal: 12)
+                      : const .fromLTRB(12, 10, 12, 0),
+                  separatorBuilder: (_, _) => const SizedBox(width: 12),
+                  itemBuilder: (context, childIndex) => _buildSortWidget(
+                    index,
+                    data,
+                    item[childIndex],
+                    indexParams,
+                  ),
+                  itemCount: item.length,
+                );
+              }),
+            );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           }
           return const SizedBox.shrink();
         },
@@ -205,13 +296,21 @@ class _PgcIndexPageState extends State<PgcIndexPage>
               children: [
                 Text(
                   _ctr.isExpand.value ? '收起' : '展开',
+<<<<<<< HEAD
                   style: TextStyle(color: theme.colorScheme.outline),
+=======
+                  style: TextStyle(color: colorScheme.outline),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 Icon(
                   _ctr.isExpand.value
                       ? Icons.keyboard_arrow_up
                       : Icons.keyboard_arrow_down,
+<<<<<<< HEAD
                   color: theme.colorScheme.outline,
+=======
+                  color: colorScheme.outline,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
               ],
             ),

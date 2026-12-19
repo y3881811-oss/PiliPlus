@@ -6,6 +6,10 @@ import 'package:PiliPlus/models_new/download/download_info.dart';
 import 'package:PiliPlus/models_new/sponsor_block/segment_item.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/subtitle.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/view_point.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/audio/view.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/common/multi_select/base.dart'
     show MultiSelectData;
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -97,6 +101,39 @@ class BiliDownloadEntryInfo with MultiSelectData {
         entries: [this],
       );
 
+<<<<<<< HEAD
+=======
+  void _toVideoPage() {
+    if (ep case final ep?) {
+      if (ep.from == VideoType.pugv.name) {
+        PageUtils.viewPugv(
+          seasonId: seasonId,
+          epId: ep.episodeId,
+        );
+      } else {
+        PageUtils.viewPgc(
+          seasonId: seasonId,
+          epId: ep.episodeId,
+        );
+      }
+      return;
+    }
+    PageUtils.toVideoPage(
+      aid: avid,
+      bvid: bvid,
+      cid: cid,
+      epId: ep?.episodeId,
+      title: title,
+      cover: cover,
+      isVertical: pageData?.isVertical ?? false,
+    );
+  }
+
+  void _toAudioPage() {
+    AudioPage.toAudioPage(offline: true, cid: cid);
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget moreBtn(ColorScheme colorScheme) => SizedBox(
     width: 29,
     height: 29,
@@ -111,6 +148,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
       itemBuilder: (_) => [
         PopupMenuItem(
           height: 38,
+<<<<<<< HEAD
           child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
           onTap: () {
             if (ep case final ep?) {
@@ -137,6 +175,15 @@ class BiliDownloadEntryInfo with MultiSelectData {
               isVertical: pageData?.isVertical ?? false,
             );
           },
+=======
+          onTap: _toAudioPage,
+          child: const Text('听音频', style: TextStyle(fontSize: 13)),
+        ),
+        PopupMenuItem(
+          height: 38,
+          onTap: _toVideoPage,
+          child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ),
         if (PlatformUtils.isDesktop)
           PopupMenuItem(
@@ -363,7 +410,11 @@ class PageInfo {
   final String? downloadTitle;
   final String? downloadSubtitle;
 
+<<<<<<< HEAD
   bool get cacheWidth => width <= height;
+=======
+  bool get isCacheWidth => width <= height;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   bool get isVertical => rotate == 1 ? width > height : height > width;
 

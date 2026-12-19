@@ -1,12 +1,24 @@
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+=======
+import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/login.dart';
 import 'package:PiliPlus/models/common/setting_type.dart';
 import 'package:PiliPlus/pages/about/view.dart';
 import 'package:PiliPlus/pages/login/controller.dart';
 import 'package:PiliPlus/pages/setting/common_setting.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/setting/setting_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/setting/widgets/multi_select_dialog.dart';
 import 'package:PiliPlus/pages/webdav/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
@@ -108,6 +120,7 @@ class _SettingPageState extends State<SettingPage> {
   @override
   Widget build(BuildContext context) {
     return SimpleScaffold(
+<<<<<<< HEAD
       appBar: AppBar(
         title: _isPortrait ? const Text('设置') : Text(_type.title),
       ),
@@ -137,6 +150,21 @@ class _SettingPageState extends State<SettingPage> {
                   ),
                 ],
               ),
+=======
+      appBar: AppBar(title: _isPortrait ? const Text('设置') : Text(_type.title)),
+      body: ViewSafeArea.horizontal(
+        child: SettingLayout(
+          left: _buildList(),
+          dividerColor: theme.colorScheme.outline.withValues(alpha: 0.1),
+          right: _isPortrait
+              ? null
+              : switch (_type) {
+                  .webdavSetting => const WebDavSettingPage(showAppBar: false),
+                  .about => const AboutPage(showAppBar: false),
+                  _ => CommonSetting(settingType: _type, showAppBar: false),
+                },
+        ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ),
     );
   }
@@ -162,7 +190,11 @@ class _SettingPageState extends State<SettingPage> {
     }
   }
 
+<<<<<<< HEAD
   Color? _getTileColor(ThemeData theme, SettingType type) {
+=======
+  Color? _getTileColor(SettingType type) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     if (_isPortrait) {
       return null;
     } else {
@@ -170,6 +202,7 @@ class _SettingPageState extends State<SettingPage> {
     }
   }
 
+<<<<<<< HEAD
   Widget _buildList(ThemeData theme) {
     final padding = MediaQuery.viewPaddingOf(context);
     TextStyle titleStyle = theme.textTheme.titleMedium!;
@@ -213,6 +246,54 @@ class _SettingPageState extends State<SettingPage> {
           leading: _items.last.icon,
           title: Text(_items.last.type.title, style: titleStyle),
         ),
+=======
+  Widget _buildList() {
+    final titleStyle = theme.textTheme.titleMedium!;
+    final subTitleStyle = theme.textTheme.labelMedium!.copyWith(
+      color: theme.colorScheme.outline,
+    );
+    return CustomScrollView(
+      slivers: [
+        SliverList.list(
+          children: [
+            _buildSearchItem(theme),
+            ..._items
+                .take(_items.length - 1)
+                .map(
+                  (item) => ListTile(
+                    tileColor: _getTileColor(item.type),
+                    onTap: () => _toPage(item.type),
+                    leading: item.icon,
+                    title: Text(item.type.title, style: titleStyle),
+                    subtitle: item.subtitle == null
+                        ? null
+                        : Text(item.subtitle!, style: subTitleStyle),
+                  ),
+                ),
+            ListTile(
+              onTap: () => LoginPageController.switchAccountDialog(context),
+              leading: const Icon(Icons.switch_account_outlined),
+              title: Text('切换账号', style: titleStyle),
+            ),
+            Obx(
+              () => _noAccount.value
+                  ? const SizedBox.shrink()
+                  : ListTile(
+                      leading: const Icon(Icons.logout_outlined),
+                      onTap: () => _logoutDialog(context),
+                      title: Text('退出登录', style: titleStyle),
+                    ),
+            ),
+            ListTile(
+              tileColor: _getTileColor(_items.last.type),
+              onTap: () => _toPage(_items.last.type),
+              leading: _items.last.icon,
+              title: Text(_items.last.type.title, style: titleStyle),
+            ),
+          ],
+        ),
+        const ViewSliverSafeArea.bottom(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ],
     );
   }

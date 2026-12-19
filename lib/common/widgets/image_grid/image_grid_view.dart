@@ -60,6 +60,26 @@ class ImageModel {
       _isLivePhoto ??= enableLivePhoto && liveUrl?.isNotEmpty == true;
 
   static bool enableLivePhoto = Pref.enableLivePhoto;
+<<<<<<< HEAD
+=======
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) {
+      return true;
+    }
+    if (other is ImageModel) {
+      return url == other.url &&
+          width == other.width &&
+          height == other.height &&
+          liveUrl == other.liveUrl;
+    }
+    return false;
+  }
+
+  @override
+  int get hashCode => Object.hash(url, width, height, liveUrl);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 }
 
 class ImageGridView extends StatelessWidget {
@@ -104,6 +124,10 @@ class ImageGridView extends StatelessWidget {
             sources: imgList,
             initIndex: index,
             quality: GlobalData().imgQuality,
+<<<<<<< HEAD
+=======
+            hideSystemBar: false,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           ),
           enableDrag: false,
         );
@@ -239,8 +263,13 @@ class ImageGridView extends StatelessWidget {
                   height: height,
                   borderRadius: borderRadius,
                   alignment: item.isLongPic ? .topCenter : .center,
+<<<<<<< HEAD
                   cacheWidth: item.width <= item.height,
                   getPlaceHolder: () => placeHolder,
+=======
+                  isCacheWidth: item.width <= item.height,
+                  placeHolder: () => placeHolder,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 if (item.isLivePhoto)
                   const PBadge(text: 'Live', right: 8, bottom: 8, type: .gray)

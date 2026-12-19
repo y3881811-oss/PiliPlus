@@ -43,6 +43,10 @@ typedef OpusGridInfo = ({
   int crossAxisCount,
   double childCrossAxisExtent,
   double childMainAxisExtent,
+<<<<<<< HEAD
+=======
+  double crossAxisExtent,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 });
 
 class OpusGridDelegate {
@@ -76,6 +80,10 @@ class OpusGridDelegate {
       crossAxisCount: crossAxisCount,
       childMainAxisExtent: childMainAxisExtent,
       childCrossAxisExtent: childCrossAxisExtent,
+<<<<<<< HEAD
+=======
+      crossAxisExtent: constraints.maxWidth,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
@@ -111,6 +119,10 @@ class OpusGridDelegateFixedMainAxisExtent extends OpusGridDelegate {
       crossAxisCount: crossAxisCount,
       childMainAxisExtent: mainAxisExtent,
       childCrossAxisExtent: childCrossAxisExtent,
+<<<<<<< HEAD
+=======
+      crossAxisExtent: constraints.maxWidth,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 }

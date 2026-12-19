@@ -1,7 +1,10 @@
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
@@ -10,13 +13,21 @@ import 'package:flutter_html/flutter_html.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:material_ui/material_ui.dart';
 
+<<<<<<< HEAD
+=======
+final _heightRegex = RegExp(r'max-height:(\d+)px');
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 Widget htmlRender({
   required BuildContext context,
   dom.Element? element,
   String? html,
   int? imgCount,
   List<String>? imgList,
+<<<<<<< HEAD
   required double maxWidth,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 }) {
   // if (kDebugMode) debugPrint('htmlRender');
   final extensions = [
@@ -37,6 +48,7 @@ Widget htmlRender({
           }
 
           String? clazz = attributes['class'];
+<<<<<<< HEAD
           String? height = RegExp(
             r'max-height:(\d+)px',
           ).firstMatch('${attributes['style']}')?.group(1);
@@ -52,6 +64,31 @@ Widget htmlRender({
             );
           }
           final width = isEmote ? 22.0 : maxWidth;
+=======
+          String? height = _heightRegex
+              .firstMatch('${attributes['style']}')
+              ?.group(1);
+          if (clazz?.contains('cut-off') == true || height != null) {
+            return CachedNetworkImage(
+              gaplessPlayback: true,
+              height: height != null ? double.parse(height) : null,
+              imageUrl: ImageUtils.thumbnailUrl(imgUrl),
+              fit: .contain,
+            );
+          }
+          if (isEmote) {
+            const size = 22.0;
+            return CachedNetworkImage(
+              width: size,
+              height: size,
+              gaplessPlayback: true,
+              imageUrl: ImageUtils.thumbnailUrl(imgUrl, quality: 60),
+              fadeInDuration: const Duration(milliseconds: 120),
+              fadeOutDuration: const Duration(milliseconds: 120),
+              placeholder: (context, url) => Image.asset(Assets.loading),
+            );
+          }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           return GestureDetector(
             onTap: () => PageUtils.imageView(
               imgList: [SourceModel(url: imgUrl)],
@@ -60,11 +97,16 @@ Widget htmlRender({
             child: fromHero(
               tag: imgUrl,
               child: CachedNetworkImage(
+<<<<<<< HEAD
                 width: width,
                 gaplessPlayback: true,
                 height: isEmote ? 22.0 : null,
                 memCacheWidth: width.cacheSize(context),
                 imageUrl: ImageUtils.thumbnailUrl(imgUrl, 60),
+=======
+                gaplessPlayback: true,
+                imageUrl: ImageUtils.thumbnailUrl(imgUrl, quality: 60),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 fadeInDuration: const Duration(milliseconds: 120),
                 fadeOutDuration: const Duration(milliseconds: 120),
                 placeholder: (context, url) => Image.asset(Assets.loading),
@@ -81,6 +123,7 @@ Widget htmlRender({
   final style = {
     'html': Style(
       fontSize: FontSize(16),
+<<<<<<< HEAD
       lineHeight: LineHeight.percent(160),
       letterSpacing: 0.3,
     ),
@@ -125,6 +168,52 @@ Widget htmlRender({
     'strong': Style(fontWeight: FontWeight.bold),
     'figure': Style(
       margin: Margins.zero,
+=======
+      lineHeight: .percent(160),
+      letterSpacing: 0.3,
+    ),
+    'body': Style(margin: .zero, padding: .zero),
+    'a': Style(
+      color: ColorScheme.of(context).primary,
+      textDecoration: .none,
+    ),
+    'br': Style(
+      lineHeight: .percent(-1),
+    ),
+    'p': Style(
+      margin: .only(bottom: 4),
+    ),
+    'span': Style(
+      fontSize: .large,
+      height: Height(1.8),
+    ),
+    'div': Style(height: .auto()),
+    'li > p': Style(
+      display: .inline,
+    ),
+    'li': Style(
+      padding: .only(bottom: 4),
+      textAlign: .justify,
+    ),
+    'img': Style(margin: .only(top: 4, bottom: 4)),
+    'h1,h2': Style(
+      fontSize: .xLarge,
+      fontWeight: .bold,
+      margin: .only(bottom: 8),
+    ),
+    'h3,h4,h5': Style(
+      fontSize: FontSize(16),
+      fontWeight: .bold,
+      margin: .only(bottom: 4),
+    ),
+    'figcaption': Style(
+      fontSize: .large,
+      textAlign: .center,
+    ),
+    'strong': Style(fontWeight: .bold),
+    'figure': Style(
+      margin: .zero,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     ),
   };
   return element != null

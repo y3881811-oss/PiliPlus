@@ -12,9 +12,15 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show BouncingScrollPhysicsExt;
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
+<<<<<<< HEAD
 import 'package:extended_nested_scroll_view/refresh.dart';
 import 'package:flutter/foundation.dart' show clampDouble;
 import 'package:material_ui/material_ui.dart' hide RefreshIndicator;
+=======
+import 'package:flutter/foundation.dart' show clampDouble;
+import 'package:material_ui/material_ui.dart' hide RefreshIndicator;
+import 'package:piliplus_share/refresh_scroll_physics_mixin.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 const kIndicatorSize = 49.0;
 
@@ -520,6 +526,7 @@ class RefreshIndicatorState extends State<RefreshIndicator>
 
     child = RefreshLayout(
       body: child,
+<<<<<<< HEAD
       scale: _scaleFactor,
       position: _positionFactor,
       indicator: _status == null
@@ -532,6 +539,22 @@ class RefreshIndicatorState extends State<RefreshIndicator>
                 backgroundColor: widget.backgroundColor,
                 strokeWidth: widget.strokeWidth,
                 elevation: widget.elevation,
+=======
+      indicator: _status == null
+          ? null
+          : RefreshInficatorLayout(
+              scale: _scaleFactor,
+              position: _positionFactor,
+              child: AnimatedBuilder(
+                animation: _positionController,
+                builder: (context, child) => RefreshProgressIndicator(
+                  value: showIndeterminateIndicator ? null : _value.value,
+                  valueColor: _valueColor,
+                  backgroundColor: widget.backgroundColor,
+                  strokeWidth: widget.strokeWidth,
+                  elevation: widget.elevation,
+                ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
             ),
     );

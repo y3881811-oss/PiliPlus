@@ -2,8 +2,13 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
+<<<<<<< HEAD
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+=======
+import 'package:flutter/rendering.dart';
+import 'package:material_ui/material_ui.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class ReplyThreadedIndentBox extends SingleChildRenderObjectWidget {
   const ReplyThreadedIndentBox({
@@ -142,6 +147,7 @@ class RenderReplyThreadedIndentBox extends RenderBox
 
   @override
   Size computeDryLayout(covariant BoxConstraints constraints) {
+<<<<<<< HEAD
     if (child case final child?) {
       final indent = _indentWidth;
       final childConstraints = constraints.deflateWidth(indent);
@@ -153,10 +159,20 @@ class RenderReplyThreadedIndentBox extends RenderBox
     } else {
       return constraints.constrainDimensions(constraints.maxWidth, 0);
     }
+=======
+    final indent = _indentWidth;
+    final childConstraints = constraints.deflateWidth(indent);
+    final childSize = child!.getDryLayout(childConstraints);
+    return constraints.constrainDimensions(
+      childSize.width + indent,
+      childSize.height,
+    );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
   void performLayout() {
+<<<<<<< HEAD
     if (child case final child?) {
       final indent = _indentWidth;
       final childConstraints = constraints.deflateWidth(indent);
@@ -169,10 +185,21 @@ class RenderReplyThreadedIndentBox extends RenderBox
     } else {
       size = constraints.constrainDimensions(constraints.maxWidth, 0);
     }
+=======
+    final indent = _indentWidth;
+    final childConstraints = constraints.deflateWidth(indent);
+    child!.layout(childConstraints, parentUsesSize: true);
+    final childSize = child!.size;
+    size = constraints.constrainDimensions(
+      childSize.width + indent,
+      childSize.height,
+    );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
+<<<<<<< HEAD
     if (child case final child?) {
       final canvas = context.canvas;
       final paint = Paint();
@@ -272,10 +299,110 @@ class RenderReplyThreadedIndentBox extends RenderBox
       // 6. 子节点右移绘制
       context.paintChild(child, Offset(dragIndentX, offsetY));
     }
+=======
+    final canvas = context.canvas;
+    final paint = Paint();
+    final size = this.size;
+
+    final baseIndentX = offset.dx + _indentWidth;
+    final dragIndentX = baseIndentX + _dragDelta;
+    final lineX = dragIndentX - _halfLineW;
+    final offsetY = offset.dy;
+
+    // 2. 顶部分割线
+    if (_divColor case final div?) {
+      final dy = offsetY + size.height + 0.75;
+      canvas.drawLine(
+        Offset(baseIndentX - _halfLineW, dy),
+        Offset(offset.dx + size.width, dy),
+        paint
+          ..color = div
+          ..strokeWidth = 1.5,
+      );
+    }
+
+    if (_dragDelta < 0) {
+      canvas.clipRect(offset & size);
+    }
+
+    if (lineX >= -_halfLineW) {
+      // 3. 祖先淡点
+      if (_indentDepth > 3) {
+        paint.strokeWidth = 0;
+        final halfH = offsetY + size.height / 2;
+        final base = offset.dx + _dragDelta - dotRadius;
+        for (int k = 3; k < _indentDepth; k += 3) {
+          final circX = base + indentWidthOf(k);
+          if (circX < -dotRadius) continue;
+          canvas.drawCircle(
+            Offset(circX, halfH),
+            dotRadius,
+            paint..color = _colors.elementAtLoop(k).withValues(alpha: .55),
+          );
+        }
+      }
+
+      // 4. 自己的彩线
+      canvas.drawLine(
+        Offset(lineX, offsetY + halfLinePadV),
+        Offset(lineX, offsetY + size.height - halfLinePadV),
+        paint
+          ..color = _colors.elementAtLoop(_indentDepth)
+          ..strokeWidth = lineW
+          ..strokeCap = .round,
+      );
+
+      paint.strokeCap = .butt;
+    } else {
+      paint.color = _colors.elementAt(_indentDepth);
+    }
+
+    // 5. 跳转示意。TODO: 需要更合适的图案
+    if (_dragDelta < 0) {
+      final eX = offset.dx + size.width;
+      final sX = eX + _dragDelta;
+      final rect = Rect.fromLTRB(sX, offsetY, eX, offsetY + size.height);
+      canvas.drawRect(rect, paint..strokeWidth = 0);
+      final triY = math.min(size.height - halfLinePadV * 2, dragMaxOffset);
+      final path = Path()
+        ..moveTo(
+          sX + indentStep + dragMaxOffset / 3,
+          offsetY + halfLinePadV * 2,
+        )
+        ..lineTo(sX + indentStep, offsetY + triY)
+        ..relativeLineTo(40, 0)
+        ..close();
+      canvas
+        ..drawPath(path, paint..color = Colors.white)
+        ..drawLine(
+          Offset(
+            sX + indentStep + dragMaxOffset / 3,
+            offsetY + halfLinePadV * 2,
+          ),
+          Offset(
+            sX + indentStep + dragMaxOffset / 3,
+            offsetY + size.height - halfLinePadV * 2,
+          ),
+          paint,
+        )
+        ..drawLine(
+          Offset(sX + indentStep, offsetY + size.height - halfLinePadV * 2),
+          Offset(
+            sX + indentStep + dragMaxOffset * 2 / 3,
+            offsetY + size.height - halfLinePadV * 2,
+          ),
+          paint,
+        );
+    }
+
+    // 6. 子节点右移绘制
+    context.paintChild(child!, Offset(dragIndentX, offsetY));
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
   bool hitTestChildren(BoxHitTestResult result, {required Offset position}) {
+<<<<<<< HEAD
     if (child case final child?) {
       return result.addWithPaintOffset(
         offset: Offset(_indentWidth + _dragDelta, 0),
@@ -287,6 +414,15 @@ class RenderReplyThreadedIndentBox extends RenderBox
     } else {
       return false;
     }
+=======
+    return result.addWithPaintOffset(
+      offset: Offset(_indentWidth + _dragDelta, 0),
+      position: position,
+      hitTest: (result, transformed) {
+        return child!.hitTest(result, position: transformed);
+      },
+    );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override

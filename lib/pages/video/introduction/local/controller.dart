@@ -3,7 +3,10 @@ import 'package:PiliPlus/models_new/video/video_detail/episode.dart';
 import 'package:PiliPlus/models_new/video/video_detail/stat_detail.dart';
 import 'package:PiliPlus/pages/common/common_intro_controller.dart';
 import 'package:PiliPlus/pages/download/download/controller.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/plugin/pl_player/models/play_repeat.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/services/service_locator.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/scroll_offset_helper.dart';
@@ -44,6 +47,7 @@ class LocalIntroController extends CommonIntroController {
   @override
   void onChangeEpisode(BaseEpisodeItem episode) => throw UnimplementedError();
 
+<<<<<<< HEAD
   late final Set<String> aidSet = {};
 
   @override
@@ -51,12 +55,17 @@ class LocalIntroController extends CommonIntroController {
     aidSet.clear();
     super.onClose();
   }
+=======
+  @override
+  bool get hasEpisodes => list.length > 1;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void onInit() {
     super.onInit();
     videoDetail.value.title = videoDetailCtr.args['title'];
     final controller = Get.find<DownloadController>();
+<<<<<<< HEAD
     final list = <BiliDownloadEntryInfo>[];
     for (final seaon in controller.seasons) {
       for (final page in seaon.pages) {
@@ -69,6 +78,9 @@ class LocalIntroController extends CommonIntroController {
       }
     }
     this.list.value = list;
+=======
+    list = RxList<BiliDownloadEntryInfo>(controller.episodes);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final currCid = videoDetailCtr.cid.value;
     final index = list.indexWhere((e) => e.cid == currCid);
     this.index.value = index;
@@ -76,6 +88,7 @@ class LocalIntroController extends CommonIntroController {
       onVideoDetailChange(list[index]);
     }
     if (index != 0) {
+<<<<<<< HEAD
       SchedulerBinding.instance.addPostFrameCallback((_) {
         final (double offset, double remain) = calcFixedItemOffset(
           index: index,
@@ -108,21 +121,35 @@ class LocalIntroController extends CommonIntroController {
           if (kDebugMode) rethrow;
         }
       });
+=======
+      SchedulerBinding.instance.addPostFrameCallback(jumpToCurr);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     }
   }
 
   final index = (-1).obs;
+<<<<<<< HEAD
   final list = RxList<BiliDownloadEntryInfo>();
 
   @override
   bool nextPlay() {
+=======
+  late final RxList<BiliDownloadEntryInfo> list;
+
+  @override
+  bool nextPlay({bool manual = true}) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final next = index.value + 1;
     if (next < list.length) {
       playIndex(next);
       return true;
     } else {
       final playCtr = videoDetailCtr.plPlayerController;
+<<<<<<< HEAD
       if (playCtr.playRepeat == PlayRepeat.listCycle) {
+=======
+      if (playCtr.playRepeat == .listCycle) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         if (list.length == 1) {
           if (playCtr.videoPlayerController case final ctr?) {
             ctr.seek(Duration.zero).whenComplete(ctr.play);
@@ -157,7 +184,10 @@ class LocalIntroController extends CommonIntroController {
       ..aid = entry.avid
       ..bvid = entry.bvid
       ..cid.value = entry.cid
+<<<<<<< HEAD
       ..args['dirPath'] = entry.entryDirPath
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ..initFileSource(entry)
       ..initPlayerIfNeeded(false);
     videoDetail
@@ -172,4 +202,40 @@ class LocalIntroController extends CommonIntroController {
   void onVideoDetailChange(BiliDownloadEntryInfo entry) {
     videoPlayerServiceHandler?.onVideoDetailChange(entry, entry.cid, heroTag);
   }
+<<<<<<< HEAD
+=======
+
+  void jumpToCurr([_]) {
+    final (double offset, double remain) = calcFixedItemOffset(
+      index: index.rawValue,
+      itemCount: list.length,
+    );
+    try {
+      final state = videoDetailCtr.scrollKey.currentState;
+      final introScrollCtr = videoDetailCtr.introScrollCtr;
+      if (introScrollCtr != null && introScrollCtr.hasClients) {
+        final position = introScrollCtr.positions.last;
+        final adjustOffset = adjustScrollOffset(
+          offset: offset,
+          remain: remain,
+          viewportDimension: position.viewportDimension,
+        );
+        position.jumpTo(adjustOffset);
+      } else if (state != null && state.mounted) {
+        final position =
+            (state.innerController as ExtendedNestedScrollController)
+                .nestedPositions
+                .first;
+        final adjustOffset = adjustScrollOffset(
+          offset: offset,
+          remain: remain,
+          viewportDimension: position.viewportDimension,
+        );
+        position.localJumpTo(adjustOffset);
+      }
+    } catch (_) {
+      if (kDebugMode) rethrow;
+    }
+  }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 }

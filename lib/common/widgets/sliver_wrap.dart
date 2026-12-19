@@ -1,6 +1,15 @@
 import 'dart:math' as math;
 
+<<<<<<< HEAD
 import 'package:flutter/rendering.dart';
+=======
+import 'package:flutter/rendering.dart'
+    show
+        SliverMultiBoxAdaptorParentData,
+        RenderSliverMultiBoxAdaptor,
+        SliverConstraints,
+        SliverGeometry;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:flutter/widgets.dart';
 
 class SliverFixedWrap extends SliverMultiBoxAdaptorWidget {
@@ -182,6 +191,11 @@ class RenderSliverFixedWrap extends RenderSliverMultiBoxAdaptor {
     return true;
   }
 
+<<<<<<< HEAD
+=======
+  double? _crossAxisExtent;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   void performLayout() {
     childManager
@@ -190,6 +204,15 @@ class RenderSliverFixedWrap extends RenderSliverMultiBoxAdaptor {
 
     final constraints = this.constraints;
 
+<<<<<<< HEAD
+=======
+    final crossAxisExtent = constraints.crossAxisExtent;
+    if (_crossAxisExtent != crossAxisExtent) {
+      _crossAxisExtent = crossAxisExtent;
+      markRowsDirty();
+    }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final childConstraints = constraints.toFixedConstraints(_mainAxisExtent);
 
     if (firstChild == null) {

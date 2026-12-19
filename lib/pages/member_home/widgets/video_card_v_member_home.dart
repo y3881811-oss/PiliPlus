@@ -8,6 +8,10 @@ import 'package:PiliPlus/models_new/space/space_archive/item.dart';
 import 'package:PiliPlus/models_new/video/video_detail/dimension.dart';
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/utils/extension/dimension_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/id_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
@@ -51,12 +55,23 @@ class VideoCardVMemberHome extends StatelessWidget {
           }
         }
         if (cid != null) {
+<<<<<<< HEAD
+=======
+          final isVertical =
+              dimension?.isVertical ??
+              videoItem.uri?.isVerticalFromUri ??
+              false;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           PageUtils.toVideoPage(
             bvid: bvid,
             cid: cid,
             cover: videoItem.cover,
             title: videoItem.title,
+<<<<<<< HEAD
             dimension: dimension,
+=======
+            isVertical: isVertical,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           );
         }
         break;
@@ -85,6 +100,7 @@ class VideoCardVMemberHome extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             AspectRatio(
               aspectRatio: Style.aspectRatio,
               child: LayoutBuilder(
@@ -137,6 +153,50 @@ class VideoCardVMemberHome extends StatelessWidget {
                   );
                 },
               ),
+=======
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                AspectRatio(
+                  aspectRatio: Style.aspectRatio,
+                  child: NetworkImgLayer.adaptive(
+                    src: videoItem.cover,
+                    borderRadius: const .vertical(top: .circular(12)),
+                  ),
+                ),
+                if (videoItem.duration > 0)
+                  PBadge(
+                    bottom: 6,
+                    right: 7,
+                    size: PBadgeSize.small,
+                    type: PBadgeType.gray,
+                    text: DurationUtils.formatDuration(
+                      videoItem.duration,
+                    ),
+                  ),
+                if (videoItem.badges?.isNotEmpty == true)
+                  PBadge(
+                    text: videoItem.badges!.map((e) => e.text ?? '').join('|'),
+                    top: 6,
+                    right: 6,
+                    type: videoItem.badges!.first.text == '充电专属'
+                        ? PBadgeType.error
+                        : PBadgeType.primary,
+                  )
+                else if (videoItem.isCooperation == true)
+                  const PBadge(
+                    text: '合作',
+                    top: 6,
+                    right: 6,
+                  )
+                else if (videoItem.isSteins == true)
+                  const PBadge(
+                    text: '互动',
+                    top: 6,
+                    right: 6,
+                  ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
             content(context),
           ],

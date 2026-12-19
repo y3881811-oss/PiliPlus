@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import 'package:PiliPlus/common/style.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/badge.dart';
 import 'package:PiliPlus/common/widgets/image/image_save.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
@@ -36,6 +39,7 @@ class SubItem extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -62,6 +66,25 @@ class SubItem extends StatelessWidget {
                     );
                   },
                 ),
+=======
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  Hero(
+                    tag: heroTag,
+                    child: NetworkImgLayer(
+                      width: 160,
+                      height: 100,
+                      src: item.cover,
+                    ),
+                  ),
+                  PBadge(
+                    right: 6,
+                    top: 6,
+                    text: label,
+                  ),
+                ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               const SizedBox(width: 10),
               content(context),

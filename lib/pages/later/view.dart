@@ -62,7 +62,10 @@ class _LaterPageState extends State<LaterPage>
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Obx(
       () {
         final enableMultiSelect = _baseCtr.enableMultiSelect.value;
@@ -75,6 +78,7 @@ class _LaterPageState extends State<LaterPage>
           },
           child: SimpleScaffold(
             appBar: _buildAppbar(enableMultiSelect),
+<<<<<<< HEAD
             fab: Padding(
               padding: .only(
                 right: kFloatingActionButtonMargin + padding.right,
@@ -111,6 +115,18 @@ class _LaterPageState extends State<LaterPage>
               ),
             ),
             body: ViewSafeArea(
+=======
+            fab: ViewSafeArea.fab(
+              minRight: kFloatingActionButtonMargin,
+              minBottom: kFloatingActionButtonMargin,
+              child: Obx(
+                () => currCtr().loadingState.value.isSuccess
+                    ? _baseCtr.playAllBtn(currCtr().toViewPlayAll)
+                    : const SizedBox.shrink(),
+              ),
+            ),
+            body: ViewSafeArea.horizontal(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               child: Column(
                 children: [
                   TabBar(

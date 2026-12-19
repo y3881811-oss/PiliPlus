@@ -1,9 +1,13 @@
+<<<<<<< HEAD
 import 'dart:math';
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/dialog/report.dart';
@@ -17,6 +21,29 @@ import 'package:PiliPlus/common/widgets/text_more/text_more.dart';
 import 'package:PiliPlus/common/widgets/translucent_row.dart';
 import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
     show ReplyInfo, ReplyControl, Content, Url, ReplyControl_VoteOption, Emote;
+=======
+import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
+import 'package:PiliPlus/common/widgets/dialog/report.dart';
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
+import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
+import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart';
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
+import 'package:PiliPlus/common/widgets/text_ellipsis/text_ellipsis.dart';
+import 'package:PiliPlus/common/widgets/text_more/text_more.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
+    show
+        ReplyInfo,
+        ReplyControl,
+        Content,
+        Url,
+        ReplyControl_VoteOption,
+        Emote,
+        MemberV2_Medal;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/grpc/reply.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/reply.dart';
@@ -26,6 +53,11 @@ import 'package:PiliPlus/pages/dynamics/widgets/vote.dart';
 import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
 import 'package:PiliPlus/pages/save_panel/view.dart';
 import 'package:PiliPlus/pages/video/controller.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/video/reply/widgets/reply_header_layout.dart';
+import 'package:PiliPlus/pages/video/reply/widgets/reply_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/video/reply/widgets/reply_threaded_indent_box.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/zan_grpc.dart';
 import 'package:PiliPlus/pages/video/reply_reply/tree.dart';
@@ -37,7 +69,10 @@ import 'package:PiliPlus/utils/danmaku_utils.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
 import 'package:PiliPlus/utils/extension/iterable_ext.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/extension/selectable_region_ext.dart';
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
@@ -89,6 +124,7 @@ final _colorsDark = [
   Colors.deepPurple.shade900,
 ];
 
+<<<<<<< HEAD
 Widget _replyItemLayout({
   required BuildContext context,
   required Widget content,
@@ -265,12 +301,15 @@ Widget _replyUserNameRow({
   );
 }
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 Widget _replyTextButton({
   required String label,
   required TextStyle textStyle,
   required VoidCallback? onPressed,
   Widget? icon,
 }) {
+<<<<<<< HEAD
   return SizedBox(
     height: 32,
     child: TextButton(
@@ -287,6 +326,21 @@ Widget _replyTextButton({
               ],
             ),
     ),
+=======
+  return TextButton(
+    style: _replyTextButtonStyle,
+    onPressed: onPressed,
+    child: icon == null
+        ? Text(label, style: textStyle)
+        : Row(
+            spacing: 3,
+            mainAxisSize: .min,
+            children: [
+              icon,
+              Text(label, style: textStyle),
+            ],
+          ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   );
 }
 
@@ -296,6 +350,7 @@ Widget _replyTranslateButton({
   required TextStyle textStyle,
   required VoidCallback onPressed,
 }) {
+<<<<<<< HEAD
   return SizedBox(
     height: 32,
     child: TextButton(
@@ -347,6 +402,18 @@ Widget _replySubReplyListLayout({
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: items,
       ),
+=======
+  return TextButton(
+    style: _replyTextButtonStyle,
+    onPressed: onPressed,
+    child: Row(
+      spacing: 3,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(Icons.translate, size: 16, color: color),
+        Text(label, style: textStyle.copyWith(color: color)),
+      ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     ),
   );
 }
@@ -369,10 +436,15 @@ Widget _morePanelLayout({
   required List<Widget> items,
 }) {
   final colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
   return Padding(
     padding: EdgeInsets.only(
       bottom: MediaQuery.viewPaddingOf(context).bottom + 20,
     ),
+=======
+  return ViewSafeArea.bottom(
+    minBottom: 20,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     child: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -405,7 +477,11 @@ class ReplyItemGrpc extends StatelessWidget {
     required this.replyItem,
     required this.replyLevel,
     this.replyReply,
+<<<<<<< HEAD
     this.needDivider = true,
+=======
+    this.needsDivider = true,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     this.onReply,
     this.onDelete,
     this.upMid,
@@ -425,7 +501,11 @@ class ReplyItemGrpc extends StatelessWidget {
   final ReplyInfo replyItem;
   final int replyLevel;
   final void Function(ReplyInfo replyItem, int? rpid)? replyReply;
+<<<<<<< HEAD
   final bool needDivider;
+=======
+  final bool needsDivider;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   final ValueChanged<ReplyInfo>? onReply;
   final void Function(ReplyInfo replyItem, int? subIndex)? onDelete;
   final Int64? upMid;
@@ -451,6 +531,7 @@ class ReplyItemGrpc extends StatelessWidget {
     context: context,
     useSafeArea: true,
     isScrollControlled: true,
+<<<<<<< HEAD
     constraints: BoxConstraints(
       maxWidth: min(640, MediaQuery.shortestSideOf(context)),
     ),
@@ -459,6 +540,16 @@ class ReplyItemGrpc extends StatelessWidget {
       item: replyItem,
       onDelete: onDelete == null ? null : () => onDelete!(replyItem, null),
       isSubReply: false,
+=======
+    constraints: const BoxConstraints(),
+    builder: (context) => ModalBottomSheetLayout.width(
+      child: _morePanel(
+        context: context,
+        item: replyItem,
+        onDelete: onDelete == null ? null : () => onDelete!(replyItem, null),
+        isSubReply: false,
+      ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     ),
   );
 
@@ -466,6 +557,7 @@ class ReplyItemGrpc extends StatelessWidget {
   Widget build(BuildContext context) {
     final colorScheme = ColorScheme.of(context);
 
+<<<<<<< HEAD
     return reason != null
         ? _buildPlaceholder(context, colorScheme)
         : _buildCommon(context, colorScheme);
@@ -614,6 +706,220 @@ class ReplyItemGrpc extends StatelessWidget {
         trailing: trailing,
       ),
       timeLine: Text.rich(
+=======
+    VoidCallback? onTap, onLongpress;
+    final Widget header = _buildHeader(context, colorScheme);
+    Widget? vote;
+    final Widget message;
+    Widget? pictures;
+    Widget? actions;
+    Widget? replies;
+    final divider = needsDivider
+        ? Divider(
+            height: 0.3,
+            color: colorScheme.outline.withValues(alpha: 0.08),
+          )
+        : null;
+
+    if (reason != null) {
+      onTap = () {};
+
+      message = Text(
+        reason!.desc,
+        style: TextStyle(
+          height: 1.75,
+          fontSize: 14,
+          color: colorScheme.error,
+        ),
+      );
+
+      actions = Align(
+        alignment: .topLeft,
+        child: _replyTextButton(
+          label: collapsed == 0 ? '折叠' : '展开 $collapsed 条评论',
+          textStyle: _getActionStyle(colorScheme),
+          onPressed: toggleCollapse,
+        ),
+      );
+    } else {
+      onTap = () => replyReply?.call(replyItem, null);
+      onLongpress = () => _showMore(context);
+
+      final replyControl = replyItem.replyControl;
+
+      vote = replyControl.hasVoteOption()
+          ? _buildVoteOption(colorScheme, replyControl.voteOption)
+          : null;
+
+      int? maxLines;
+      TextOverflow? overflow;
+      if (replyLevel == 1) {
+        maxLines = 6;
+        overflow = .visible;
+      }
+
+      message = TextMore.rich(
+        maxLines: maxLines,
+        overflow: overflow,
+        primary: colorScheme.primary,
+        style: const TextStyle(height: 1.75, fontSize: 14),
+        TextSpan(
+          children: [
+            if (replyControl.isUpTop) ...[
+              const WidgetSpan(
+                alignment: .middle,
+                child: PBadge(
+                  text: 'TOP',
+                  size: .small,
+                  isStack: false,
+                  type: .line_primary,
+                  fontSize: 9,
+                  textScaleFactor: 1,
+                ),
+              ),
+              const TextSpan(text: ' ', style: TextStyle(height: 1)),
+            ],
+            _buildMessage(
+              context,
+              colorScheme,
+              replyItem.content,
+              replyControl,
+            ),
+          ],
+        ),
+      );
+
+      final pics = replyItem.content.pictures;
+      pictures = pics.isNotEmpty
+          ? ImageGridView(
+              picArr: pics
+                  .map(
+                    (item) => ImageModel(
+                      width: item.imgWidth,
+                      height: item.imgHeight,
+                      url: item.imgSrc,
+                    ),
+                  )
+                  .toList(),
+              onViewImage: onViewImage,
+            )
+          : null;
+
+      actions = replyLevel != 0
+          ? _buttonAction(context, colorScheme, replyControl)
+          : null;
+
+      replies = replyLevel == 1 && replyItem.count != .ZERO
+          ? _replyItemRow(context, colorScheme, replyItem.replies)
+          : null;
+    }
+
+    final isTree = depth >= 0;
+
+    Widget child = ReplyLayout(
+      pad: !isTree && replyLevel != 0,
+      header: header,
+      vote: vote,
+      message: message,
+      pictures: pictures,
+      actions: actions,
+      replies: replies,
+      divider: divider,
+    );
+
+    if (isTree) {
+      child = ReplyThreadedIndentBox(
+        depth: depth,
+        colors: colorScheme.isLight ? _colorsLight : _colorsDark,
+        divColor: colorScheme.outline.withValues(alpha: 0.08),
+        onTapLine: toggleCollapse,
+        // onTapDot: (i) => debugPrint('onTapDot: $i'),
+        onScrollLeft: onScrollLeft,
+        child: child,
+      );
+    }
+
+    return Material(
+      type: .transparency,
+      child: InkWell(
+        onTap: onTap,
+        onLongPress: onLongpress,
+        onSecondaryTap: PlatformUtils.isMobile ? null : onLongpress,
+        child: child,
+      ),
+    );
+  }
+
+  void _toUserPage() => Get.toNamed('/member?mid=${replyItem.mid}');
+  Widget _buildHeader(BuildContext context, ColorScheme colorScheme) {
+    final memberV2 = replyItem.memberV2;
+    final vip = memberV2.vip;
+    final garb = memberV2.garb;
+    final basic = memberV2.basic;
+    final senior = memberV2.senior;
+    final official = memberV2.official;
+
+    Widget? garbWidget, fanNum;
+    if (GlobalData().showMedal && garb.hasCardImage()) {
+      garbWidget = CachedNetworkImage(
+        height: kReplyGarbHeight,
+        isCacheWidth: false,
+        gaplessPlayback: true,
+        imageUrl: ImageUtils.safeThumbnailUrl(garb.cardImage),
+      );
+      if (garb.hasCardNumber()) {
+        fanNum = Text(
+          '${garb.fanNumPrefix}\n${garb.cardNumber}',
+          style: TextStyle(
+            fontSize: 8,
+            fontFamily: Assets.digitalNum,
+            color: ColourUtils.parseColor(garb.cardFanColor),
+          ),
+        );
+      }
+    }
+
+    return ReplyHeaderLayout(
+      avatar: PendantAvatar(
+        basic.face,
+        badgeSize: 14,
+        size: kReplyAvatarSize,
+        vipStatus: vip.status.toInt(),
+        officialType: official.hasVerifyType()
+            ? official.verifyType.toInt()
+            : null,
+        pendantImage: garb.hasPendantImage() ? garb.pendantImage : null,
+      ),
+      uname: Row(
+        spacing: 6,
+        mainAxisSize: .min,
+        children: [
+          Flexible(
+            child: Text(
+              basic.name,
+              maxLines: 1,
+              overflow: .ellipsis,
+              style: TextStyle(
+                color: (vip.status > 0 && vip.type == 2)
+                    ? colorScheme.vipColor
+                    : colorScheme.outline,
+                fontSize: 13,
+              ),
+            ),
+          ),
+          BiliUtils.levelPicture(
+            basic.level.toInt(),
+            isSeniorMember: senior.isSeniorMember == 1,
+            height: 11,
+          ),
+          if (replyItem.mid == upMid)
+            const PBadge(text: 'UP', size: .small, isStack: false, fontSize: 9)
+          else if (GlobalData().showMedal && memberV2.hasMedal())
+            _buildFansMedal(memberV2.medal),
+        ],
+      ),
+      ctime: Text.rich(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         maxLines: 1,
         overflow: .ellipsis,
         style: TextStyle(fontSize: 11, color: colorScheme.outline),
@@ -625,6 +931,7 @@ class ReplyItemGrpc extends StatelessWidget {
                 )
               : DateFormatUtils.dateFormat(replyItem.ctime.toInt()),
           children: replyItem.replyControl.hasLocation()
+<<<<<<< HEAD
               ? [
                   TextSpan(
                     text: ' • ${replyItem.replyControl.location}',
@@ -633,6 +940,25 @@ class ReplyItemGrpc extends StatelessWidget {
               : null,
         ),
       ),
+=======
+              ? [TextSpan(text: ' • ${replyItem.replyControl.location}')]
+              : null,
+        ),
+      ),
+      fanNum: fanNum,
+      garb: garbWidget,
+      toUserPage: _toUserPage,
+    );
+  }
+
+  Widget _buildFansMedal(MemberV2_Medal medal) {
+    return MedalWidget(
+      medalName: medal.name,
+      level: medal.level.toInt(),
+      padding: const .symmetric(horizontal: 6, vertical: 1.5),
+      nameColor: DmUtils.decimalToColor(medal.colorName.toInt()),
+      backgroundColor: DmUtils.decimalToColor(medal.colorStart.toInt()),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
@@ -668,6 +994,7 @@ class ReplyItemGrpc extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
   Widget _buildMessageWidget(
     BuildContext context,
     ColorScheme colorScheme,
@@ -723,6 +1050,8 @@ class ReplyItemGrpc extends StatelessWidget {
     );
   }
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   Widget _buildTranslateBtn(
     BuildContext context,
     ColorScheme colorScheme,
@@ -785,12 +1114,19 @@ class ReplyItemGrpc extends StatelessWidget {
     BuildContext context,
     ColorScheme colorScheme,
     ReplyControl replyControl,
+<<<<<<< HEAD
     bool noPad,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   ) {
     final textStyle = _getActionStyle(colorScheme);
 
     Widget? dialogBtn;
+<<<<<<< HEAD
     if (replyLevel == 2 && needDivider && replyItem.id != replyItem.dialog) {
+=======
+    if (replyLevel == 2 && needsDivider && replyItem.id != replyItem.dialog) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       dialogBtn = _replyTextButton(
         label: '查看对话',
         textStyle: textStyle,
@@ -810,9 +1146,15 @@ class ReplyItemGrpc extends StatelessWidget {
       );
     }
 
+<<<<<<< HEAD
     return _replyActionBarLayout(
       noPad: noPad,
       leftButtons: [
+=======
+    return Row(
+      spacing: 2,
+      children: [
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         if (onReply != null)
           _replyTextButton(
             label: '回复',
@@ -843,8 +1185,14 @@ class ReplyItemGrpc extends StatelessWidget {
             style: textStyle.copyWith(color: colorScheme.secondary),
           ),
         ?dialogBtn,
+<<<<<<< HEAD
       ],
       rightButton: ZanButtonGrpc(replyItem: replyItem),
+=======
+        const Spacer(),
+        ZanButtonGrpc(replyItem: replyItem),
+      ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
@@ -856,6 +1204,7 @@ class ReplyItemGrpc extends StatelessWidget {
     final extraRow = replies.length < replyItem.count.toInt();
     final length = replies.length + (extraRow ? 1 : 0);
 
+<<<<<<< HEAD
     return _replySubReplyListLayout(
       context: context,
       items: [
@@ -870,6 +1219,27 @@ class ReplyItemGrpc extends StatelessWidget {
         if (extraRow)
           _buildMoreRepliesRow(colorScheme: colorScheme, length: length),
       ],
+=======
+    return Material(
+      animationDuration: Duration.zero,
+      color: colorScheme.onInverseSurface,
+      borderRadius: const BorderRadius.all(Radius.circular(6)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < replies.length; i++)
+            _buildSubReplyItem(
+              context: context,
+              colorScheme: colorScheme,
+              childReply: replies[i],
+              index: i,
+              length: length,
+            ),
+          if (extraRow)
+            _buildMoreRepliesRow(colorScheme: colorScheme, length: length),
+        ],
+      ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     );
   }
 
@@ -886,6 +1256,7 @@ class ReplyItemGrpc extends StatelessWidget {
       context: context,
       useSafeArea: true,
       isScrollControlled: true,
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -894,6 +1265,16 @@ class ReplyItemGrpc extends StatelessWidget {
         item: childReply,
         onDelete: onDelete == null ? null : () => onDelete!(replyItem, index),
         isSubReply: true,
+=======
+      constraints: const BoxConstraints(),
+      builder: (context) => ModalBottomSheetLayout.width(
+        child: _morePanel(
+          context: context,
+          item: childReply,
+          onDelete: onDelete == null ? null : () => onDelete!(replyItem, index),
+          isSubReply: true,
+        ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       ),
     );
 
@@ -1039,10 +1420,16 @@ class ReplyItemGrpc extends StatelessWidget {
           WidgetSpan(
             child: CachedNetworkImage(
               height: 19,
+<<<<<<< HEAD
               memCacheHeight: 19.cacheSize(context),
               color: colorScheme.primary,
               imageUrl: ImageUtils.thumbnailUrl(url.prefixIcon),
               placeholder: (_, _) => const SizedBox.shrink(),
+=======
+              isCacheWidth: false,
+              color: colorScheme.primary,
+              imageUrl: ImageUtils.thumbnailUrl(url.prefixIcon),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
           ),
         TextSpan(

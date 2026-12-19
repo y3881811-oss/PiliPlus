@@ -72,7 +72,11 @@ class _MainAppState extends PopScopeState<MainApp>
       }
     }
     if (!_mainController.useSideBar) {
+<<<<<<< HEAD
       _mainController.useBottomNav = MediaQuery.isPortraitOf(context);
+=======
+      _mainController.isPortrait = MediaQuery.isPortraitOf(context);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     }
   }
 

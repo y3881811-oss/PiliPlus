@@ -142,6 +142,7 @@ class SeasonInfoItem extends StatelessWidget {
               Stack(
                 clipBehavior: .none,
                 children: [
+<<<<<<< HEAD
                   AspectRatio(
                     aspectRatio: Style.aspectRatio,
                     child: LayoutBuilder(
@@ -151,6 +152,12 @@ class SeasonInfoItem extends StatelessWidget {
                         height: constraints.maxHeight,
                       ),
                     ),
+=======
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: seasonInfo.cover,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   const PBadge(text: '合集', top: 6.0, right: 6.0),
                   PBadge(

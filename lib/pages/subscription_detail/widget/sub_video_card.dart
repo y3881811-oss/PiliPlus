@@ -57,6 +57,7 @@ class SubVideoCardH extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -83,6 +84,25 @@ class SubVideoCardH extends StatelessWidget {
                     );
                   },
                 ),
+=======
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: videoItem.cover,
+                  ),
+                  PBadge(
+                    text: DurationUtils.formatDuration(
+                      videoItem.duration,
+                    ),
+                    right: 6.0,
+                    bottom: 6.0,
+                    type: PBadgeType.gray,
+                  ),
+                ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               const SizedBox(width: 10),
               content(context),

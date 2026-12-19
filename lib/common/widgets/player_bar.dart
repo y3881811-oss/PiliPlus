@@ -22,7 +22,11 @@ import 'package:flutter/rendering.dart'
     show BoxHitTestResult, TransformLayer, BoxParentData;
 import 'package:flutter/widgets.dart';
 
+<<<<<<< HEAD
 enum PlayerBarType { left, right, title }
+=======
+enum PlayerBarType { left, right }
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class PlayerBar
     extends SlottedMultiChildRenderObjectWidget<PlayerBarType, RenderBox> {
@@ -30,12 +34,18 @@ class PlayerBar
     super.key,
     required this.left,
     required this.right,
+<<<<<<< HEAD
     this.title,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   });
 
   final Widget left;
   final Widget right;
+<<<<<<< HEAD
   final Widget? title;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   RenderPlayerBar createRenderObject(BuildContext context) {
@@ -46,7 +56,10 @@ class PlayerBar
   Widget? childForSlot(slot) => switch (slot) {
     .left => left,
     .right => right,
+<<<<<<< HEAD
     .title => title,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   };
 
   @override
@@ -59,7 +72,10 @@ class RenderPlayerBar extends RenderBox
         SlottedLayoutMixin<PlayerBarType> {
   RenderBox get left => childForSlot(.left)!;
   RenderBox get right => childForSlot(.right)!;
+<<<<<<< HEAD
   RenderBox? get title => childForSlot(.title);
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   Iterable<PlayerBarType> get slots => PlayerBarType.values;
@@ -71,6 +87,7 @@ class RenderPlayerBar extends RenderBox
     _transform = null;
     final maxWidth = constraints.maxWidth;
 
+<<<<<<< HEAD
     final title = this.title;
     if (title != null) {
       final c = constraints.loosen();
@@ -103,6 +120,8 @@ class RenderPlayerBar extends RenderBox
       return;
     }
 
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final c = constraints.copyWith(maxWidth: .infinity);
     final left = this.left..layout(c, parentUsesSize: true);
     final right = this.right..layout(c, parentUsesSize: true);

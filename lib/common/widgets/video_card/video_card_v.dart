@@ -98,6 +98,7 @@ class VideoCardV extends StatelessWidget {
             child: Column(
               crossAxisAlignment: .start,
               children: [
+<<<<<<< HEAD
                 AspectRatio(
                   aspectRatio: Style.aspectRatio,
                   child: LayoutBuilder(
@@ -127,6 +128,29 @@ class VideoCardV extends StatelessWidget {
                       );
                     },
                   ),
+=======
+                Stack(
+                  clipBehavior: Clip.none,
+                  children: [
+                    AspectRatio(
+                      aspectRatio: Style.aspectRatio,
+                      child: NetworkImgLayer.adaptive(
+                        src: videoItem.cover,
+                        borderRadius: const .vertical(top: .circular(12)),
+                      ),
+                    ),
+                    if (videoItem.duration > 0)
+                      PBadge(
+                        bottom: 6,
+                        right: 7,
+                        size: .small,
+                        type: .gray,
+                        text: DurationUtils.formatDuration(
+                          videoItem.duration,
+                        ),
+                      ),
+                  ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 content(context),
               ],

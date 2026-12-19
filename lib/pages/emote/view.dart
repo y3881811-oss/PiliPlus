@@ -1,9 +1,17 @@
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/emote_tooltip.dart';
+=======
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarView, platformClampingPhysics;
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/emote/emote.dart';
@@ -179,7 +187,11 @@ class _EmotePanelState extends State<EmotePanel>
                       ),
                     ],
                   ),
+<<<<<<< HEAD
                   SizedBox(height: MediaQuery.viewPaddingOf(context).bottom),
+=======
+                  const ViewSafeArea.bottom(),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ],
               )
             : _errorWidget(),

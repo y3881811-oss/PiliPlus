@@ -1,6 +1,10 @@
 import 'dart:io' show Platform;
 
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/emote_tooltip.dart';
+=======
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart';

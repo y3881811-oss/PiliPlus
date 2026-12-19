@@ -4,6 +4,10 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/video/video_note_list/list.dart';
@@ -14,6 +18,10 @@ import 'package:PiliPlus/pages/webview/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
+<<<<<<< HEAD
+=======
+import 'package:flutter/foundation.dart' show kReleaseMode;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -124,13 +132,18 @@ class _NoteListPageState extends State<NoteListPage>
         ],
       ),
     );
+<<<<<<< HEAD
     if (!Accounts.main.isLogin) {
+=======
+    if (kReleaseMode && !Accounts.main.isLogin) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       return child;
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Expanded(child: child),
+<<<<<<< HEAD
         Container(
           padding: EdgeInsets.only(
             left: 12,
@@ -138,6 +151,9 @@ class _NoteListPageState extends State<NoteListPage>
             top: 6,
             bottom: MediaQuery.viewPaddingOf(context).bottom + 6,
           ),
+=======
+        DecoratedBox(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
           decoration: BoxDecoration(
             color: theme.hoverColor,
             border: Border(
@@ -147,6 +163,7 @@ class _NoteListPageState extends State<NoteListPage>
               ),
             ),
           ),
+<<<<<<< HEAD
           child: Builder(
             builder: (context) => FilledButton.tonal(
               style: FilledButton.styleFrom(
@@ -158,6 +175,24 @@ class _NoteListPageState extends State<NoteListPage>
               ),
               onPressed: () => _onTakeNote(context),
               child: const Text('开始记笔记'),
+=======
+          child: ViewSafeArea.bottom(
+            minLeft: 12,
+            minRight: 12,
+            minTop: 6,
+            child: Builder(
+              builder: (context) => FilledButton.tonal(
+                style: FilledButton.styleFrom(
+                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                  padding: EdgeInsets.zero,
+                  shape: const RoundedRectangleBorder(
+                    borderRadius: BorderRadius.all(Radius.circular(6)),
+                  ),
+                ),
+                onPressed: () => _onTakeNote(context),
+                child: const Text('开始记笔记'),
+              ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
           ),
         ),

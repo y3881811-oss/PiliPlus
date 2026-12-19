@@ -159,6 +159,13 @@ class Request {
     final connectionManager = _enableHttp2
         ? ConnectionManager(
             idleTimeout: const Duration(seconds: 15),
+<<<<<<< HEAD
+=======
+            // 同时声明 http/1.1：只提供 http/1.1 的服务端（RFC 7301 严格实现）
+            // 会抛 DioH2NotSupportedException 并落到 fallbackAdapter，
+            // 否则 TLS 握手阶段就被 no_application_protocol 拒绝。
+            supportedProtocols: const ['h2', 'http/1.1'],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             onClientCreate: enableSystemProxy
                 ? (_, config) => config
                     ..proxy = Uri(
@@ -167,7 +174,11 @@ class Request {
                       port: systemProxyPort,
                     )
                     ..onBadCertificate = (_) => true
+<<<<<<< HEAD
                 : Pref.badCertificateCallback
+=======
+                : kDebugMode || Pref.badCertificateCallback
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ? (_, config) => config.onBadCertificate = (_) => true
                 : null,
           )

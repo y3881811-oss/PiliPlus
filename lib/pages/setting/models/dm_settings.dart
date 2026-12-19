@@ -1,6 +1,10 @@
 import 'dart:math' show max;
 
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/setting/models/model.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/filtering_text.dart';

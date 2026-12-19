@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import 'package:PiliPlus/common/style.dart';
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/image/image_save.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/models_new/fav/fav_folder/list.dart';
@@ -38,6 +41,7 @@ class FavVideoItem extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -52,6 +56,12 @@ class FavVideoItem extends StatelessWidget {
                     );
                   },
                 ),
+=======
+              NetworkImgLayer(
+                width: 160,
+                height: 100,
+                src: item.cover,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               const SizedBox(width: 10),
               content(context),

@@ -99,6 +99,7 @@ class FavVideoCardH extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -145,6 +146,45 @@ class FavVideoCardH extends StatelessWidget {
                     );
                   },
                 ),
+=======
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  NetworkImgLayer(
+                    width: 160,
+                    height: 100,
+                    src: item.cover,
+                  ),
+                  PBadge(
+                    text: DurationUtils.formatDuration(item.duration),
+                    right: 6.0,
+                    bottom: 6.0,
+                    type: PBadgeType.gray,
+                  ),
+                  if (item.type == 12)
+                    const PBadge(
+                      text: '音频',
+                      top: 6.0,
+                      right: 6.0,
+                      type: PBadgeType.gray,
+                    )
+                  else
+                    PBadge(
+                      text: item.ogv?.typeName,
+                      top: 6.0,
+                      right: 6.0,
+                      bottom: null,
+                      left: null,
+                    ),
+                  if (!isSort)
+                    Positioned.fill(
+                      child: selectMask(
+                        colorScheme,
+                        item.checked,
+                      ),
+                    ),
+                ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               ),
               const SizedBox(width: 10),
               content(context, colorScheme, isOwner),

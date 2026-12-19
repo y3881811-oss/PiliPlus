@@ -1,5 +1,9 @@
 import 'package:PiliPlus/models_new/live/live_feed_index/card_data_list_item.dart';
 import 'package:PiliPlus/models_new/live/live_second_list/tag.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 class LiveSecondData {
   int? count;
@@ -15,7 +19,12 @@ class LiveSecondData {
   factory LiveSecondData.fromJson(Map<String, dynamic> json) => LiveSecondData(
     count: json['count'] as int?,
     cardList: (json['list'] as List<dynamic>?)
+<<<<<<< HEAD
         ?.map((e) => CardLiveItem.fromJson(e as Map<String, dynamic>))
+=======
+        ?.whereNotBlocked((e) => e['uid'])
+        .map((e) => CardLiveItem.fromJson(e as Map<String, dynamic>))
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         .toList(),
     newTags: (json['new_tags'] as List<dynamic>?)
         ?.map((e) => LiveSecondTag.fromJson(e as Map<String, dynamic>))

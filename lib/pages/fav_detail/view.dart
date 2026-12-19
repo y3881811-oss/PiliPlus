@@ -5,6 +5,11 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/fav.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/fav_order_type.dart';
@@ -49,12 +54,18 @@ class _FavDetailPageState extends State<FavDetailPage>
     );
   }
 
+<<<<<<< HEAD
   late EdgeInsets padding;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     padding = MediaQuery.viewPaddingOf(context);
+=======
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Obx(
       () {
         final enableMultiSelect = controller.enableMultiSelect.value;
@@ -66,6 +77,7 @@ class _FavDetailPageState extends State<FavDetailPage>
             }
           },
           child: SimpleScaffold(
+<<<<<<< HEAD
             fab: Padding(
               padding: .only(
                 right: kFloatingActionButtonMargin + padding.right,
@@ -98,6 +110,14 @@ class _FavDetailPageState extends State<FavDetailPage>
                           ),
                         ),
                       )
+=======
+            fab: ViewSafeArea.fab(
+              minRight: kFloatingActionButtonMargin,
+              minBottom: kFloatingActionButtonMargin,
+              child: Obx(
+                () => controller.folderInfo.value.mediaCount > 0
+                    ? controller.playAllBtn(controller.toViewPlayAll)
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     : const SizedBox.shrink(),
               ),
             ),
@@ -108,12 +128,17 @@ class _FavDetailPageState extends State<FavDetailPage>
                 controller: controller.scrollController,
                 slivers: [
                   _buildHeader(enableMultiSelect, theme),
+<<<<<<< HEAD
                   SliverPadding(
                     padding: EdgeInsets.only(
                       left: padding.left,
                       right: padding.right,
                       bottom: padding.bottom + 100,
                     ),
+=======
+                  ViewSliverSafeArea.horizontal(
+                    bottom: true,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     sliver: Obx(
                       () => _buildBody(
                         enableMultiSelect,
@@ -361,6 +386,7 @@ class _FavDetailPageState extends State<FavDetailPage>
       color: theme.colorScheme.outline,
     );
     return FlexibleSpaceBar(
+<<<<<<< HEAD
       background: Padding(
         padding: EdgeInsets.only(
           top: kToolbarHeight + padding.top + 10,
@@ -368,6 +394,15 @@ class _FavDetailPageState extends State<FavDetailPage>
           right: 12,
           bottom: 7,
         ),
+=======
+      background: ViewSafeArea.only(
+        top: true,
+        left: true,
+        minTop: kToolbarHeight + 10,
+        minLeft: 12,
+        minRight: 12,
+        minBottom: 7,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         child: SizedBox(
           height: 110,
           child: Obx(

@@ -36,6 +36,7 @@ class FavArticleItem extends StatelessWidget {
                 vertical: 5,
               ),
               child: Row(
+<<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   if (item.cover != null) ...[
@@ -53,6 +54,18 @@ class FavArticleItem extends StatelessWidget {
                     ),
                     const SizedBox(width: 10),
                   ],
+=======
+                spacing: 10,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (item.cover case final cover?)
+                    NetworkImgLayer(
+                      width: 160,
+                      height: 100,
+                      src: cover.url,
+                      isCacheWidth: cover.isCacheWidth,
+                    ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   Expanded(
                     child: Column(
                       mainAxisSize: MainAxisSize.min,

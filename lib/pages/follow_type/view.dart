@@ -29,7 +29,11 @@ abstract class FollowTypePageState<T extends StatefulWidget> extends State<T> {
           physics: const AlwaysScrollableScrollPhysics(),
           // controller: controller.scrollController,
           slivers: [
+<<<<<<< HEAD
             ViewSliverSafeArea(
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(
                 () => _buildBody(theme, controller.loadingState.value),
               ),

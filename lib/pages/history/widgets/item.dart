@@ -60,6 +60,7 @@ class HistoryItem extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+<<<<<<< HEAD
                   AspectRatio(
                     aspectRatio: Style.aspectRatio,
                     child: LayoutBuilder(
@@ -89,6 +90,28 @@ class HistoryItem extends StatelessWidget {
                         );
                       },
                     ),
+=======
+                  Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      NetworkImgLayer(
+                        width: 160,
+                        height: 100,
+                        src: item.cover?.isNotEmpty == true
+                            ? item.cover
+                            : item.covers?.firstOrNull ?? '',
+                      ),
+                      ?item.label,
+                      if (hasDuration)
+                        ...item.progressIndicator(theme.colorScheme),
+                      Positioned.fill(
+                        child: selectMask(
+                          theme.colorScheme,
+                          item.checked,
+                        ),
+                      ),
+                    ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   const SizedBox(width: 10),
                   content(theme),

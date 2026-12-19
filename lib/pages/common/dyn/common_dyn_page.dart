@@ -1,7 +1,11 @@
 import 'package:PiliPlus/common/skeleton/video_reply.dart';
 import 'package:PiliPlus/common/sliver_single_child_delegate.dart';
 import 'package:PiliPlus/common/style.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
@@ -13,13 +17,22 @@ import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/enum_with_label.dart';
 import 'package:PiliPlus/pages/article/widgets/sliver_list.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_controller.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/common/fab_mixin.dart';
 import 'package:PiliPlus/pages/common/reply/reply_footer_mixin.dart';
 import 'package:PiliPlus/pages/common/reply/vote/reply_vote_item.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/reply_item_grpc.dart';
 import 'package:PiliPlus/pages/video/reply_reply/view.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/size_ext.dart';
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+import 'package:PiliPlus/utils/extension/num_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/feed_back.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -85,6 +98,7 @@ abstract class CommonDynPageMultiState<T extends StatefulWidget>
         BaseFabMixin,
         FabMixin,
         ReplyFooterMixin<T, MainListReply>,
+<<<<<<< HEAD
         CommonDynPageMixin<T> {
   late final TabController tabController;
 
@@ -104,6 +118,9 @@ abstract class CommonDynPageMultiState<T extends StatefulWidget>
     super.dispose();
   }
 }
+=======
+        CommonDynPageMixin<T> {}
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 mixin CommonDynPageMixin<T extends StatefulWidget>
     on
@@ -124,17 +141,25 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
   @override
   ColorScheme get colorScheme => theme.colorScheme;
   late bool isPortrait;
+<<<<<<< HEAD
   late double maxWidth;
   late double maxHeight;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+<<<<<<< HEAD
     final size = MediaQuery.sizeOf(context);
     theme = Theme.of(context);
     maxWidth = size.width;
     maxHeight = size.height;
     isPortrait = size.isPortrait;
+=======
+    theme = Theme.of(context);
+    isPortrait = MediaQuery.isPortraitOf(context);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   @override
@@ -276,7 +301,11 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
 
   void replyReply(BuildContext context, ReplyInfo replyItem, int? id) {
     Widget replyReplyPage({bool showBackBtn = true}) {
+<<<<<<< HEAD
       final child = ViewSafeArea(
+=======
+      final child = ViewSafeArea.only(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         left: showBackBtn,
         right: showBackBtn,
         child: VideoReplyReplyPanel(
@@ -325,6 +354,7 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
     );
   }
 
+<<<<<<< HEAD
   Widget ratioWidget(double maxWidth) => IconButton(
     tooltip: '页面比例调节',
     onPressed: () => showDialog(
@@ -353,6 +383,29 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
               },
               onChangeEnd: (_) => GStorage.setting.put(
                 SettingBoxKey.dynamicDetailRatio,
+=======
+  Widget ratioWidget() => IconButton(
+    tooltip: '页面比例调节',
+    onPressed: () => showDialog(
+      context: context,
+      builder: (context) => DynRatioLayout(
+        child: Builder(
+          builder: (context) => Material(
+            type: .transparency,
+            child: Slider(
+              min: 0.1,
+              max: 0.9,
+              divisions: 80,
+              value: controller.ratio,
+              label: controller.ratio.toStringAsPrecision(2),
+              onChanged: (value) {
+                controller.ratio = value.toPrecision(2);
+                context.refresh();
+                setState(() {});
+              },
+              onChangeEnd: (_) => GStorage.setting.put(
+                SettingBoxKey.dynamicDetailRatioV2,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 controller.ratio,
               ),
             ),
@@ -368,11 +421,17 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
       ? const ActionBarLocation()
       : const NoBottomPaddingFabLocation();
 
+<<<<<<< HEAD
   Widget get fabButton => Padding(
     padding: .only(
       right: kFloatingActionButtonMargin + padding.right,
       bottom: kFloatingActionButtonMargin + padding.bottom,
     ),
+=======
+  Widget get fabButton => ViewSafeArea.fab(
+    minRight: kFloatingActionButtonMargin,
+    minBottom: kFloatingActionButtonMargin,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     child: replyButton,
   );
 

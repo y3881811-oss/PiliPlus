@@ -1,8 +1,15 @@
 diff --git a/packages/flutter/lib/src/widgets/image.dart b/packages/flutter/lib/src/widgets/image.dart
+<<<<<<< HEAD
 index 30429ea5e02..b58f4343440 100644
 --- a/packages/flutter/lib/src/widgets/image.dart
 +++ b/packages/flutter/lib/src/widgets/image.dart
 @@ -1148,7 +1148,7 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
+=======
+index 1d6e40dd79e..0aa77398c57 100644
+--- a/packages/flutter/lib/src/widgets/image.dart
++++ b/packages/flutter/lib/src/widgets/image.dart
+@@ -1186,7 +1186,7 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
      _updateInvertColors();
      _resolveImage();
  

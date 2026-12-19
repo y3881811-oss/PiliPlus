@@ -136,7 +136,11 @@ class _ContributionRankTypeState extends State<_ContributionRankType>
           controller: _controller.scrollController,
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
             ViewSliverSafeArea(
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
               sliver: Obx(
                 () => _buildBody(showScore, _controller.loadingState.value),
               ),

@@ -20,14 +20,22 @@ import 'dart:math' as math;
 import 'package:PiliPlus/common/widgets/custom_height_widget.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/rendering/sliver_persistent_header.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/sliver_persistent_header.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/only_layout_widget.dart'
     show LayoutCallback;
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:flutter/foundation.dart';
 import 'package:flutter/rendering.dart' show RenderOpacity, OpacityLayer;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart'
     hide SliverPersistentHeader, SliverPersistentHeaderDelegate;
 
+<<<<<<< HEAD
+=======
+typedef LayoutCallback = void Function(Size size, double topPadding);
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 /// ref [SliverAppBar]
 class _SliverAppBarDelegate extends SliverPersistentHeaderDelegate {
   _SliverAppBarDelegate({
@@ -307,7 +315,13 @@ class DynamicSliverAppBar extends StatelessWidget {
         topPadding + kToolbarHeight + bottomHeight + 1;
 
     return SliverPinnedHeader(
+<<<<<<< HEAD
       onPerformLayout: onPerformLayout,
+=======
+      onPerformLayout: onPerformLayout == null
+          ? null
+          : (size) => onPerformLayout!(size, topPadding),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       delegate: _SliverAppBarDelegate(
         leading: leading,
         automaticallyImplyLeading: automaticallyImplyLeading,

@@ -1,8 +1,32 @@
+<<<<<<< HEAD
+=======
+/*
+ * This file is part of PiliPlus
+ *
+ * PiliPlus is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * PiliPlus is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with PiliPlus.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'dart:async' show Timer;
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/widgets/flutter/vertical_slider.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/audio/controller.dart';
+=======
+import 'package:PiliPlus/pages/audio/base_controller.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 import 'package:get/get.dart';
@@ -14,7 +38,11 @@ class VolumeButton extends StatefulWidget {
     required this.controller,
   });
 
+<<<<<<< HEAD
   final AudioController controller;
+=======
+  final BaseAudioController controller;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   State<VolumeButton> createState() => _VolumeButtonState();

@@ -2,6 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
+<<<<<<< HEAD
 // ignore_for_file: prefer_initializing_formals, uri_does_not_exist_in_doc_import
 
 /// @docImport 'package:flutter/gestures.dart';
@@ -359,6 +360,52 @@ abstract class BaseText extends StatelessWidget {
   /// that, the selection color defaults to [DefaultSelectionStyle.defaultColor]
   /// (semi-transparent grey).
   final Color? selectionColor;
+=======
+import 'dart:ui' as ui show TextHeightBehavior, Hyphens;
+
+import 'package:material_ui/material_ui.dart';
+
+abstract class BaseText extends Text {
+  const BaseText(
+    super.data, {
+    super.key,
+    super.style,
+    super.strutStyle,
+    super.textAlign,
+    super.textDirection,
+    super.locale,
+    super.softWrap,
+    super.overflow,
+    super.textScaler,
+    super.maxLines,
+    super.semanticsLabel,
+    super.semanticsIdentifier,
+    super.textWidthBasis,
+    super.textHeightBehavior,
+    super.hyphens,
+    super.selectionColor,
+  });
+
+  const BaseText.rich(
+    super.textSpan, {
+    super.key,
+    super.style,
+    super.strutStyle,
+    super.textAlign,
+    super.textDirection,
+    super.locale,
+    super.softWrap,
+    super.overflow,
+    super.textScaler,
+    super.maxLines,
+    super.semanticsLabel,
+    super.semanticsIdentifier,
+    super.textWidthBasis,
+    super.textHeightBehavior,
+    super.hyphens,
+    super.selectionColor,
+  }) : super.rich();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
   @override
   Widget build(BuildContext context) {
@@ -396,7 +443,11 @@ abstract class BaseText extends StatelessWidget {
     final StrutStyle? effectiveStrutStyle = strutStyle?.merge(
       StrutStyle(height: lineHeightScaleFactor),
     );
+<<<<<<< HEAD
     final TextScaler textScaler = switch ((this.textScaler, textScaleFactor)) {
+=======
+    final TextScaler textScaler = switch ((super.textScaler, textScaleFactor)) {
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       (final TextScaler textScaler, _) => textScaler,
       // For unmigrated apps, fall back to textScaleFactor.
       (null, final double textScaleFactor) => TextScaler.linear(
@@ -419,6 +470,10 @@ abstract class BaseText extends StatelessWidget {
           textHeightBehavior ??
           defaultTextStyle.textHeightBehavior ??
           DefaultTextHeightBehavior.maybeOf(context),
+<<<<<<< HEAD
+=======
+      hyphens: hyphens ?? ui.Hyphens.manual,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       selectionColor:
           selectionColor ??
           DefaultSelectionStyle.of(context).selectionColor ??
@@ -450,6 +505,10 @@ abstract class BaseText extends StatelessWidget {
     StrutStyle? strutStyle,
     required TextWidthBasis textWidthBasis,
     ui.TextHeightBehavior? textHeightBehavior,
+<<<<<<< HEAD
+=======
+    required ui.Hyphens hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     required Color selectionColor,
     required TextSpan text,
   });

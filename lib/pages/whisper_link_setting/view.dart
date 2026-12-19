@@ -1,5 +1,9 @@
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/msg/im_user_infos/datum.dart';
 import 'package:PiliPlus/models_new/msg/msg_dnd/uid_setting.dart';
@@ -49,6 +53,7 @@ class _WhisperLinkSettingPageState extends State<WhisperLinkSettingPage> {
     );
     return SimpleScaffold(
       appBar: AppBar(title: const Text('聊天设置')),
+<<<<<<< HEAD
       body: ListView(
         padding: EdgeInsets.only(
           bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -85,6 +90,53 @@ class _WhisperLinkSettingPageState extends State<WhisperLinkSettingPage> {
             ),
           ),
           divider,
+=======
+      body: CustomScrollView(
+        slivers: [
+          ViewSliverSafeArea.bottom(
+            sliver: SliverList.list(
+              children: [
+                divider,
+                Obx(
+                  () => _buildUserInfo(
+                    theme,
+                    divider,
+                    _controller.userState.value,
+                  ),
+                ),
+                Obx(
+                  () => _buildSessionSs(
+                    theme,
+                    divider,
+                    divider2,
+                    _controller.sessionSs.value,
+                  ),
+                ),
+                Obx(
+                  () {
+                    if (_controller.sessionSs.value case Success(
+                      :final response,
+                    )) {
+                      return _buildBlockItem(response.followStatus == 128);
+                    }
+                    return const SizedBox.shrink();
+                  },
+                ),
+                divider2,
+                ListTile(
+                  dense: true,
+                  onTap: _controller.report,
+                  title: const Text('举报', style: TextStyle(fontSize: 14)),
+                  trailing: Icon(
+                    Icons.keyboard_arrow_right,
+                    color: theme.colorScheme.outline,
+                  ),
+                ),
+                divider,
+              ],
+            ),
+          ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         ],
       ),
     );

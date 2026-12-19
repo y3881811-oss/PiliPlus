@@ -23,14 +23,21 @@ class RenderParagraphMore extends RenderParagraph {
     required super.textDirection,
     super.softWrap,
     super.overflow,
+<<<<<<< HEAD
     // ignore: deprecated_member_use
     super.textScaleFactor,
+=======
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.textScaler,
     super.maxLines,
     super.locale,
     super.strutStyle,
     super.textWidthBasis,
     super.textHeightBehavior,
+<<<<<<< HEAD
+=======
+    super.hyphens,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.children,
     super.selectionColor,
     super.registrar,

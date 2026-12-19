@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/assets.dart';
@@ -6,6 +7,16 @@ import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dialog/report.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/translucent_row.dart';
+=======
+import 'package:PiliPlus/common/assets.dart';
+import 'package:PiliPlus/common/style.dart';
+import 'package:PiliPlus/common/widgets/button/style.dart';
+import 'package:PiliPlus/common/widgets/dialog/report.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/reply.dart';
@@ -13,14 +24,23 @@ import 'package:PiliPlus/http/user.dart';
 import 'package:PiliPlus/http/video.dart';
 import 'package:PiliPlus/models/dynamics/result.dart';
 import 'package:PiliPlus/pages/dynamics/controller.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/pages/dynamics/widgets/author_panel_layout.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/pages/save_panel/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 import 'package:PiliPlus/utils/color_utils.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/feed_back.dart';
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+import 'package:PiliPlus/utils/extension/theme_ext.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/request_utils.dart';
@@ -57,10 +77,34 @@ class AuthorPanel extends StatelessWidget {
     this.onSetReplySubject,
   });
 
+<<<<<<< HEAD
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final moduleAuthor = item.modules.moduleAuthor!;
+=======
+  void _toUserPage() =>
+      Get.toNamed('/member?mid=${item.modules.moduleAuthor!.mid}');
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = ColorScheme.of(context);
+
+    final moduleAuthor = item.modules.moduleAuthor!;
+
+    final uname = Text(
+      moduleAuthor.name!,
+      maxLines: 1,
+      overflow: .ellipsis,
+      style:
+          moduleAuthor.vip != null &&
+              moduleAuthor.vip!.status > 0 &&
+              moduleAuthor.vip!.type == 2
+          ? TextStyle(color: colorScheme.vipColor)
+          : null,
+    );
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final pubTime = moduleAuthor.pubTs != null
         ? isSave
               ? DateFormatUtils.format(
@@ -69,6 +113,7 @@ class AuthorPanel extends StatelessWidget {
                 )
               : DateFormatUtils.dateFormat(moduleAuthor.pubTs)
         : moduleAuthor.pubTime;
+<<<<<<< HEAD
     Widget? pubTs;
     if (pubTime != null) {
       pubTs = Text(
@@ -240,6 +285,100 @@ class AuthorPanel extends StatelessWidget {
       );
     }
     return header;
+=======
+
+    Widget? pubTs;
+    if (pubTime != null) {
+      final badgeText = moduleAuthor.badgeText;
+      pubTs = Text.rich(
+        maxLines: 1,
+        overflow: .ellipsis,
+        TextSpan(
+          text:
+              '$pubTime${moduleAuthor.pubAction != null ? ' ${moduleAuthor.pubAction}' : ''}',
+          style: TextStyle(fontSize: 11, color: colorScheme.outline),
+          children: badgeText != null && badgeText.isNotEmpty
+              ? [
+                  TextSpan(
+                    text: '    $badgeText',
+                    style: TextStyle(
+                      fontSize: 11,
+                      color: colorScheme.secondary,
+                    ),
+                  ),
+                ]
+              : null,
+        ),
+      );
+    }
+
+    Widget? decorate, fanNum;
+    final moduleTagText = !isDetail ? item.modules.moduleTag?.text : null;
+    if (moduleTagText != null) {
+      decorate = Container(
+        padding: const .symmetric(horizontal: 4, vertical: 2),
+        decoration: BoxDecoration(
+          borderRadius: const .all(.circular(4)),
+          border: .all(width: 1.25, color: colorScheme.primary),
+        ),
+        child: Text(
+          moduleTagText,
+          strutStyle: const StrutStyle(height: 1, leading: 0, fontSize: 12),
+          style: TextStyle(height: 1, fontSize: 12, color: colorScheme.primary),
+        ),
+      );
+    } else {
+      final deco = moduleAuthor.decorate;
+      if (deco != null) {
+        decorate = CachedNetworkImage(
+          height: kDynDecorateHeight,
+          isCacheWidth: false,
+          gaplessPlayback: true,
+          imageUrl: ImageUtils.safeThumbnailUrl(deco.cardUrl),
+        );
+        final fanNumStr = deco.fan?.numStr;
+        if (fanNumStr != null && fanNumStr.isNotEmpty) {
+          fanNum = Text(
+            fanNumStr,
+            style: TextStyle(
+              height: 1,
+              fontSize: 11,
+              fontFamily: Assets.digitalNum,
+              color: ColourUtils.parseColor(deco.fan!.color!),
+            ),
+          );
+        }
+      }
+    }
+
+    final action = !isSave
+        ? SizedBox.square(
+            dimension: kDynActionSize,
+            child: IconButton(
+              tooltip: '更多',
+              onPressed: () => morePanel(context),
+              icon: const Icon(Icons.more_vert_outlined, size: 18),
+              style: const ButtonStyle(padding: WidgetStatePropertyAll(.zero)),
+            ),
+          )
+        : null;
+
+    return AuthorLayout(
+      avatar: PendantAvatar(
+        moduleAuthor.face,
+        size: kDynAvatarSize,
+        pendantImage: moduleAuthor.pendant?.image,
+      ),
+      uname: uname,
+      subtitle: pubTs,
+      fanNum: fanNum,
+      decorate: decorate,
+      action: action,
+      toUserPage: moduleAuthor.type == 'AUTHOR_TYPE_NORMAL'
+          ? _toUserPage
+          : null,
+    );
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   }
 
   void morePanel(BuildContext context) {
@@ -258,12 +397,17 @@ class AuthorPanel extends StatelessWidget {
         );
       }
     } catch (_) {}
+<<<<<<< HEAD
+=======
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     final commentType = item.basic!.commentType;
 
     showModalBottomSheet(
       context: context,
       useSafeArea: true,
       isScrollControlled: true,
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -276,6 +420,15 @@ class AuthorPanel extends StatelessWidget {
           ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
+=======
+      constraints: const BoxConstraints(),
+      builder: (context) {
+        final colorScheme = ColorScheme.of(context);
+        final moduleAuthor = item.modules.moduleAuthor!;
+        final child = ViewSafeArea.bottom(
+          child: Column(
+            mainAxisSize: .min,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             children: [
               InkWell(
                 onTap: Get.back,
@@ -287,7 +440,11 @@ class AuthorPanel extends StatelessWidget {
                       width: 32,
                       height: 3,
                       decoration: BoxDecoration(
+<<<<<<< HEAD
                         color: theme.colorScheme.outline,
+=======
+                        color: colorScheme.outline,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                         borderRadius: const .all(.circular(1.5)),
                       ),
                     ),
@@ -302,9 +459,15 @@ class AuthorPanel extends StatelessWidget {
                   },
                   minLeadingWidth: 0,
                   leading: const Icon(Icons.watch_later_outlined, size: 19),
+<<<<<<< HEAD
                   title: Text(
                     '稍后再看',
                     style: theme.textTheme.titleSmall,
+=======
+                  title: const Text(
+                    '稍后再看',
+                    style: TextStyle(fontSize: 14),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                 ),
               ListTile(
@@ -314,12 +477,24 @@ class AuthorPanel extends StatelessWidget {
                 },
                 minLeadingWidth: 0,
                 leading: const Icon(Icons.save_alt, size: 19),
+<<<<<<< HEAD
                 title: Text('保存动态', style: theme.textTheme.titleSmall!),
               ),
               ListTile(
                 title: Text(
                   '分享动态',
                   style: theme.textTheme.titleSmall,
+=======
+                title: const Text(
+                  '保存动态',
+                  style: TextStyle(fontSize: 14),
+                ),
+              ),
+              ListTile(
+                title: const Text(
+                  '分享动态',
+                  style: TextStyle(fontSize: 14),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 leading: const Icon(Icons.share_outlined, size: 19),
                 onTap: () {
@@ -333,7 +508,11 @@ class AuthorPanel extends StatelessWidget {
               if (BiliUtils.isDynOrArticle(commentType) &&
                   item.modules.moduleDynamic?.major?.blocked == null)
                 ListTile(
+<<<<<<< HEAD
                   title: Text('分享至消息', style: theme.textTheme.titleSmall),
+=======
+                  title: const Text('分享至消息', style: TextStyle(fontSize: 14)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   leading: const Icon(Icons.forward_to_inbox, size: 19),
                   onTap: () {
                     Get.back();
@@ -374,7 +553,11 @@ class AuthorPanel extends StatelessWidget {
               ListTile(
                 title: Text(
                   '临时屏蔽：${moduleAuthor.name}',
+<<<<<<< HEAD
                   style: theme.textTheme.titleSmall,
+=======
+                  style: const TextStyle(fontSize: 14),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 leading: const Icon(Icons.visibility_off_outlined, size: 19),
                 onTap: () {
@@ -402,7 +585,14 @@ class AuthorPanel extends StatelessWidget {
                   },
                   minLeadingWidth: 0,
                   leading: const Icon(CustomIcons.shield_published, size: 19),
+<<<<<<< HEAD
                   title: Text('检查动态', style: theme.textTheme.titleSmall!),
+=======
+                  title: const Text(
+                    '检查动态',
+                    style: TextStyle(fontSize: 14),
+                  ),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
                 if (onSetTop != null)
                   ListTile(
@@ -414,7 +604,11 @@ class AuthorPanel extends StatelessWidget {
                     leading: const Icon(Icons.vertical_align_top, size: 19),
                     title: Text(
                       '${moduleAuthor.isTop == true ? '取消' : ''}置顶',
+<<<<<<< HEAD
                       style: theme.textTheme.titleSmall!,
+=======
+                      style: const TextStyle(fontSize: 14),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     ),
                   ),
                 if (onSetReplySubject != null)
@@ -480,9 +674,15 @@ class AuthorPanel extends StatelessWidget {
                       Icons.mark_unread_chat_alt_outlined,
                       size: 19,
                     ),
+<<<<<<< HEAD
                     title: Text(
                       '互动设置',
                       style: theme.textTheme.titleSmall!,
+=======
+                    title: const Text(
+                      '互动设置',
+                      style: TextStyle(fontSize: 14),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                     ),
                   ),
                 if (onSetPubSetting != null)
@@ -497,16 +697,25 @@ class AuthorPanel extends StatelessWidget {
                           isPrivate,
                           item.idStr,
                         )).isSuccess) {
+<<<<<<< HEAD
                           if (context.mounted) {
                             (context as Element).markNeedsBuild();
                           }
+=======
+                          // ignore: use_build_context_synchronously
+                          context.refresh();
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                         }
                       }
 
                       showDialog(
                         context: context,
                         builder: (context) => SimpleDialog(
+<<<<<<< HEAD
                           clipBehavior: Clip.hardEdge,
+=======
+                          clipBehavior: .hardEdge,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                           contentPadding: const .symmetric(vertical: 12),
                           children: [
                             ListTile(
@@ -533,7 +742,11 @@ class AuthorPanel extends StatelessWidget {
                     },
                     minLeadingWidth: 0,
                     leading: const Icon(Icons.visibility, size: 19),
+<<<<<<< HEAD
                     title: Text('可见范围', style: theme.textTheme.titleSmall!),
+=======
+                    title: const Text('可见范围', style: TextStyle(fontSize: 14)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                 if (onEdit != null)
                   ListTile(
@@ -543,7 +756,11 @@ class AuthorPanel extends StatelessWidget {
                     },
                     minLeadingWidth: 0,
                     leading: const Icon(Icons.edit_note, size: 19),
+<<<<<<< HEAD
                     title: Text('编辑动态', style: theme.textTheme.titleSmall!),
+=======
+                    title: const Text('编辑动态', style: TextStyle(fontSize: 14)),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                 if (onRemove != null)
                   ListTile(
@@ -556,12 +773,17 @@ class AuthorPanel extends StatelessWidget {
                           actions: [
                             TextButton(
                               onPressed: Get.back,
+<<<<<<< HEAD
                               child: Text(
                                 '取消',
                                 style: TextStyle(
                                   color: theme.colorScheme.outline,
                                 ),
                               ),
+=======
+                              style: overlayStyle(colorScheme.outline),
+                              child: const Text('取消'),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                             ),
                             TextButton(
                               onPressed: () {
@@ -577,13 +799,23 @@ class AuthorPanel extends StatelessWidget {
                     minLeadingWidth: 0,
                     leading: Icon(
                       Icons.delete_outline,
+<<<<<<< HEAD
                       color: theme.colorScheme.error,
+=======
+                      color: colorScheme.error,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       size: 19,
                     ),
                     title: Text(
                       '删除',
+<<<<<<< HEAD
                       style: theme.textTheme.titleSmall!.copyWith(
                         color: theme.colorScheme.error,
+=======
+                      style: TextStyle(
+                        fontSize: 14,
+                        color: colorScheme.error,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                       ),
                     ),
                   ),
@@ -592,15 +824,23 @@ class AuthorPanel extends StatelessWidget {
                 ListTile(
                   title: Text(
                     '屏蔽',
+<<<<<<< HEAD
                     style: TextStyle(
                       fontSize: 14,
                       color: theme.colorScheme.error,
                     ),
+=======
+                    style: TextStyle(fontSize: 14, color: colorScheme.error),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   leading: Icon(
                     Icons.error_outline_outlined,
                     size: 19,
+<<<<<<< HEAD
                     color: theme.colorScheme.error,
+=======
+                    color: colorScheme.error,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   onTap: () {
                     Get.back();
@@ -613,14 +853,22 @@ class AuthorPanel extends StatelessWidget {
                 ListTile(
                   title: Text(
                     '举报',
+<<<<<<< HEAD
                     style: theme.textTheme.titleSmall!.copyWith(
                       color: theme.colorScheme.error,
                     ),
+=======
+                    style: TextStyle(fontSize: 14, color: colorScheme.error),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   leading: Icon(
                     Icons.error_outline_outlined,
                     size: 19,
+<<<<<<< HEAD
                     color: theme.colorScheme.error,
+=======
+                    color: colorScheme.error,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                   ),
                   onTap: () {
                     Get.back();
@@ -649,6 +897,7 @@ class AuthorPanel extends StatelessWidget {
                 ),
               const Divider(thickness: 0.1, height: 1),
               ListTile(
+<<<<<<< HEAD
                 onTap: Get.back,
                 minLeadingWidth: 0,
                 dense: true,
@@ -656,11 +905,24 @@ class AuthorPanel extends StatelessWidget {
                   '取消',
                   style: TextStyle(color: theme.colorScheme.outline),
                   textAlign: TextAlign.center,
+=======
+                dense: true,
+                onTap: Get.back,
+                minLeadingWidth: 0,
+                title: Text(
+                  '取消',
+                  style: TextStyle(color: colorScheme.outline),
+                  textAlign: .center,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
                 ),
               ),
             ],
           ),
         );
+<<<<<<< HEAD
+=======
+        return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
       },
     );
   }

@@ -19,10 +19,70 @@ class SpaceOpusItemGrpc extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final flowItemOpus = item.flowItemOpus;
+<<<<<<< HEAD
     final hasPic = flowItemOpus.hasCoverPic();
     final coverPic = hasPic ? flowItemOpus.coverPic : null;
     final hasExtend = item.hasExtend();
     final extend = hasExtend ? item.extend : null;
+=======
+    final hasExtend = item.hasExtend();
+    final extend = hasExtend ? item.extend : null;
+
+    final Widget? cover;
+    final hasPic = flowItemOpus.hasCoverPic();
+    if (hasPic) {
+      final coverPic = flowItemOpus.coverPic;
+      final double aspectRatio;
+      final Alignment alignment;
+      if (coverPic.hasWidth() && coverPic.hasHeight()) {
+        aspectRatio = clampDouble(
+          coverPic.width.toInt() / coverPic.height.toInt(),
+          0.37,
+          1.47,
+        );
+        alignment = aspectRatio >= Style.imgMaxRatio ? .topCenter : .center;
+      } else {
+        aspectRatio = 1;
+        alignment = .center;
+      }
+      cover = Stack(
+        children: [
+          AspectRatio(
+            aspectRatio: aspectRatio,
+            child: NetworkImgLayer.adaptive(
+              quality: 60,
+              src: coverPic.src,
+              alignment: alignment,
+              borderRadius: const .vertical(top: .circular(6)),
+            ),
+          ),
+          Positioned(
+            left: 0,
+            bottom: 0,
+            right: 0,
+            child: Container(
+              padding: const .only(left: 8, top: 8, bottom: 4),
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: .bottomCenter,
+                  end: .topCenter,
+                  colors: [Colors.black54, Colors.transparent],
+                ),
+              ),
+              child: StatWidget(
+                type: StatType.like,
+                value: flowItemOpus.bottomLeftText2.text,
+                color: Colors.white,
+              ),
+            ),
+          ),
+        ],
+      );
+    } else {
+      cover = null;
+    }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     return Card(
       shape: const RoundedRectangleBorder(borderRadius: Style.borderRadius6),
       child: InkWell(
@@ -31,6 +91,7 @@ class SpaceOpusItemGrpc extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             if (hasPic)
               Stack(
                 children: [
@@ -82,6 +143,9 @@ class SpaceOpusItemGrpc extends StatelessWidget {
                   ),
                 ],
               ),
+=======
+            ?cover,
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             if (hasExtend)
               Padding(
                 padding: const EdgeInsets.symmetric(

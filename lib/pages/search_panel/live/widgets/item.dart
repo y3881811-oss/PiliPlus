@@ -28,6 +28,7 @@ class LiveItem extends StatelessWidget {
         child: Column(
           crossAxisAlignment: .start,
           children: [
+<<<<<<< HEAD
             AspectRatio(
               aspectRatio: Style.aspectRatio,
               child: LayoutBuilder(
@@ -56,6 +57,28 @@ class LiveItem extends StatelessWidget {
                   );
                 },
               ),
+=======
+            Stack(
+              clipBehavior: Clip.none,
+              children: [
+                AspectRatio(
+                  aspectRatio: Style.aspectRatio,
+                  child: NetworkImgLayer.adaptive(
+                    src: liveItem.cover,
+                    borderRadius: const .vertical(top: .circular(12)),
+                  ),
+                ),
+                Positioned(
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  child: liveStat(
+                    liveItem.online,
+                    liveItem.cateName,
+                  ),
+                ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
             liveContent(theme),
           ],

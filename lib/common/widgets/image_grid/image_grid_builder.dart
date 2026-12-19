@@ -39,7 +39,11 @@ import 'package:flutter/rendering.dart'
         DiagnosticsDebugCreator,
         RenderObjectVisitor,
         SemanticsConfiguration;
+<<<<<<< HEAD
 import 'package:material_ui/material_ui.dart';
+=======
+import 'package:flutter/widgets.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 
 /// ref [LayoutBuilder]
 
@@ -485,6 +489,10 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
   @override
   void unmount() {
     renderObject._callback = null;
+<<<<<<< HEAD
+=======
+    // _lastPicArr = null;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.unmount();
   }
 
@@ -494,11 +502,20 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
   BoxConstraints? _previousLayoutInfo;
   bool _needsBuild = true;
 
+<<<<<<< HEAD
+=======
+  static const double _maxWidth = 525.0;
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   static ImageGridInfo _calcGridInfo(
     List<ImageModel> picArr,
     BoxConstraints layoutInfo,
   ) {
+<<<<<<< HEAD
     final maxWidth = math.min(525.0, layoutInfo.maxWidth);
+=======
+    final maxWidth = math.min(layoutInfo.maxWidth, _maxWidth);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     double imageWidth;
     double imageHeight;
     final length = picArr.length;
@@ -536,19 +553,56 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
     );
   }
 
+<<<<<<< HEAD
   void _rebuildWithConstraints(Constraints _) {
     final BoxConstraints layoutInfo = renderObject.layoutInfo;
+=======
+  // List<ImageModel>? _lastPicArr;
+  // BoxConstraints? _lastLayoutInfo;
+
+  // static bool _isSameConstraints(
+  //   BoxConstraints? lastLayoutInfo,
+  //   BoxConstraints layoutInfo,
+  // ) {
+  //   return lastLayoutInfo != null &&
+  //       (lastLayoutInfo == layoutInfo ||
+  //           (lastLayoutInfo.maxWidth >= _maxWidth &&
+  //               layoutInfo.maxWidth >= _maxWidth));
+  // }
+
+  void _rebuildWithConstraints(Constraints _) {
+    final layoutInfo = renderObject.layoutInfo;
+    // final lastLayoutInfo = _lastLayoutInfo;
+    // _lastLayoutInfo = layoutInfo;
+
+    final widget = this.widget as ImageGridBuilder;
+    final picArr = widget.picArr;
+    // final lastPicArr = _lastPicArr;
+    // _lastPicArr = picArr;
+
+    // if (_isSameConstraints(lastLayoutInfo, layoutInfo) &&
+    //     listEquals(lastPicArr, picArr)) {
+    //   return;
+    // }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     @pragma('vm:notify-debugger-on-exception')
     void updateChildCallback() {
       List<Widget> built;
       try {
         assert(layoutInfo == renderObject.layoutInfo);
+<<<<<<< HEAD
         built = (widget as ImageGridBuilder).builder(
           this,
           renderObject.imageGridInfo = _calcGridInfo(
             (widget as ImageGridBuilder).picArr,
             layoutInfo,
           ),
+=======
+        built = widget.builder(
+          this,
+          renderObject.imageGridInfo = _calcGridInfo(picArr, layoutInfo),
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
         );
       } catch (e, stack) {
         built = [

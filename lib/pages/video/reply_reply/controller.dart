@@ -299,13 +299,21 @@ class VideoReplyReplyController extends ReplyController
 
   @override
   void queryBySort() {
+<<<<<<< HEAD
     if (replyTree.rawValue != null) return;
+=======
+    if (showReplyTree) return;
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     super.queryBySort();
   }
 
   @override
   Future<void> onRefresh() async {
+<<<<<<< HEAD
     if (replyTree.rawValue != null) return Future.syncValue(null);
+=======
+    if (showReplyTree) return Future.syncValue(null);
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
     if (_inflightReply != null) await _inflightReply;
     _cancelReplyTimer();
     return super.onRefresh();

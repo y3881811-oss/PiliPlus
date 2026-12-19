@@ -1,6 +1,10 @@
 import 'dart:async';
 
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/models_new/download/bili_download_entry_info.dart';
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 import 'package:PiliPlus/models_new/download/download_info.dart';
 import 'package:PiliPlus/pages/common/multi_select/base.dart'
     show BaseMultiSelectMixin;
@@ -22,6 +26,21 @@ class DownloadController extends GetxController
   @override
   RxList<DownloadSeasonInfo> get state => seasons;
 
+<<<<<<< HEAD
+=======
+  List<BiliDownloadEntryInfo> get episodes {
+    final episodes = <BiliDownloadEntryInfo>[];
+    for (final seaon in seasons) {
+      for (final page in seaon.pages) {
+        final items = page.entries..sort(downloadEntrySort);
+        final completed = items.where((e) => e.isCompleted);
+        episodes.addAllIf(completed.isNotEmpty, completed);
+      }
+    }
+    return episodes;
+  }
+
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
   @override
   void onInit() {
     super.onInit();

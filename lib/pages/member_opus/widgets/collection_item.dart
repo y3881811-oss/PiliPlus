@@ -117,6 +117,7 @@ class OpusCollectionItem extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
             AspectRatio(
               aspectRatio: _kOpusChildRatio,
               child: LayoutBuilder(
@@ -156,6 +157,41 @@ class OpusCollectionItem extends StatelessWidget {
                   );
                 },
               ),
+=======
+            Stack(
+              clipBehavior: .none,
+              children: [
+                AspectRatio(
+                  aspectRatio: _kOpusChildRatio,
+                  child: NetworkImgLayer.adaptive(
+                    src: item.coverPic,
+                    borderRadius: const .vertical(top: .circular(6)),
+                  ),
+                ),
+                Positioned(
+                  left: 0,
+                  bottom: 0,
+                  right: 0,
+                  child: Container(
+                    padding: const .only(left: 8, top: 8, bottom: 4),
+                    decoration: const BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: .bottomCenter,
+                        end: .topCenter,
+                        colors: [Colors.black54, Colors.transparent],
+                      ),
+                    ),
+                    child: Text(
+                      item.coverBottomText.text,
+                      style: const TextStyle(
+                        fontSize: 12,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+>>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
             ),
             Expanded(
               child: Padding(

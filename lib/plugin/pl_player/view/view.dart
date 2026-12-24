@@ -8,17 +8,24 @@ import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/cropped_image.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/disabled_icon.dart';
 import 'package:PiliPlus/common/widgets/gesture/immediate_tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/gesture/mouse_interactive_viewer.dart';
 import 'package:PiliPlus/common/widgets/gesture/player_gesture_recognizer.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/player_bar.dart';
@@ -54,16 +61,22 @@ import 'package:PiliPlus/plugin/pl_player/widgets/backward_seek.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/bottom_control.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/common_btn.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/plugin/pl_player/widgets/forward_seek.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/mpv_convert_webp.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/play_pause_btn.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/plugin/pl_player/widgets/desktop_header.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/forward_seek.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/mpv_convert_webp.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/play_pause_btn.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/simple_video_texture.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/android/bindings.g.dart';
 import 'package:PiliPlus/utils/cache_manager.dart';
 import 'package:PiliPlus/utils/connectivity_utils.dart';
@@ -103,51 +116,71 @@ part 'widgets.dart';
 class PLVideoPlayer extends StatefulWidget {
   const PLVideoPlayer({
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.maxWidth,
     required this.maxHeight,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.plPlayerController,
     this.videoDetailController,
     this.introController,
     required this.headerControl,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     required this.toolbarAnimCtr,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required this.toolbarAnimCtr,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.bottomControl,
     this.danmuWidget,
     this.showEpisodes,
     this.showViewPoints,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.fill = Colors.black,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.alignment = Alignment.center,
     super.key,
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   final double maxWidth;
   final double maxHeight;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final PlPlayerController plPlayerController;
   final VideoDetailController? videoDetailController;
   final CommonIntroController? introController;
   final Widget headerControl;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   final AnimationController toolbarAnimCtr;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final AnimationController toolbarAnimCtr;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final Widget? bottomControl;
   final Widget? danmuWidget;
   final ugc.ShowEpisodes? showEpisodes;
   final VoidCallback? showViewPoints;
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Color fill;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final Alignment alignment;
 
   @override
@@ -156,6 +189,7 @@ class PLVideoPlayer extends StatefulWidget {
 
 class _PLVideoPlayerState extends State<PLVideoPlayer>
     with WidgetsBindingObserver, TickerProviderStateMixin {
+<<<<<<< HEAD
 <<<<<<< HEAD
   late AnimationController _animationController;
   late VideoController videoController;
@@ -168,6 +202,8 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   final _videoKey = GlobalKey();
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late final VideoController videoController;
   late final toolbarAnimCtr = widget.toolbarAnimCtr;
   late final introController = widget.introController!;
@@ -181,7 +217,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   double get maxWidth => size.width;
   double get maxHeight => size.height;
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final RxDouble _brightnessValue = 0.0.obs;
   final RxBool _brightnessIndicator = false.obs;
   Timer? _brightnessTimer;
@@ -250,6 +289,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     final visible = val && !plPlayerController.controlsLock.value;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     if ((widget.headerControl.key as GlobalKey<TimeBatteryMixin>).currentState
         case final state?) {
       if (state.mounted) {
@@ -273,6 +313,8 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (widget.videoDetailController case final controller?) {
       if (controller.vttSubtitlesIndex.value != 0) {
         if (visible) {
@@ -315,12 +357,15 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     _transformationController = TransformationController();
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     _animationController = AnimationController(
       vsync: this,
       duration: const Duration(milliseconds: 100),
     );
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     videoController = plPlayerController.videoController!;
 
     if (PlatformUtils.isMobile) {
@@ -444,9 +489,12 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     _resetSubPaddingIfNeeded();
     _controlsListener?.cancel();
 <<<<<<< HEAD
+<<<<<<< HEAD
     _animationController.dispose();
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _transformationController.dispose();
     _removeDmAction();
     if (PlatformUtils.isMobile) {
@@ -457,6 +505,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 
   // 动态构建底部控制条
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget buildBottomControl(
     VideoDetailController videoDetailController,
     bool isLandscape,
@@ -464,6 +513,9 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 =======
   Widget buildBottomControl() {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget buildBottomControl() {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final videoDetail = introController.videoDetail.value;
     final isSeason = videoDetail.ugcSeason != null;
     final isPart = videoDetail.hasParts;
@@ -472,11 +524,16 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     final anySeason = isSeason || isPart || isPgc || isPlayAll;
     final isFullScreen = this.isFullScreen;
 <<<<<<< HEAD
+<<<<<<< HEAD
     final double widgetWidth = isLandscape && isFullScreen ? 42 : 35;
 =======
     // TODO(dom): refa
     const double widgetWidth = 42; // isLandscape && isFullScreen ? 42 : 35;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    // TODO(dom): refa
+    const double widgetWidth = 42; // isLandscape && isFullScreen ? 42 : 35;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
     Widget progressWidget(
       BottomControlType bottomControl,
@@ -486,6 +543,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         plPlayerController: plPlayerController,
       ),
 
+<<<<<<< HEAD
 <<<<<<< HEAD
       /// 上一集
       BottomControlType.pre => ComBtn(
@@ -520,6 +578,8 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           }
         },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       /// 上/下一集
       BottomControlType.skip => Row(
         mainAxisSize: .min,
@@ -555,7 +615,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
             },
           ),
         ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
 
       /// 时间进度
@@ -677,10 +740,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         onTap: () {
           if (videoDetailController.isFileSource) {
 <<<<<<< HEAD
+<<<<<<< HEAD
             // TODO
 =======
             widget.showEpisodes?.call(type: null);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            widget.showEpisodes?.call(type: null);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             return;
           }
           // part -> playAll -> season(pgc)
@@ -768,16 +835,22 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                 ),
               ],
 <<<<<<< HEAD
+<<<<<<< HEAD
               child: SizedBox(
                 width: widgetWidth,
                 height: 30,
                 child: const Icon(
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               child: const SizedBox(
                 width: widgetWidth,
                 height: 30,
                 child: Icon(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   Icons.translate,
                   size: 18,
                   color: Colors.white,
@@ -887,6 +960,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
       BottomControlType.qa => Obx(
         () {
 <<<<<<< HEAD
+<<<<<<< HEAD
           final VideoQuality? currentVideoQa =
               videoDetailController.currentVideoQa.value;
           if (currentVideoQa == null) {
@@ -902,6 +976,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           final currentVideoQa = videoDetailController.currentVideoQa.value;
           if (currentVideoQa == null) return const SizedBox.shrink();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          final currentVideoQa = videoDetailController.currentVideoQa.value;
+          if (currentVideoQa == null) return const SizedBox.shrink();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           return PopupMenuButton<int>(
             tooltip: '画质',
             requestFocus: false,
@@ -909,13 +987,19 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
             color: Colors.black.withValues(alpha: 0.8),
             itemBuilder: (context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               final videoInfo = videoDetailController.data;
               if (videoInfo.dash == null) return const [];
               final videoFormat = videoInfo.supportFormats!;
               final availableQa =
                   videoInfo.dash!.video!.availableVideoQualities;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               return List.generate(
                 videoFormat.length,
                 (index) {
@@ -996,27 +1080,37 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
       .playOrPause,
       .time,
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (!isNotFileSource || anySeason) ...[.pre, .next],
     ];
 
     final flag =
         isFullScreen || plPlayerController.isDesktopPip || maxWidth >= 500;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       if (plPlayerController.isFileSource || anySeason) .skip,
     ];
 
     final flag = isFullScreen || plPlayerController.isDesktopPip;
     //|| maxWidth >= 500; // TODO(dom): refa
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final List<BottomControlType> userSpecifyItemRight = [
       if (isNotFileSource && plPlayerController.showDmChart) .dmChart,
       if (plPlayerController.isAnim) .superResolution,
       if (plPlayerController.showViewPoints) .viewPoints,
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (isNotFileSource && anySeason) .episode,
 =======
       if (plPlayerController.isFileSource || anySeason) .episode,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      if (plPlayerController.isFileSource || anySeason) .episode,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       if (flag) .fit,
       if (isNotFileSource) .aiTranslate,
       .subtitle,
@@ -1044,10 +1138,13 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 
   late ColorScheme colorScheme;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late double maxWidth;
   late double maxHeight;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void didChangeDependencies() {
@@ -1073,12 +1170,18 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   void _onHorizontalDragStart() {
 =======
   late num _seekLevel;
   void _onHorizontalDragStart() {
     _seekLevel = plPlayerController.sliderScale / maxWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  late num _seekLevel;
+  void _onHorizontalDragStart() {
+    _seekLevel = plPlayerController.sliderScale / maxWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     plPlayerController.onSeekStart(plPlayerController.position.value);
   }
 
@@ -1087,10 +1190,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         plPlayerController.seekToPos?.inMilliseconds ??
         plPlayerController.seekPosition.value * 1000;
 <<<<<<< HEAD
+<<<<<<< HEAD
     final posDelta = (plPlayerController.sliderScale * dx / maxWidth).round();
 =======
     final posDelta = (dx * _seekLevel).round();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final posDelta = (dx * _seekLevel).round();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final newPos = (curPos + posDelta).clamp(
       0,
       plPlayerController.durationInMilliseconds,
@@ -1121,7 +1228,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late double _brightnessLevel, _volumeLevel;
   static const _kDismissGestureHRatio = 0.125;
   late double _topLeftDx, _topRightRx, _topDy;
@@ -1136,7 +1246,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     _gestureType = .right;
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void _onPanUpdate(ScaleUpdateDetails details) {
     if (_gestureType == null) {
       final cumulativeDelta = details.localFocalPoint - _initialFocalPoint!;
@@ -1144,15 +1257,21 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
       final dx = cumulativeDelta.dx.abs();
       final dy = cumulativeDelta.dy.abs();
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (dx > 3 * dy) {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
       if (dx > 3 * dy) {
         final size = this.size;
         _topDy = size.height * _kDismissGestureHRatio;
         _topLeftDx = size.width * _kDismissGestureHRatio;
         _topRightRx = size.width - _topLeftDx;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         _onHorizontalDragStart();
         _gestureType = .horizontal;
       } else if (dy > 3 * dx) {
@@ -1170,6 +1289,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           // 左边区域
           if (PlatformUtils.isDesktop) {
 <<<<<<< HEAD
+<<<<<<< HEAD
             _gestureType = .right;
           } else {
             _gestureType = .left;
@@ -1178,6 +1298,11 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           } else {
             _setBrightnessGesture();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            _setVolumeGesture();
+          } else {
+            _setBrightnessGesture();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           }
         } else if (tapPosition < sectionWidth * 2) {
           if (!plPlayerController.enableSlideFS) {
@@ -1191,10 +1316,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           }
           // 右边区域
 <<<<<<< HEAD
+<<<<<<< HEAD
           _gestureType = .right;
 =======
           _setVolumeGesture();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          _setVolumeGesture();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         }
       }
       return;
@@ -1207,6 +1336,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
       if (plPlayerController.isLive) return;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
       final height = maxHeight * 0.125;
       if (details.localFocalPoint.dy <= height &&
           (details.localFocalPoint.dx >= maxWidth * 0.875 ||
@@ -1216,6 +1346,11 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           (details.localFocalPoint.dx >= _topRightRx ||
               details.localFocalPoint.dx <= _topLeftDx)) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      if (details.localFocalPoint.dy <= _topDy &&
+          (details.localFocalPoint.dx >= _topRightRx ||
+              details.localFocalPoint.dx <= _topLeftDx)) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         if (!plPlayerController.hasToasted) {
           plPlayerController
             ..seekToPos = null
@@ -1251,16 +1386,22 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     } else if (_gestureType == .left) {
       // 左边区域 👈
 <<<<<<< HEAD
+<<<<<<< HEAD
       final double level = maxHeight * 3;
       final double brightness = (_brightnessValue.value - delta.dy / level)
           .clamp(0.0, 1.0);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       final double brightness =
           (_brightnessValue.value - delta.dy / _brightnessLevel).clamp(
             0.0,
             1.0,
           );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       setBrightness(brightness);
     } else if (_gestureType == .center) {
       // 全屏
@@ -1294,10 +1435,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         () => plPlayerController.setVolume(
           clampDouble(
 <<<<<<< HEAD
+<<<<<<< HEAD
             plPlayerController.volume.value - delta.dy / (maxHeight * 0.5),
 =======
             plPlayerController.volume.value - delta.dy / _volumeLevel,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            plPlayerController.volume.value - delta.dy / _volumeLevel,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             0.0,
             plPlayerController.maxVolume,
           ),
@@ -1399,17 +1544,23 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   static const _kOffsetThreshold = 25.0;
   bool _isPositionAllowed(Offset offset) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (offset.dx < _kOffsetThreshold ||
         offset.dy < _kOffsetThreshold ||
         offset.dx > maxWidth - _kOffsetThreshold ||
         offset.dy > maxHeight - _kOffsetThreshold) {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final size = this.size;
     if (offset.dx < _kOffsetThreshold ||
         offset.dy < _kOffsetThreshold ||
         offset.dx > size.width - _kOffsetThreshold ||
         offset.dy > size.height - _kOffsetThreshold) {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       return false;
     }
     return true;
@@ -1487,10 +1638,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         _gestureType = .horizontal;
       } else if (dy > 3 * dx) {
 <<<<<<< HEAD
+<<<<<<< HEAD
         _gestureType = .right;
 =======
         _setVolumeGesture();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        _setVolumeGesture();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       }
       return;
     }
@@ -1511,10 +1666,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           clampDouble(
             plPlayerController.volume.value -
 <<<<<<< HEAD
+<<<<<<< HEAD
                 event.localPanDelta.dy / (maxHeight * 0.5),
 =======
                 event.localPanDelta.dy / _volumeLevel,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                event.localPanDelta.dy / _volumeLevel,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             0.0,
             plPlayerController.maxVolume,
           ),
@@ -1545,10 +1704,13 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     maxWidth = widget.maxWidth;
     maxHeight = widget.maxHeight;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final isFullScreen = this.isFullScreen;
     final primary = isFullScreen && colorScheme.isLight
         ? colorScheme.inversePrimary
@@ -1564,6 +1726,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     final child = Stack(
       fit: StackFit.passthrough,
 <<<<<<< HEAD
+<<<<<<< HEAD
       key: _playerKey,
       children: <Widget>[
         _videoWidget,
@@ -1571,11 +1734,16 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
         if (widget.danmuWidget case final danmaku?)
           Positioned.fill(top: 4, child: danmaku),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       children: <Widget>[
         _videoWidget,
 
         ?widget.danmuWidget,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
         if (!isLive)
           Positioned.fill(
@@ -1815,6 +1983,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                   AppBarAni(
                     isTop: true,
 <<<<<<< HEAD
+<<<<<<< HEAD
                     controller: _animationController,
                     isFullScreen: isFullScreen,
                     removeSafeArea: plPlayerController.removeSafeArea,
@@ -1824,6 +1993,8 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                             onPanStart: (_) => WindowController.instance.window
                                 ?.startDragging(),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     toolbarAnimCtr: toolbarAnimCtr,
                     isFullScreen: isFullScreen,
                     removeSafeArea: plPlayerController.removeSafeArea,
@@ -1835,7 +2006,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                                       .window
                                       ?.startDragging
                                 : null,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                             child: widget.headerControl,
                           )
                         : widget.headerControl,
@@ -1843,15 +2017,20 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                   AppBarAni(
                     isTop: false,
 <<<<<<< HEAD
+<<<<<<< HEAD
                     controller: _animationController,
 =======
                     toolbarAnimCtr: toolbarAnimCtr,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                    toolbarAnimCtr: toolbarAnimCtr,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     isFullScreen: isFullScreen,
                     removeSafeArea: plPlayerController.removeSafeArea,
                     child:
                         widget.bottomControl ??
                         BottomControl(
+<<<<<<< HEAD
 <<<<<<< HEAD
                           maxWidth: maxWidth,
                           isFullScreen: isFullScreen,
@@ -1863,12 +2042,17 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                             maxWidth > maxHeight,
                           ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                           isFullScreen: isFullScreen,
                           toolbarAnimCtr: toolbarAnimCtr,
                           controller: plPlayerController,
                           videoDetailController: videoDetailController,
                           buildBottomControl: buildBottomControl,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         ),
                   ),
                 ],
@@ -2030,6 +2214,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 
         if (!isLive && plPlayerController.showSeekPreview)
 <<<<<<< HEAD
+<<<<<<< HEAD
           buildSeekPreviewWidget(
             plPlayerController,
             maxWidth,
@@ -2039,15 +2224,22 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 =======
           buildSeekPreviewWidget(plPlayerController, () => size, () => mounted),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          buildSeekPreviewWidget(plPlayerController, () => size, () => mounted),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
         if (isFullScreen || plPlayerController.isDesktopPip) ...[
           // 锁
           if (plPlayerController.showFsLockBtn)
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSafeArea(
 =======
             ViewSafeArea.only(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSafeArea.only(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               right: false,
               left: !plPlayerController.removeSafeArea,
               child: Align(
@@ -2092,10 +2284,14 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
           // 截图
           if (plPlayerController.showFsScreenshotBtn)
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSafeArea(
 =======
             ViewSafeArea.only(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSafeArea.only(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               left: false,
               right: !plPlayerController.removeSafeArea,
               child: Obx(
@@ -2264,6 +2460,7 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
 
   Widget get _videoWidget {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Container(
       clipBehavior: .none,
       width: maxWidth,
@@ -2315,6 +2512,8 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
               },
             ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Obx(
       () => MouseInteractiveViewer(
         scaleEnabled: !plPlayerController.controlsLock.value,
@@ -2358,7 +2557,10 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
                 ),
               );
             },
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ),
         ),
       ),
@@ -2560,9 +2762,13 @@ class _PLVideoPlayerState extends State<PLVideoPlayer>
     final dx = offset.dx;
     // fullscreen
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     final maxWidth = this.maxWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final maxWidth = this.maxWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (dx > maxWidth) {
       _removeDmAction();
       return const SizedBox.shrink();

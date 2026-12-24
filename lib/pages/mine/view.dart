@@ -1,8 +1,12 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 =======
 import 'dart:async' show Timer;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:async' show Timer;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/style.dart';
@@ -11,9 +15,13 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/player_bar.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/mine_tab_type.dart';
 import 'package:PiliPlus/models/common/nav_bar_config.dart';
@@ -25,9 +33,13 @@ import 'package:PiliPlus/pages/mine/controller.dart';
 import 'package:PiliPlus/pages/mine/widgets/fav_item.dart';
 import 'package:PiliPlus/pages/mine/widgets/history_item.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/mine/widgets/item_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/mine/widgets/item_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/mine/widgets/later_item.dart';
 import 'package:PiliPlus/pages/mine/widgets/sub_item.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
@@ -43,13 +55,19 @@ import 'package:material_ui/material_ui.dart' hide ListTile;
 
 class MinePage extends StatefulWidget {
 <<<<<<< HEAD
+<<<<<<< HEAD
   const MinePage({super.key, this.showBackBtn = false});
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   const MinePage({
     super.key,
     this.showBackBtn = false,
   });
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   final bool showBackBtn;
 
@@ -63,10 +81,15 @@ class _MediaPageState extends CommonPageState<MinePage>
   late final MainController _mainController = Get.find<MainController>();
   late ThemeData theme;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   late Color secondary;
   ColorScheme get colorScheme => theme.colorScheme;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  late Color secondary;
+  ColorScheme get colorScheme => theme.colorScheme;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   bool get wantKeepAlive => true;
@@ -96,18 +119,25 @@ class _MediaPageState extends CommonPageState<MinePage>
     super.didChangeDependencies();
     theme = Theme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     secondary = colorScheme.secondary;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    secondary = colorScheme.secondary;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
   Widget build(BuildContext context) {
     super.build(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final secondary = theme.colorScheme.secondary;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Column(
       children: [
         Padding(
@@ -122,18 +152,24 @@ class _MediaPageState extends CommonPageState<MinePage>
               child: onBuild(
                 ListView(
 <<<<<<< HEAD
+<<<<<<< HEAD
                   padding: const .only(bottom: 150),
                   physics: const AlwaysScrollableScrollPhysics(),
                   children: [
                     _buildUserInfo(theme, secondary),
                     _buildActions(secondary),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   padding: .zero,
                   physics: const AlwaysScrollableScrollPhysics(),
                   children: [
                     _buildUserInfo(),
                     _buildActions(),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     for (final tab in controller.mineTabs)
                       switch (tab) {
                         .favorite => Obx(_buildFav),
@@ -142,9 +178,13 @@ class _MediaPageState extends CommonPageState<MinePage>
                         .sub => Obx(_buildSub),
                       },
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
                     const ViewSafeArea.bottom(minBottom: 100),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                    const ViewSafeArea.bottom(minBottom: 100),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   ],
                 ),
               ),
@@ -155,6 +195,7 @@ class _MediaPageState extends CommonPageState<MinePage>
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildActions(Color primary) {
     return Row(
@@ -188,6 +229,8 @@ class _MediaPageState extends CommonPageState<MinePage>
           )
           .toList(),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildActions() {
     return MineItemLayout(
       children: controller.list.map(_buildAction).toList(),
@@ -207,7 +250,10 @@ class _MediaPageState extends CommonPageState<MinePage>
           Text(action.title, style: const TextStyle(fontSize: 13)),
         ],
       ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 
@@ -294,10 +340,14 @@ class _MediaPageState extends CommonPageState<MinePage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildUserInfo(ThemeData theme, Color secondary) {
 =======
   Widget _buildUserInfo() {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildUserInfo() {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final style = TextStyle(
       fontSize: theme.textTheme.titleMedium!.fontSize,
       fontWeight: FontWeight.bold,
@@ -487,6 +537,7 @@ class _MediaPageState extends CommonPageState<MinePage>
     required VoidCallback onTap,
   }) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Flexible(
       child: InkWell(
         onTap: onTap,
@@ -513,6 +564,8 @@ class _MediaPageState extends CommonPageState<MinePage>
           ),
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return InkWell(
       onTap: onTap,
       borderRadius: Style.mdRadius,
@@ -524,7 +577,10 @@ class _MediaPageState extends CommonPageState<MinePage>
           Text(count?.toString() ?? '-', style: countStyle),
           Text(name, style: labelStyle),
         ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
@@ -599,10 +655,14 @@ class _MediaPageState extends CommonPageState<MinePage>
     final Widget child;
     switch (tabCtr.loadingState.value) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       case Loading():
 =======
       case Loading _:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case Loading _:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         return const SizedBox.shrink();
       case Success(:final response):
         if (response == null || response.isEmpty) {
@@ -633,6 +693,7 @@ class _MediaPageState extends CommonPageState<MinePage>
         );
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     final secondary = theme.colorScheme.secondary;
     return Column(
       children: [
@@ -645,15 +706,24 @@ class _MediaPageState extends CommonPageState<MinePage>
       children: [
         Divider(height: 20, color: colorScheme.outline.withValues(alpha: 0.1)),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return Column(
+      children: [
+        Divider(height: 20, color: colorScheme.outline.withValues(alpha: 0.1)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ListTile(
           dense: true,
           onTap: onPushDetail,
           title: Padding(
 <<<<<<< HEAD
+<<<<<<< HEAD
             padding: const EdgeInsets.only(left: 10),
 =======
             padding: const .only(left: 10),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            padding: const .only(left: 10),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             child: Text.rich(
               TextSpan(
                 children: [

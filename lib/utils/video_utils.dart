@@ -1,9 +1,15 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/http/browser_ua.dart';
 import 'package:PiliPlus/http/constants.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/constants.dart';
+import 'package:PiliPlus/http/browser_ua.dart';
+import 'package:PiliPlus/http/constants.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/video/base_quality.dart';
 import 'package:PiliPlus/models/common/video/cdn_type.dart';
 import 'package:PiliPlus/models/common/video/video_decode_type.dart';
@@ -15,13 +21,19 @@ import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, debugPrint;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 (String userAgent, String? referer) playerHeaders(bool grpc) {
   if (grpc) return const (Constants.userAgentApp, null);
   return const (BrowserUa.pc, HttpString.baseUrl);
 }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 abstract final class VideoUtils {
   static CDNService cdnService = Pref.defaultCDNService;
   static String? liveCdnUrl = Pref.liveCdnUrl;
@@ -75,7 +87,13 @@ abstract final class VideoUtils {
               (isAudio && disableAudioCDN)) {
             return url;
           }
+<<<<<<< HEAD
           return uri.replace(host: defaultCDNService.host).toString();
+=======
+          return uri
+              .replace(host: defaultCDNService.host, port: 443)
+              .toString();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         }
       }
 
@@ -114,7 +132,14 @@ abstract final class VideoUtils {
                   queryParameters: {'url': mcdnTf},
                 ).toString()
         : Uri.parse(mcdnUpgcxcode)
+<<<<<<< HEAD
               .replace(host: defaultCDNService.host ?? CDNService.ali.host)
+=======
+              .replace(
+                host: defaultCDNService.host ?? CDNService.ali.host,
+                port: 443,
+              )
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               .toString();
   }
 

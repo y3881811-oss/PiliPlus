@@ -11,9 +11,13 @@ import 'package:flutter/rendering.dart'
         BoxHitTestResult;
 import 'package:material_ui/material_ui.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:piliplus_share/resize_image/image.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:piliplus_share/resize_image/image.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class SliverHotKeyword extends StatelessWidget {
   final List<SearchTrendingItemModel> hotSearchList;
@@ -32,11 +36,14 @@ class SliverHotKeyword extends StatelessWidget {
     );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     late final cacheHeight = (MediaQuery.devicePixelRatioOf(context) * 15.0)
         .round();
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SliverToBoxAdapter(
       child: _HotKeywordGrid(
         mainAxisSpacing: 5,
@@ -73,6 +80,7 @@ class SliverHotKeyword extends StatelessWidget {
                               child: CachedNetworkImage(
                                 height: 15,
 <<<<<<< HEAD
+<<<<<<< HEAD
                                 memCacheHeight: cacheHeight,
                                 imageUrl: ImageUtils.thumbnailUrl(i.icon!),
                                 placeholder: (_, _) => const SizedBox.shrink(),
@@ -80,11 +88,16 @@ class SliverHotKeyword extends StatelessWidget {
                                 isCacheWidth: false,
                                 imageUrl: ImageUtils.thumbnailUrl(i.icon!),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                                isCacheWidth: false,
+                                imageUrl: ImageUtils.thumbnailUrl(i.icon!),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                               ),
                             )
                           else if (i.showLiveIcon == true)
                             Padding(
                               padding: const .only(left: 4),
+<<<<<<< HEAD
 <<<<<<< HEAD
                               child: Image.asset(
                                 Assets.livingRect,
@@ -92,11 +105,16 @@ class SliverHotKeyword extends StatelessWidget {
                                 height: 15,
                                 cacheHeight: cacheHeight,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                               child: ResizedImage.asset(
                                 Assets.livingRect,
                                 width: 48,
                                 height: 15,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                               ),
                             )
                           else if (i.recommendReason?.isNotEmpty == true)

@@ -87,16 +87,26 @@ $TextPainterPatch = "lib/scripts/text_painter.patch"
 $SliverPatch = "lib/scripts/sliver.patch"
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 $RefreshIndicatorPatch = "lib/scripts/refresh_indicator.patch"
 
 $MediaQueryPatch = "lib/scripts/media_query.patch"
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 $MediaQueryPatch = "lib/scripts/media_query.patch"
 
 $HeroPatch = "lib/scripts/hero.patch"
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+$SliverListPatch = "lib/scripts/sliver_list.patch"
+
+$SliverPersistentHeaderPatch = "lib/scripts/sliver_persistent_header.patch"
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 # TODO: remove
 # https://github.com/flutter/flutter/issues/124078
 # https://github.com/flutter/flutter/pull/183261
@@ -140,12 +150,17 @@ $patches = @($ModalBarrierPatch, $TextSelectionPatch, $MouseCursorPatch,
             $ScrollPositionPatch, $ScrollablePatch, $ScrollableGesturePatch,
             $DraggableScrollableSheetPatch, $ScaffoldPatch, $TextPatch,
 <<<<<<< HEAD
+<<<<<<< HEAD
             $TextPainterPatch, $SliverPatch, $RefreshIndicatorPatch,
             $DoubleTapGesturePatch, $MediaQueryPatch)
 =======
             $TextPainterPatch, $SliverPatch,$DoubleTapGesturePatch,
             $MediaQueryPatch, $HeroPatch)
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            $TextPainterPatch, $SliverPatch,$DoubleTapGesturePatch,
+            $MediaQueryPatch, $HeroPatch, $SliverListPatch, $SliverPersistentHeaderPatch)
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 switch ($platform.ToLower()) {
     "android" {
@@ -222,6 +237,7 @@ $TextFieldPatchMaterial = "lib/scripts/material/text_field.patch"
 $ScaffoldPatchMaterial = "lib/scripts/material/scaffold.patch"
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 $RefreshIndicatorPatchMaterial = "lib/scripts/material/refresh_indicator.patch"
 
 $TabsPatchMaterial = "lib/scripts/material/tabs.patch"
@@ -230,14 +246,26 @@ $patches_material = @($ModalBarrierPatchMaterial, $NavigationDrawerPatchMaterial
                     $FABPatchMaterial, $TextFieldPatchMaterial, $ScaffoldPatchMaterial, $RefreshIndicatorPatchMaterial,
                     $TabsPatchMaterial)
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 $TabsPatchMaterial = "lib/scripts/material/tabs.patch"
 
 $HeroControllerPatchMaterial = "lib/scripts/material/hero_controller.patch"
 
+<<<<<<< HEAD
 $patches_material = @($ModalBarrierPatchMaterial, $NavigationDrawerPatchMaterial, $PopupMenuPatchMaterial,
                     $FABPatchMaterial, $TextFieldPatchMaterial, $ScaffoldPatchMaterial, $TabsPatchMaterial,
                     $HeroControllerPatchMaterial)
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+$AppBarPatchMaterial = "lib/scripts/material/app_bar.patch"
+
+$FlexibleSpaceBarPatchMaterial = "lib/scripts/material/flexible_space_bar.patch"
+
+$patches_material = @($ModalBarrierPatchMaterial, $NavigationDrawerPatchMaterial, $PopupMenuPatchMaterial,
+                    $FABPatchMaterial, $TextFieldPatchMaterial, $ScaffoldPatchMaterial, $TabsPatchMaterial,
+                    $HeroControllerPatchMaterial, $AppBarPatchMaterial, $FlexibleSpaceBarPatchMaterial)
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 $PubCacheDir = "~/.pub-cache"
 
@@ -266,6 +294,17 @@ try {
     if ($MaterialUiDir) {
         Remove-Item -Path $MaterialUiDir.FullName -Recurse -Force
     }
+<<<<<<< HEAD
+=======
+
+    $CupertinoUiDir = Get-ChildItem "$PubCacheDir/hosted/pub.dev" -Directory |
+        Where-Object { $_.Name -like "cupertino_ui-*" } |
+        Select-Object -Last 1
+
+    if ($CupertinoUiDir) {
+        Remove-Item -Path $CupertinoUiDir.FullName -Recurse -Force
+    }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 } catch {
 }
 
@@ -299,7 +338,13 @@ foreach ($patch in $patches_material) {
 
 $BottomSheetIOSFlutterPatchCupertino = "lib/scripts/cupertino/bottom_sheet_ios_flutter.patch"
 
+<<<<<<< HEAD
 $patches_cupertino = @()
+=======
+$NavBarPatchCupertino = "lib/scripts/cupertino/nav_bar.patch"
+
+$patches_cupertino = @($NavBarPatchCupertino)
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 switch ($platform.ToLower()) {
     "android" {

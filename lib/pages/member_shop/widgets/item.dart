@@ -31,6 +31,7 @@ class MemberShopItem extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             LayoutBuilder(
               builder: (context, constraints) => NetworkImgLayer(
                 borderRadius: const .vertical(top: .circular(6)),
@@ -38,12 +39,17 @@ class MemberShopItem extends StatelessWidget {
                 width: constraints.maxWidth,
                 height: constraints.maxWidth,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             AspectRatio(
               aspectRatio: 1,
               child: NetworkImgLayer.adaptive(
                 src: item.cover?.url,
                 borderRadius: const .vertical(top: .circular(6)),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               ),
             ),
             Padding(

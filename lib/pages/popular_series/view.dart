@@ -8,19 +8,26 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
 import 'package:PiliPlus/common/widgets/video_card/video_card_h.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/video/source_type.dart';
 import 'package:PiliPlus/models/model_hot_video_item.dart';
 import 'package:PiliPlus/models_new/popular/popular_series_one/config.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/popular_series/controller.dart';
 import 'package:PiliPlus/utils/grid.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/common/play_all_btn_mixin.dart';
 import 'package:PiliPlus/pages/popular_series/controller.dart';
 import 'package:PiliPlus/utils/device_utils.dart';
@@ -28,7 +35,10 @@ import 'package:PiliPlus/utils/grid.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/scroll_offset_helper.dart'
     show calcItemCenteredOffset;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -40,10 +50,13 @@ class PopularSeriesPage extends StatefulWidget {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 class _PopularSeriesPageState extends State<PopularSeriesPage> with GridMixin {
   final _controller = Get.put(PopularSeriesController());
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 class _PopularSeriesPageState extends State<PopularSeriesPage>
     with GridMixin, PlayAllBtnMixin {
   final _controller = Get.put(PopularSeriesController());
@@ -56,7 +69,10 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
     colorScheme = ColorScheme.of(context);
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   Widget build(BuildContext context) {
     return SimpleScaffold(
@@ -75,17 +91,24 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
           physics: ReloadScrollPhysics(controller: _controller),
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],
         ),
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       fab: ViewSafeArea.fab(
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
@@ -121,17 +144,24 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
               'isContinuePlaying': index != 0,
             }
           : null,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 
   Widget _buildBody(LoadingState<List<HotVideoItemModel>?> value) {
     switch (value) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       case Loading():
 =======
       case Loading _:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case Loading _:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         return gridSkeleton;
       case Success<List<HotVideoItemModel>?>(:final response):
         Widget sliver;
@@ -143,6 +173,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
               final item = response[index];
               return VideoCardH(
                 videoItem: item,
+<<<<<<< HEAD
 <<<<<<< HEAD
                 onTap: () {
                   final config = _controller.config.value;
@@ -164,6 +195,10 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
                 onTap: () =>
                     toVideoPage(item, index: index, isPlayAll: isPlayAll.value),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                onTap: () =>
+                    toVideoPage(item, index: index, isPlayAll: isPlayAll.value),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               );
             },
           );
@@ -188,6 +223,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
   }
 
   Widget _buildSeriesList(PopularSeriesConfig config) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     final colorScheme = ColorScheme.of(context);
     Widget child = GestureDetector(
@@ -255,6 +291,11 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
       behavior: .opaque,
       onTap: _showSeriesList,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    Widget child = GestureDetector(
+      behavior: .opaque,
+      onTap: _showSeriesList,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: Text.rich(
         style: TextStyle(
           height: 1,
@@ -267,10 +308,14 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
             TextSpan(text: config.label!),
             WidgetSpan(
 <<<<<<< HEAD
+<<<<<<< HEAD
               alignment: PlaceholderAlignment.middle,
 =======
               alignment: .middle,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              alignment: .middle,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               child: Icon(
                 size: 18,
                 Icons.keyboard_arrow_down,
@@ -302,7 +347,10 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
     );
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   void _showSeriesList() {
     const kItemExtent = 44.0;
@@ -368,5 +416,8 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
       ),
     ).whenComplete(controller.dispose);
   }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }

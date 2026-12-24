@@ -9,9 +9,13 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart';
 import 'package:PiliPlus/common/widgets/sliver_wrap.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/enum_with_label.dart';
@@ -49,9 +53,12 @@ class _BlackListPageState extends State<BlackListPage>
   late final TabController _tabController;
   final _blackListController = Get.put(BlackListController());
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -64,6 +71,7 @@ class _BlackListPageState extends State<BlackListPage>
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
   void didChangeDependencies() {
     super.didChangeDependencies();
     padding = MediaQuery.viewPaddingOf(context);
@@ -72,6 +80,8 @@ class _BlackListPageState extends State<BlackListPage>
   @override
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void dispose() {
     _tabController.dispose();
     super.dispose();
@@ -113,10 +123,14 @@ class _BlackListPageState extends State<BlackListPage>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
           ViewSliverSafeArea(
 =======
           ViewSliverSafeArea.all(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          ViewSliverSafeArea.all(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             sliver: Obx(
               () => _buildBody(_blackListController.loadingState.value),
             ),
@@ -182,6 +196,7 @@ class _BlackListPageState extends State<BlackListPage>
   Widget get _local {
     return ScaffoldLayout(
 <<<<<<< HEAD
+<<<<<<< HEAD
       fab: Padding(
         padding: .only(
           right: kFloatingActionButtonMargin + padding.right,
@@ -192,6 +207,11 @@ class _BlackListPageState extends State<BlackListPage>
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      fab: ViewSafeArea.fab(
+        minRight: kFloatingActionButtonMargin,
+        minBottom: kFloatingActionButtonMargin,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: Column(
           spacing: kFloatingActionButtonMargin,
           mainAxisSize: .min,
@@ -214,12 +234,17 @@ class _BlackListPageState extends State<BlackListPage>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
           ViewSliverSafeArea(
             bottom: 180,
 =======
           ViewSliverSafeArea.all(
             minBottom: 180,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          ViewSliverSafeArea.all(
+            minBottom: 180,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             sliver: SliverPadding(
               padding: const .fromLTRB(12, 12, 12, 0),
               sliver: SliverFixedWrap(

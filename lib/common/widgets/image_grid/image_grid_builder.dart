@@ -40,10 +40,14 @@ import 'package:flutter/rendering.dart'
         RenderObjectVisitor,
         SemanticsConfiguration;
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:material_ui/material_ui.dart';
 =======
 import 'package:flutter/widgets.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:flutter/widgets.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 /// ref [LayoutBuilder]
 
@@ -490,9 +494,13 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
   void unmount() {
     renderObject._callback = null;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     // _lastPicArr = null;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    // _lastPicArr = null;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.unmount();
   }
 
@@ -503,19 +511,28 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
   bool _needsBuild = true;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   static const double _maxWidth = 525.0;
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  static const double _maxWidth = 525.0;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   static ImageGridInfo _calcGridInfo(
     List<ImageModel> picArr,
     BoxConstraints layoutInfo,
   ) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final maxWidth = math.min(525.0, layoutInfo.maxWidth);
 =======
     final maxWidth = math.min(layoutInfo.maxWidth, _maxWidth);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final maxWidth = math.min(layoutInfo.maxWidth, _maxWidth);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     double imageWidth;
     double imageHeight;
     final length = picArr.length;
@@ -554,9 +571,12 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   void _rebuildWithConstraints(Constraints _) {
     final BoxConstraints layoutInfo = renderObject.layoutInfo;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   // List<ImageModel>? _lastPicArr;
   // BoxConstraints? _lastLayoutInfo;
 
@@ -585,12 +605,16 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
     //   return;
     // }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     @pragma('vm:notify-debugger-on-exception')
     void updateChildCallback() {
       List<Widget> built;
       try {
         assert(layoutInfo == renderObject.layoutInfo);
+<<<<<<< HEAD
 <<<<<<< HEAD
         built = (widget as ImageGridBuilder).builder(
           this,
@@ -603,6 +627,11 @@ class ImageGridRenderObjectElement extends RenderObjectElement {
           this,
           renderObject.imageGridInfo = _calcGridInfo(picArr, layoutInfo),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        built = widget.builder(
+          this,
+          renderObject.imageGridInfo = _calcGridInfo(picArr, layoutInfo),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         );
       } catch (e, stack) {
         built = [

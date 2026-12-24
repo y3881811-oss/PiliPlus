@@ -4,16 +4,22 @@ import 'package:flutter/widgets.dart';
 class SimpleColoredBox extends ColoredBox {
   const SimpleColoredBox({
 <<<<<<< HEAD
+<<<<<<< HEAD
     required super.color,
     super.isAntiAlias,
     super.child,
     super.key,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.key,
     required super.color,
     super.isAntiAlias,
     super.child,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   });
 
   @override
@@ -37,6 +43,7 @@ class RenderSimpleColoredBox extends RenderProxyBox {
     required this._color,
     required this._isAntiAlias,
 <<<<<<< HEAD
+<<<<<<< HEAD
   });
 
   Color get color => _color;
@@ -57,6 +64,8 @@ class RenderSimpleColoredBox extends RenderProxyBox {
     }
     _isAntiAlias = value;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }) : _paint = Paint()
          ..color = _color
          ..isAntiAlias = _isAntiAlias;
@@ -76,13 +85,17 @@ class RenderSimpleColoredBox extends RenderProxyBox {
     if (value == _isAntiAlias) return;
     _isAntiAlias = value;
     _paint.isAntiAlias = value;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     markNeedsPaint();
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
     if (size > Size.zero) {
+<<<<<<< HEAD
 <<<<<<< HEAD
       context.canvas.drawRect(
         offset & size,
@@ -93,6 +106,9 @@ class RenderSimpleColoredBox extends RenderProxyBox {
 =======
       context.canvas.drawRect(offset & size, _paint);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      context.canvas.drawRect(offset & size, _paint);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     }
     if (child != null) {
       context.paintChild(child!, offset);

@@ -6,10 +6,15 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/fav.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/fav_order_type.dart';
@@ -55,6 +60,7 @@ class _FavDetailPageState extends State<FavDetailPage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 
   @override
@@ -66,6 +72,11 @@ class _FavDetailPageState extends State<FavDetailPage>
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Obx(
       () {
         final enableMultiSelect = controller.enableMultiSelect.value;
@@ -77,6 +88,7 @@ class _FavDetailPageState extends State<FavDetailPage>
             }
           },
           child: SimpleScaffold(
+<<<<<<< HEAD
 <<<<<<< HEAD
             fab: Padding(
               padding: .only(
@@ -111,13 +123,18 @@ class _FavDetailPageState extends State<FavDetailPage>
                         ),
                       )
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             fab: ViewSafeArea.fab(
               minRight: kFloatingActionButtonMargin,
               minBottom: kFloatingActionButtonMargin,
               child: Obx(
                 () => controller.folderInfo.value.mediaCount > 0
                     ? controller.playAllBtn(controller.toViewPlayAll)
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     : const SizedBox.shrink(),
               ),
             ),
@@ -129,6 +146,7 @@ class _FavDetailPageState extends State<FavDetailPage>
                 slivers: [
                   _buildHeader(enableMultiSelect, theme),
 <<<<<<< HEAD
+<<<<<<< HEAD
                   SliverPadding(
                     padding: EdgeInsets.only(
                       left: padding.left,
@@ -139,6 +157,10 @@ class _FavDetailPageState extends State<FavDetailPage>
                   ViewSliverSafeArea.horizontal(
                     bottom: true,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                  ViewSliverSafeArea.horizontal(
+                    bottom: true,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     sliver: Obx(
                       () => _buildBody(
                         enableMultiSelect,
@@ -387,6 +409,7 @@ class _FavDetailPageState extends State<FavDetailPage>
     );
     return FlexibleSpaceBar(
 <<<<<<< HEAD
+<<<<<<< HEAD
       background: Padding(
         padding: EdgeInsets.only(
           top: kToolbarHeight + padding.top + 10,
@@ -395,6 +418,8 @@ class _FavDetailPageState extends State<FavDetailPage>
           bottom: 7,
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       background: ViewSafeArea.only(
         top: true,
         left: true,
@@ -402,7 +427,10 @@ class _FavDetailPageState extends State<FavDetailPage>
         minLeft: 12,
         minRight: 12,
         minBottom: 7,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: SizedBox(
           height: 110,
           child: Obx(

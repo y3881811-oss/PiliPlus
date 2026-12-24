@@ -1,9 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:io';
 =======
 import 'dart:async' show StreamSubscription;
 import 'dart:io' show File;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:async' show StreamSubscription;
+import 'dart:io' show File;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
@@ -12,9 +17,13 @@ import 'package:PiliPlus/models_new/download/bili_download_entry_info.dart';
 import 'package:PiliPlus/pages/video/introduction/local/controller.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/extension/get_ext.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/path_utils.dart';
 import 'package:get/get.dart';
@@ -23,22 +32,29 @@ import 'package:path/path.dart' as path;
 
 class LocalIntroPanel extends StatefulWidget {
 <<<<<<< HEAD
+<<<<<<< HEAD
   const LocalIntroPanel({super.key, required this.heroTag});
 
   final String heroTag;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   const LocalIntroPanel({
     super.key,
     this.dismissOnChanged = false,
   });
 
   final bool dismissOnChanged;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   State<LocalIntroPanel> createState() => _LocalIntroPanelState();
 }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 class _LocalIntroPanelState extends State<LocalIntroPanel>
     with AutomaticKeepAliveClientMixin {
@@ -67,6 +83,8 @@ class _LocalIntroPanelState extends State<LocalIntroPanel>
   Widget _buildItem(
     ThemeData theme,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 class _LocalIntroPanelState extends State<LocalIntroPanel> {
   late final LocalIntroController _controller;
   late final StreamSubscription _listener;
@@ -109,11 +127,15 @@ class _LocalIntroPanelState extends State<LocalIntroPanel> {
   }
 
   Widget _buildItem(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     bool isCurr,
     int index,
     BiliDownloadEntryInfo entry,
   ) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     final outline = theme.colorScheme.outline;
     final cover = File(path.join(entry.entryDirPath, PathUtils.coverName));
@@ -249,6 +271,8 @@ class _LocalIntroPanelState extends State<LocalIntroPanel> {
                 ],
               ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final outline = colorScheme.outline;
     final cover = File(path.join(entry.entryDirPath, PathUtils.coverName));
     final cacheWidth = entry.pageData?.isCacheWidth ?? false;
@@ -369,7 +393,10 @@ class _LocalIntroPanelState extends State<LocalIntroPanel> {
                   ),
                 ),
               ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ),
         ),

@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 class ViewSliverSafeArea extends StatelessWidget {
 <<<<<<< HEAD
+<<<<<<< HEAD
   const ViewSliverSafeArea({
     super.key,
     required this.sliver,
@@ -11,6 +12,8 @@ class ViewSliverSafeArea extends StatelessWidget {
   final Widget sliver;
   final double bottom;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   const ViewSliverSafeArea.only({
     super.key,
     this.minTop = 0,
@@ -64,7 +67,10 @@ class ViewSliverSafeArea extends StatelessWidget {
   final double minRight;
   final double minBottom;
   final Widget? sliver;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget build(BuildContext context) {
@@ -72,15 +78,21 @@ class ViewSliverSafeArea extends StatelessWidget {
     return SliverPadding(
       padding: .only(
 <<<<<<< HEAD
+<<<<<<< HEAD
         left: padding.left,
         right: padding.right,
         bottom: padding.bottom + bottom,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         top: minTop,
         left: left ? padding.left + minLeft : minLeft,
         right: right ? padding.right + minRight : minRight,
         bottom: bottom ? padding.bottom + minBottom : minBottom,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
       sliver: sliver,
     );

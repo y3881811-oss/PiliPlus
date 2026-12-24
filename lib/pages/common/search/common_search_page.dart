@@ -46,10 +46,14 @@ abstract class CommonSearchPageState<S extends StatefulWidget, R, T>
           controller: controller.scrollController,
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(() => _buildBody(controller.loadingState.value)),
             ),
           ],

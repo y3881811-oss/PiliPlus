@@ -7,10 +7,15 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/upower_rank/rank_info.dart';
@@ -76,9 +81,12 @@ class _UpowerRankPageState extends State<UpowerRankPage>
     super.build(context);
     final theme = Theme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final child = refreshIndicator(
       onRefresh: _controller.onRefresh,
       child: CustomScrollView(
@@ -86,11 +94,15 @@ class _UpowerRankPageState extends State<UpowerRankPage>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
           SliverPadding(
             padding: EdgeInsets.only(bottom: padding.bottom + 100),
 =======
           ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             sliver: Obx(
               () => _buildBody(theme, _controller.loadingState.value),
             ),
@@ -118,11 +130,15 @@ class _UpowerRankPageState extends State<UpowerRankPage>
           ],
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
         body: Padding(
           padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
         body: ViewSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        body: ViewSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: Obx(
             () {
               final tabs = _controller.tabs.value;

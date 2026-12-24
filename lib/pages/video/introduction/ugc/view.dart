@@ -1,23 +1,34 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'dart:async' show StreamSubscription;
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:async' show StreamSubscription;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/animated_height.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/expandable.dart';
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/expandable.dart';
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
@@ -41,9 +52,13 @@ import 'package:PiliPlus/pages/video/introduction/ugc/widgets/action_item.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/page.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/season.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/ugc_intro_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/video/introduction/ugc/widgets/ugc_intro_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/bili_colors.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
@@ -70,6 +85,7 @@ class UgcIntroPanel extends StatefulWidget {
     super.key,
     required this.heroTag,
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.showAiBottomSheet,
     required this.showEpisodes,
     required this.onShowMemberPage,
@@ -83,6 +99,8 @@ class UgcIntroPanel extends StatefulWidget {
   final bool isPortrait;
   final bool isHorizontal;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.isPortrait,
     required this.showAiBottomSheet,
     required this.showEpisodes,
@@ -94,7 +112,10 @@ class UgcIntroPanel extends StatefulWidget {
   final Function showAiBottomSheet;
   final ShowEpisodes showEpisodes;
   final ValueChanged<int> onShowMemberPage;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   State<UgcIntroPanel> createState() => _UgcIntroPanelState();
@@ -102,6 +123,7 @@ class UgcIntroPanel extends StatefulWidget {
 
 class _UgcIntroPanelState extends State<UgcIntroPanel> {
   late ColorScheme colorScheme;
+<<<<<<< HEAD
 <<<<<<< HEAD
   late final UgcIntroController introController;
   late final VideoDetailController videoDetailCtr =
@@ -111,6 +133,11 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
   late final UgcIntroController introController;
   late final videoDetailCtr = introController.videoDetailCtr;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  late final StreamSubscription _listener;
+  late final UgcIntroController introController;
+  late final videoDetailCtr = introController.videoDetailCtr;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -120,9 +147,13 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
       tag: widget.heroTag,
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _listener = introController.videoDetail.listen((_) => setState(() {}));
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _listener = introController.videoDetail.listen((_) => setState(() {}));
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
@@ -132,6 +163,7 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
   }
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget build(BuildContext context) {
     final isPortrait = widget.isPortrait;
@@ -251,6 +283,8 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
           );
         },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void dispose() {
     _listener.cancel();
     super.dispose();
@@ -355,7 +389,10 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
           season: season,
           part: part,
         ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
@@ -614,6 +651,7 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget actionGrid(
     BuildContext context,
     bool isLoading,
@@ -623,6 +661,9 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
 =======
   Widget actionGrid(bool isLoading, VideoStat? stat) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget actionGrid(bool isLoading, VideoStat? stat) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SizedBox(
       height: 48,
       child: Row(
@@ -863,6 +904,7 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
 
   Widget _buildOwnerInfo(
 <<<<<<< HEAD
+<<<<<<< HEAD
     bool isLoading,
     bool isPortrait,
     bool isHorizontal,
@@ -919,6 +961,8 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
           ),
         ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     bool isPortrait,
     VideoDetailData videoDetail,
   ) {
@@ -956,7 +1000,10 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
           ),
         ),
         followButton(context),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ],
     );
   }
@@ -976,10 +1023,14 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
             !isPortrait &&
             introController.horizontalMemberPage) {
 <<<<<<< HEAD
+<<<<<<< HEAD
           widget.onShowMemberPage(ownerMid);
 =======
           widget.onShowMemberPage(ownerMid!);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          widget.onShowMemberPage(ownerMid!);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         } else {
           onTap();
         }
@@ -999,11 +1050,15 @@ class _UgcIntroPanelState extends State<UgcIntroPanel> {
                 width: 35,
                 height: 35,
 <<<<<<< HEAD
+<<<<<<< HEAD
                 fadeInDuration: Duration.zero,
                 fadeOutDuration: Duration.zero,
 =======
                 fadeInDuration: .zero,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                fadeInDuration: .zero,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               ),
               if (item.official?.type case final type? when type != -1)
                 Positioned(

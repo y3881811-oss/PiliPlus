@@ -3,17 +3,25 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/video_card/video_card_h.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/video/source_type.dart';
 import 'package:PiliPlus/models/model_hot_video_item.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/common/play_all_btn_mixin.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/common/play_all_btn_mixin.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/popular_precious/controller.dart';
 import 'package:PiliPlus/utils/grid.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -29,10 +37,14 @@ class PopularPreciousPage extends StatefulWidget {
 
 class _PopularPreciousPageState extends State<PopularPreciousPage>
 <<<<<<< HEAD
+<<<<<<< HEAD
     with GridMixin {
 =======
     with GridMixin, PlayAllBtnMixin {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    with GridMixin, PlayAllBtnMixin {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final _controller = Get.put(PopularPreciousController());
 
   @override
@@ -45,17 +57,24 @@ class _PopularPreciousPageState extends State<PopularPreciousPage>
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],
         ),
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       fab: ViewSafeArea.fab(
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
@@ -90,17 +109,24 @@ class _PopularPreciousPageState extends State<PopularPreciousPage>
               'isContinuePlaying': index != 0,
             }
           : null,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 
   Widget _buildBody(LoadingState<List<HotVideoItemModel>?> value) {
     switch (value) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       case Loading():
 =======
       case Loading _:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case Loading _:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         return gridSkeleton;
       case Success<List<HotVideoItemModel>?>(:final response):
         return SliverGrid.builder(
@@ -110,6 +136,7 @@ class _PopularPreciousPageState extends State<PopularPreciousPage>
             final item = response[index];
             return VideoCardH(
               videoItem: item,
+<<<<<<< HEAD
 <<<<<<< HEAD
               onTap: () {
                 PageUtils.toVideoPage(
@@ -127,12 +154,17 @@ class _PopularPreciousPageState extends State<PopularPreciousPage>
                 );
               },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               onTap: () => toVideoPage(
                 item,
                 index: index,
                 isPlayAll: isPlayAll.value,
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             );
           },
         );

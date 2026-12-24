@@ -4,9 +4,12 @@ import 'package:PiliPlus/models_new/video/video_detail/stat_detail.dart';
 import 'package:PiliPlus/pages/common/common_intro_controller.dart';
 import 'package:PiliPlus/pages/download/download/controller.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/plugin/pl_player/models/play_repeat.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/services/service_locator.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/scroll_offset_helper.dart';
@@ -48,6 +51,7 @@ class LocalIntroController extends CommonIntroController {
   void onChangeEpisode(BaseEpisodeItem episode) => throw UnimplementedError();
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   late final Set<String> aidSet = {};
 
   @override
@@ -59,12 +63,17 @@ class LocalIntroController extends CommonIntroController {
   @override
   bool get hasEpisodes => list.length > 1;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  @override
+  bool get hasEpisodes => list.length > 1;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void onInit() {
     super.onInit();
     videoDetail.value.title = videoDetailCtr.args['title'];
     final controller = Get.find<DownloadController>();
+<<<<<<< HEAD
 <<<<<<< HEAD
     final list = <BiliDownloadEntryInfo>[];
     for (final seaon in controller.seasons) {
@@ -81,6 +90,9 @@ class LocalIntroController extends CommonIntroController {
 =======
     list = RxList<BiliDownloadEntryInfo>(controller.episodes);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    list = RxList<BiliDownloadEntryInfo>(controller.episodes);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final currCid = videoDetailCtr.cid.value;
     final index = list.indexWhere((e) => e.cid == currCid);
     this.index.value = index;
@@ -88,6 +100,7 @@ class LocalIntroController extends CommonIntroController {
       onVideoDetailChange(list[index]);
     }
     if (index != 0) {
+<<<<<<< HEAD
 <<<<<<< HEAD
       SchedulerBinding.instance.addPostFrameCallback((_) {
         final (double offset, double remain) = calcFixedItemOffset(
@@ -124,21 +137,30 @@ class LocalIntroController extends CommonIntroController {
 =======
       SchedulerBinding.instance.addPostFrameCallback(jumpToCurr);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      SchedulerBinding.instance.addPostFrameCallback(jumpToCurr);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     }
   }
 
   final index = (-1).obs;
+<<<<<<< HEAD
 <<<<<<< HEAD
   final list = RxList<BiliDownloadEntryInfo>();
 
   @override
   bool nextPlay() {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late final RxList<BiliDownloadEntryInfo> list;
 
   @override
   bool nextPlay({bool manual = true}) {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final next = index.value + 1;
     if (next < list.length) {
       playIndex(next);
@@ -146,10 +168,14 @@ class LocalIntroController extends CommonIntroController {
     } else {
       final playCtr = videoDetailCtr.plPlayerController;
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (playCtr.playRepeat == PlayRepeat.listCycle) {
 =======
       if (playCtr.playRepeat == .listCycle) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      if (playCtr.playRepeat == .listCycle) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         if (list.length == 1) {
           if (playCtr.videoPlayerController case final ctr?) {
             ctr.seek(Duration.zero).whenComplete(ctr.play);
@@ -185,9 +211,12 @@ class LocalIntroController extends CommonIntroController {
       ..bvid = entry.bvid
       ..cid.value = entry.cid
 <<<<<<< HEAD
+<<<<<<< HEAD
       ..args['dirPath'] = entry.entryDirPath
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ..initFileSource(entry)
       ..initPlayerIfNeeded(false);
     videoDetail
@@ -203,7 +232,10 @@ class LocalIntroController extends CommonIntroController {
     videoPlayerServiceHandler?.onVideoDetailChange(entry, entry.cid, heroTag);
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   void jumpToCurr([_]) {
     final (double offset, double remain) = calcFixedItemOffset(
@@ -211,7 +243,10 @@ class LocalIntroController extends CommonIntroController {
       itemCount: list.length,
     );
     try {
+<<<<<<< HEAD
       final state = videoDetailCtr.scrollKey.currentState;
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       final introScrollCtr = videoDetailCtr.introScrollCtr;
       if (introScrollCtr != null && introScrollCtr.hasClients) {
         final position = introScrollCtr.positions.last;
@@ -221,6 +256,7 @@ class LocalIntroController extends CommonIntroController {
           viewportDimension: position.viewportDimension,
         );
         position.jumpTo(adjustOffset);
+<<<<<<< HEAD
       } else if (state != null && state.mounted) {
         final position =
             (state.innerController as ExtendedNestedScrollController)
@@ -232,10 +268,29 @@ class LocalIntroController extends CommonIntroController {
           viewportDimension: position.viewportDimension,
         );
         position.localJumpTo(adjustOffset);
+=======
+      } else {
+        final state = videoDetailCtr.nestedKey.currentState;
+        if (state != null && state.mounted) {
+          final position =
+              (state.innerController as ExtendedNestedScrollController)
+                  .nestedPositions
+                  .first;
+          final adjustOffset = adjustScrollOffset(
+            offset: offset,
+            remain: remain,
+            viewportDimension: position.viewportDimension,
+          );
+          position.localJumpTo(adjustOffset);
+        }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       }
     } catch (_) {
       if (kDebugMode) rethrow;
     }
   }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }

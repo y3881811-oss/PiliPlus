@@ -3,12 +3,17 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 =======
 import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:flutter/rendering.dart';
+import 'package:material_ui/material_ui.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class ReplyThreadedIndentBox extends SingleChildRenderObjectWidget {
   const ReplyThreadedIndentBox({
@@ -148,6 +153,7 @@ class RenderReplyThreadedIndentBox extends RenderBox
   @override
   Size computeDryLayout(covariant BoxConstraints constraints) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (child case final child?) {
       final indent = _indentWidth;
       final childConstraints = constraints.deflateWidth(indent);
@@ -160,6 +166,8 @@ class RenderReplyThreadedIndentBox extends RenderBox
       return constraints.constrainDimensions(constraints.maxWidth, 0);
     }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final indent = _indentWidth;
     final childConstraints = constraints.deflateWidth(indent);
     final childSize = child!.getDryLayout(childConstraints);
@@ -167,11 +175,15 @@ class RenderReplyThreadedIndentBox extends RenderBox
       childSize.width + indent,
       childSize.height,
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
   void performLayout() {
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (child case final child?) {
       final indent = _indentWidth;
@@ -186,6 +198,8 @@ class RenderReplyThreadedIndentBox extends RenderBox
       size = constraints.constrainDimensions(constraints.maxWidth, 0);
     }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final indent = _indentWidth;
     final childConstraints = constraints.deflateWidth(indent);
     child!.layout(childConstraints, parentUsesSize: true);
@@ -194,11 +208,15 @@ class RenderReplyThreadedIndentBox extends RenderBox
       childSize.width + indent,
       childSize.height,
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (child case final child?) {
       final canvas = context.canvas;
@@ -300,6 +318,8 @@ class RenderReplyThreadedIndentBox extends RenderBox
       context.paintChild(child, Offset(dragIndentX, offsetY));
     }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final canvas = context.canvas;
     final paint = Paint();
     final size = this.size;
@@ -397,11 +417,15 @@ class RenderReplyThreadedIndentBox extends RenderBox
 
     // 6. 子节点右移绘制
     context.paintChild(child!, Offset(dragIndentX, offsetY));
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
   bool hitTestChildren(BoxHitTestResult result, {required Offset position}) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (child case final child?) {
       return result.addWithPaintOffset(
@@ -415,6 +439,8 @@ class RenderReplyThreadedIndentBox extends RenderBox
       return false;
     }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return result.addWithPaintOffset(
       offset: Offset(_indentWidth + _dragDelta, 0),
       position: position,
@@ -422,7 +448,10 @@ class RenderReplyThreadedIndentBox extends RenderBox
         return child!.hitTest(result, position: transformed);
       },
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override

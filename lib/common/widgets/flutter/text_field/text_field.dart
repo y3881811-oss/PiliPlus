@@ -34,10 +34,13 @@ import 'package:cupertino_ui/cupertino_ui.dart'
         TextSelectionOverlay,
         TextSelectionGestureDetectorBuilderDelegate;
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:flutter/foundation.dart'
     show
         defaultTargetPlatform,
@@ -57,7 +60,10 @@ import 'package:flutter/services.dart'
         TextInputConfiguration,
         AutofillConfiguration,
         LengthLimitingTextInputFormatter;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:material_ui/material_ui.dart'
     hide
         TextField,
@@ -119,6 +125,7 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// consider using [TextFormField].
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// {@template flutter.material.textfield.wantKeepAlive}
 /// When the widget has focus, it will prevent itself from disposing via its
 /// underlying [EditableText]'s [AutomaticKeepAliveClientMixin.wantKeepAlive] in
@@ -128,6 +135,9 @@ class _TextFieldSelectionGestureDetectorBuilder
 =======
 /// {@macro cupertino_ui.textfield.wantKeepAlive}
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+/// {@macro cupertino_ui.textfield.wantKeepAlive}
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 ///
 /// Remember to call [RichTextEditingController.dispose] on the [RichTextEditingController]
 /// when it is no longer needed. This will ensure we discard any resources used
@@ -141,19 +151,27 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// ## Obscured Input
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// {@tool dartpad}
 =======
 /// <callout-box>
 ///
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+/// <callout-box>
+///
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /// This example shows how to create a [RichTextField] that will obscure input. The
 /// [InputDecoration] surrounds the field in a border using [OutlineInputBorder]
 /// and adds a label.
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// ** See code in examples/api/lib/material/text_field/text_field.0.dart **
 /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 // TODO(framework): Replace the following block with a @dartpad directive
 // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
 /// {@macro material_ui.dartpad_guide}
@@ -161,7 +179,10 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// {@example /example/lib/text_field/text_field.0.dart#body}
 ///
 /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 ///
 /// ## Reading values
 ///
@@ -170,6 +191,7 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// the user finishes editing.
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// {@tool dartpad}
 /// This sample shows how to get a value from a TextField via the [onSubmitted]
 /// callback.
@@ -177,6 +199,8 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// ** See code in examples/api/lib/material/text_field/text_field.1.dart **
 /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /// <callout-box>
 ///
 /// This sample shows how to get a value from a TextField via the [onSubmitted]
@@ -189,7 +213,10 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// {@example /example/lib/text_field/text_field.1.dart#body}
 ///
 /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 ///
 /// {@macro flutter.widgets.EditableText.lifeCycle}
 ///
@@ -218,6 +245,7 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// {@macro flutter.widgets.editableText.accessibility}
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// {@tool dartpad}
 /// This sample shows how to style a text field to match a filled or outlined
 /// Material Design 3 text field.
@@ -225,6 +253,8 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// ** See code in examples/api/lib/material/text_field/text_field.2.dart **
 /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /// <callout-box>
 ///
 /// This sample shows how to style a text field to match a filled or outlined
@@ -237,7 +267,10 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// {@example /example/lib/text_field/text_field.2.dart#body}
 ///
 /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 ///
 /// ## Scrolling Considerations
 ///
@@ -248,19 +281,27 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// components like [TextSelectionOverlay].
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// {@tool dartpad}
 =======
 /// <callout-box>
 ///
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+/// <callout-box>
+///
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /// This sample demonstrates how to use the [Shortcuts] and [Actions] widgets
 /// to create a custom `Shift+Enter` keyboard shortcut for inserting a new line
 /// in a [RichTextField].
 ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 /// ** See code in examples/api/lib/material/text_field/text_field.3.dart **
 /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 // TODO(framework): Replace the following block with a @dartpad directive
 // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
 /// {@macro material_ui.dartpad_guide}
@@ -268,7 +309,10 @@ class _TextFieldSelectionGestureDetectorBuilder
 /// {@example /example/lib/text_field/text_field.3.dart#body}
 ///
 /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 ///
 /// See also:
 ///
@@ -440,6 +484,7 @@ class RichTextField extends StatefulWidget {
        // Assert the following instead of setting it directly to avoid surprising the user by silently changing the value they set.
        assert(
 <<<<<<< HEAD
+<<<<<<< HEAD
          !identical(textInputAction, TextInputAction.newline) ||
              maxLines == 1 ||
              !identical(keyboardType, TextInputType.text),
@@ -448,6 +493,11 @@ class RichTextField extends StatefulWidget {
              maxLines == 1 ||
              keyboardType != TextInputType.text,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+         textInputAction != TextInputAction.newline ||
+             maxLines == 1 ||
+             keyboardType != TextInputType.text,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
          'Use keyboardType TextInputType.multiline when using TextInputAction.newline on a multiline TextField.',
        ),
        keyboardType =
@@ -465,12 +515,15 @@ class RichTextField extends StatefulWidget {
   /// {@macro flutter.widgets.magnifier.intro}
   ///
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@tool dartpad}
   /// This sample demonstrates how to customize the magnifier that this text field uses.
   ///
   /// ** See code in examples/api/lib/widgets/text_magnifier/text_magnifier.0.dart **
   /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// <callout-box>
   ///
   /// This sample demonstrates how to customize the magnifier that this text field uses.
@@ -482,7 +535,10 @@ class RichTextField extends StatefulWidget {
   /// {@example /example/lib/text_field/text_field_magnifier.0.dart#body}
   ///
   /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final TextMagnifierConfiguration? magnifierConfiguration;
 
   /// {@macro flutter.widgets.editableText.groupId}
@@ -539,7 +595,10 @@ class RichTextField extends StatefulWidget {
   /// configured to show an icon, label, hint text, and error text.
   ///
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// This decoration does not replace the ambient [InputDecorationTheme].
   /// Instead, it is merged with it by [InputDecoration.applyDefaults]. Only the
   /// properties that are left null here take their value from the
@@ -549,7 +608,10 @@ class RichTextField extends StatefulWidget {
   /// [InputDecoration.border] null does not remove that border; pass
   /// [InputBorder.none] to opt out of it explicitly.
   ///
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// Specify null to remove the decoration entirely (including the
   /// extra padding introduced by the decoration to save space for the labels).
   final InputDecoration? decoration;
@@ -558,10 +620,14 @@ class RichTextField extends StatefulWidget {
   final TextInputType keyboardType;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@template flutter.widgets.TextField.textInputAction}
 =======
   /// {@template material_ui.TextField.textInputAction}
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  /// {@template material_ui.TextField.textInputAction}
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// The type of action button to use for the keyboard.
   ///
   /// Defaults to [TextInputAction.newline] if [keyboardType] is
@@ -591,11 +657,14 @@ class RichTextField extends StatefulWidget {
   final TextAlign textAlign;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@macro flutter.material.InputDecorator.textAlignVertical}
   final TextAlignVertical? textAlignVertical;
 
   /// {@macro flutter.widgets.editableText.textDirection}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// {@macro cupertino_ui.InputDecorator.textAlignVertical}
   final TextAlignVertical? textAlignVertical;
 
@@ -612,7 +681,10 @@ class RichTextField extends StatefulWidget {
   ///  * [InputDecoration.hintTextDirection], which specifically controls the hint.
   ///  * [InputDecoration.labelTextDirection], which specifically controls the label.
   ///  * [Directionality], which provides the default direction for the subtree.
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final TextDirection? textDirection;
 
   /// {@macro flutter.widgets.editableText.autofocus}
@@ -732,8 +804,11 @@ class RichTextField extends StatefulWidget {
   final MaxLengthEnforcement? maxLengthEnforcement;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@macro flutter.widgets.editableText.onChanged}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// Called when the user initiates a change to the TextField's
   /// value: when they have inserted or deleted text.
   ///
@@ -741,7 +816,10 @@ class RichTextField extends StatefulWidget {
   // TODO(dkwingsmt): Migrate the doc back to macro
   // flutter.widgets.editableText.onChanged
   // https://github.com/flutter/flutter/issues/189629
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// See also:
   ///
@@ -869,6 +947,7 @@ class RichTextField extends StatefulWidget {
   bool get selectionEnabled => enableInteractiveSelection;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@template flutter.material.textfield.onTap}
   /// Called for the first tap in a series of taps.
   ///
@@ -892,6 +971,9 @@ class RichTextField extends StatefulWidget {
 =======
   /// {@macro cupertino_ui.textfield.onTap}
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  /// {@macro cupertino_ui.textfield.onTap}
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// If [onTapAlwaysCalled] is enabled, this will also be called for consecutive
   /// taps.
@@ -906,11 +988,16 @@ class RichTextField extends StatefulWidget {
   /// {@macro flutter.widgets.editableText.onTapOutside}
   ///
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@tool dartpad}
 =======
   /// <callout-box>
   ///
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  /// <callout-box>
+  ///
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// This example shows how to use a `TextFieldTapRegion` to wrap a set of
   /// "spinner" buttons that increment and decrement a value in the [RichTextField]
   /// without causing the text field to lose keyboard focus.
@@ -919,9 +1006,12 @@ class RichTextField extends StatefulWidget {
   /// into your own project and customize.
   ///
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// ** See code in examples/api/lib/widgets/tap_region/text_field_tap_region.0.dart **
   /// {@end-tool}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   // TODO(framework): Replace the following block with a @dartpad directive
   // when it's supported. https://github.com/dart-lang/dartdoc/issues/4123
   /// {@macro material_ui.dartpad_guide}
@@ -929,7 +1019,10 @@ class RichTextField extends StatefulWidget {
   /// {@example /example/lib/text_field/text_field_tap_region.0.dart#body}
   ///
   /// </callout-box>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// See also:
   ///
@@ -969,14 +1062,20 @@ class RichTextField extends StatefulWidget {
   /// if returning a Text widget, set the [Text.semanticsLabel] property.
   ///
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@tool snippet}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// <callout-box>
   ///
   // TODO(framework): Add unit tests to this code snippet.
   // https://github.com/flutter/flutter/issues/188530
   ///
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// ```dart
   /// Widget counter(
   ///   BuildContext context,
@@ -993,11 +1092,16 @@ class RichTextField extends StatefulWidget {
   /// }
   /// ```
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@end-tool}
 =======
   ///
   /// </callout-box>
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  ///
+  /// </callout-box>
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// If buildCounter returns null, then no counter and no Semantics widget will
   /// be created at all.
@@ -1014,14 +1118,19 @@ class RichTextField extends StatefulWidget {
   final Iterable<String>? autofillHints;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@macro flutter.material.Material.clipBehavior}
 =======
   /// {@macro cupertino_ui.Material.clipBehavior}
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  /// {@macro cupertino_ui.Material.clipBehavior}
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// Defaults to [Clip.hardEdge].
   final Clip clipBehavior;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   /// {@template flutter.material.textfield.restorationId}
   /// Restoration ID to save and restore the state of the text field.
@@ -1043,6 +1152,9 @@ class RichTextField extends StatefulWidget {
 =======
   /// {@macro cupertino_ui.textfield.restorationId}
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  /// {@macro cupertino_ui.textfield.restorationId}
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final String? restorationId;
 
   /// {@macro flutter.widgets.editableText.scribbleEnabled}
@@ -1062,8 +1174,11 @@ class RichTextField extends StatefulWidget {
   final bool? enableInlinePrediction;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// {@macro flutter.widgets.editableText.contentInsertionConfiguration}
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   /// Configuration of handler for media content inserted via the system input
   /// method.
   ///
@@ -1072,7 +1187,10 @@ class RichTextField extends StatefulWidget {
   // TODO(dkwingsmt): Migrate the doc back to macro
   // flutter.widgets.editableText.contentInsertionConfiguration
   // https://github.com/flutter/flutter/issues/189629
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final ContentInsertionConfiguration? contentInsertionConfiguration;
 
   /// {@macro flutter.widgets.EditableText.contextMenuBuilder}
@@ -1496,10 +1614,14 @@ class RichTextFieldState extends State<RichTextField>
       widget.cursorErrorColor ??
       _getEffectiveDecoration().errorStyle?.color ??
 <<<<<<< HEAD
+<<<<<<< HEAD
       Theme.of(context).colorScheme.error;
 =======
       ColorScheme.of(context).error;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      ColorScheme.of(context).error;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   InputDecoration _getEffectiveDecoration() {
     final MaterialLocalizations localizations = MaterialLocalizations.of(
@@ -1815,9 +1937,13 @@ class RichTextFieldState extends State<RichTextField>
     );
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   // AutofillClient implementation end.
 
   TextStyle _getInputStyleForState(TextStyle style) {
@@ -2223,6 +2349,7 @@ TextStyle? _m2StateInputStyle(BuildContext context) =>
     });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 TextStyle _m2CounterErrorStyle(BuildContext context) => Theme.of(
   context,
 ).textTheme.bodySmall!.copyWith(color: Theme.of(context).colorScheme.error);
@@ -2231,6 +2358,11 @@ TextStyle _m2CounterErrorStyle(BuildContext context) =>
     Theme.of(context).textTheme.bodySmall!
         .copyWith(color: ColorScheme.of(context).error);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+TextStyle _m2CounterErrorStyle(BuildContext context) =>
+    Theme.of(context).textTheme.bodySmall!
+        .copyWith(color: ColorScheme.of(context).error);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 // BEGIN GENERATED TOKEN PROPERTIES - TextField
 
@@ -2241,6 +2373,7 @@ TextStyle _m2CounterErrorStyle(BuildContext context) =>
 
 // dart format off
 <<<<<<< HEAD
+<<<<<<< HEAD
 TextStyle? _m3StateInputStyle(BuildContext context) => WidgetStateTextStyle.resolveWith((Set<WidgetState> states) {
   if (states.contains(WidgetState.disabled)) {
     return TextStyle(color: Theme.of(context).textTheme.bodyLarge!.color?.withValues(alpha: 0.38));
@@ -2248,6 +2381,8 @@ TextStyle? _m3StateInputStyle(BuildContext context) => WidgetStateTextStyle.reso
   return TextStyle(color: Theme.of(context).textTheme.bodyLarge!.color);
 });
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 TextStyle? _m3StateInputStyle(BuildContext context) =>
     WidgetStateTextStyle.resolveWith((Set<WidgetState> states) {
       if (states.contains(WidgetState.disabled)) {
@@ -2255,16 +2390,23 @@ TextStyle? _m3StateInputStyle(BuildContext context) =>
       }
       return TextStyle(color: Theme.of(context).textTheme.bodyLarge!.color);
     });
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 TextStyle _m3InputStyle(BuildContext context) => Theme.of(context).textTheme.bodyLarge!;
 
 TextStyle _m3CounterErrorStyle(BuildContext context) =>
 <<<<<<< HEAD
+<<<<<<< HEAD
   Theme.of(context).textTheme.bodySmall!.copyWith(color: Theme.of(context).colorScheme.error);
 =======
     Theme.of(context).textTheme.bodySmall!.copyWith(color: ColorScheme.of(context).error);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    Theme.of(context).textTheme.bodySmall!.copyWith(color: ColorScheme.of(context).error);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 // dart format on
 
 // END GENERATED TOKEN PROPERTIES - TextField

@@ -1,16 +1,22 @@
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/self_sized_horizontal_list.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/pages/contact/view.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 import 'package:PiliPlus/pages/contact/view.dart';
 import 'package:PiliPlus/utils/extension/context_ext.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
 import 'package:PiliPlus/utils/request_utils.dart';
 import 'package:flutter/services.dart' show LengthLimitingTextInputFormatter;
@@ -67,7 +73,10 @@ class _SharePanelState extends State<SharePanel> {
   final TextEditingController _controller = TextEditingController();
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late ColorScheme colorScheme;
 
   @override
@@ -76,7 +85,10 @@ class _SharePanelState extends State<SharePanel> {
     colorScheme = ColorScheme.of(context);
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   void dispose() {
     _focusNode.dispose();
@@ -96,6 +108,7 @@ class _SharePanelState extends State<SharePanel> {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final theme = Theme.of(context);
     return Padding(
       padding: const EdgeInsets.all(12) + MediaQuery.paddingOf(context),
@@ -107,6 +120,8 @@ class _SharePanelState extends State<SharePanel> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return BottomSafeArea(
       minLeft: 12,
       minTop: 12,
@@ -119,7 +134,10 @@ class _SharePanelState extends State<SharePanel> {
           children: [
             Row(
               mainAxisAlignment: .spaceBetween,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               children: [
                 const Text('分享给'),
                 iconButton(
@@ -132,6 +150,7 @@ class _SharePanelState extends State<SharePanel> {
               ],
             ),
             const SizedBox(height: 5),
+<<<<<<< HEAD
 <<<<<<< HEAD
             Row(
               children: [
@@ -252,6 +271,8 @@ class _SharePanelState extends State<SharePanel> {
                 ),
               ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             SizedBox(
               height: 73, // 50 + 14 * 1.5 + 2,
               child: Row(
@@ -373,7 +394,10 @@ class _SharePanelState extends State<SharePanel> {
                   ),
                 ],
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
             const SizedBox(height: 12),
             Row(
@@ -392,10 +416,14 @@ class _SharePanelState extends State<SharePanel> {
                       border: const OutlineInputBorder(
                         borderSide: BorderSide.none,
 <<<<<<< HEAD
+<<<<<<< HEAD
                         borderRadius: BorderRadius.all(Radius.circular(20)),
 =======
                         borderRadius: .all(.circular(20)),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                        borderRadius: .all(.circular(20)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                       ),
                       filled: true,
                       isDense: true,
@@ -404,10 +432,14 @@ class _SharePanelState extends State<SharePanel> {
                         vertical: 6,
                       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
                       fillColor: theme.colorScheme.onInverseSurface,
 =======
                       fillColor: colorScheme.onInverseSurface,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      fillColor: colorScheme.onInverseSurface,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     ),
                     inputFormatters: [LengthLimitingTextInputFormatter(100)],
                   ),
@@ -415,6 +447,7 @@ class _SharePanelState extends State<SharePanel> {
                 const SizedBox(width: 12),
                 FilledButton.tonal(
                   onPressed: _onSend,
+<<<<<<< HEAD
 <<<<<<< HEAD
                   style: FilledButton.styleFrom(
                     tapTargetSize: MaterialTapTargetSize.shrinkWrap,
@@ -427,6 +460,11 @@ class _SharePanelState extends State<SharePanel> {
                     tapTargetSize: .shrinkWrap,
                     visualDensity: .new(horizontal: -2, vertical: -1),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                  style: const ButtonStyle(
+                    tapTargetSize: .shrinkWrap,
+                    visualDensity: .new(horizontal: -2, vertical: -1),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   ),
                   child: const Text('发送'),
                 ),

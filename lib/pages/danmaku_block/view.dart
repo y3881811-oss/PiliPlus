@@ -5,10 +5,15 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/dm_block_type.dart';
 import 'package:PiliPlus/models/user/danmaku_block.dart';
 import 'package:PiliPlus/models/user/danmaku_rule.dart';
@@ -32,9 +37,12 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
   final DanmakuBlockController _controller = Get.put(DanmakuBlockController());
   late PlPlayerController plPlayerController;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -44,6 +52,7 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
   void didChangeDependencies() {
     super.didChangeDependencies();
     padding = MediaQuery.viewPaddingOf(context);
@@ -52,6 +61,8 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
   @override
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void dispose() {
     final ruleFilter = RuleFilter.fromRuleTypeEntries(_controller.rules);
     plPlayerController.filters = ruleFilter;
@@ -95,6 +106,7 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
         ],
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
       fab: Padding(
         padding: .only(
           right: kFloatingActionButtonMargin + padding.right,
@@ -105,6 +117,11 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      fab: ViewSafeArea.fab(
+        minRight: kFloatingActionButtonMargin,
+        minBottom: kFloatingActionButtonMargin,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: FloatingActionButton(
           tooltip: '添加',
           onPressed: () => _showAddDialog(
@@ -120,6 +137,7 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
     if (list.isEmpty) {
       return scrollableError;
     }
+<<<<<<< HEAD
 <<<<<<< HEAD
     return ListView.builder(
       itemCount: list.length,
@@ -167,6 +185,8 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
         );
       },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return CustomScrollView(
       slivers: [
         ViewSliverSafeArea.bottom(
@@ -219,7 +239,10 @@ class _DanmakuBlockPageState extends State<DanmakuBlockPage> {
           ),
         ),
       ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 

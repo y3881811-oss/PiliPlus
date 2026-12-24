@@ -10,10 +10,15 @@ import 'package:PiliPlus/models/dynamics/vote_model.dart';
 import 'package:PiliPlus/utils/color_utils.dart';
 import 'package:PiliPlus/utils/parse_int.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/parse_string.dart';
 import 'package:flutter/foundation.dart' show kDebugMode, Brightness;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/parse_string.dart';
+import 'package:flutter/foundation.dart' show kDebugMode, Brightness;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class ArticleContentModel {
   int? align;
@@ -67,14 +72,19 @@ class Pic {
   String? liveUrl;
   bool? isLongPic;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   String? comment;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  String? comment;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   Pic.fromJson(Map<String, dynamic> json) {
     url = json['url'];
     width = parseDimension(json['width']);
     height = parseDimension(json['height']);
+<<<<<<< HEAD
 <<<<<<< HEAD
     size = parseDimension(json['size']);
 =======
@@ -82,6 +92,11 @@ class Pic {
       this.size = size * 1024;
     }
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    if (json['size'] case num size) {
+      this.size = size * 1024;
+    }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     pics = (json['pics'] as List?)?.map((item) => Pic.fromJson(item)).toList();
     style = json['style'];
     liveUrl = json['live_url'];
@@ -89,9 +104,13 @@ class Pic {
       isLongPic = (height! / width!) > common_style.Style.imgMaxRatio;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     comment = nonNullOrEmptyString(json['comment']);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    comment = nonNullOrEmptyString(json['comment']);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 }
 
@@ -134,9 +153,13 @@ class Node {
   int? nodeType;
   Word? word;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   Link? link;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Link? link;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Rich? rich;
   Formula? formula;
   String? type;
@@ -145,9 +168,13 @@ class Node {
     nodeType = json['node_type'];
     word = json['word'] == null ? null : Word.fromJson(json['word']);
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     link = json['link'] == null ? null : Link.fromJson(json['link']);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    link = json['link'] == null ? null : Link.fromJson(json['link']);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     rich = json['rich'] == null ? null : Rich.fromJson(json['rich']);
     formula = json['formula'] == null
         ? null
@@ -165,7 +192,10 @@ class Formula {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 class Link {
   String? showText;
   String? link;
@@ -197,18 +227,27 @@ int? _parseColor(dynamic rawColor) {
   return null;
 }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 class Word {
   String? words;
   double? fontSize;
   Style? style;
   int? color;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   int? darkColor;
   int? adaptiveColor(Brightness brightness) =>
       brightness == .dark ? darkColor ?? color : color;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  int? darkColor;
+  int? adaptiveColor(Brightness brightness) =>
+      brightness == .dark ? darkColor ?? color : color;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   String? fontLevel;
 
   Word.fromJson(Map<String, dynamic> json) {
@@ -218,6 +257,7 @@ class Word {
     }
     style = json['style'] == null ? null : Style.fromJson(json['style']);
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (json['color'] case final String rawColor
         when rawColor.startsWith('#')) {
       color = ColourUtils.parse2Int(rawColor);
@@ -226,6 +266,10 @@ class Word {
     color = _parseColor(json['color']);
     darkColor = _parseColor(json['dark_color']);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    color = _parseColor(json['color']);
+    darkColor = _parseColor(json['dark_color']);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     fontLevel = json['font_level'];
   }
 
@@ -234,11 +278,16 @@ class Word {
   //   "regular" → 16px（与旧版 HTML 专栏基准一致）
   //   其余/null → 同 regular
 <<<<<<< HEAD
+<<<<<<< HEAD
   double get effectiveFontSize => fontSize ?? _fontLevel2Size(fontLevel);
 =======
   double get effectiveFontSize =>
       fontSize ?? _fontLevel2Size(style?.fontLevel ?? fontLevel);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  double get effectiveFontSize =>
+      fontSize ?? _fontLevel2Size(style?.fontLevel ?? fontLevel);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }
 
 double _fontLevel2Size(String? fontLevel) => switch (fontLevel) {

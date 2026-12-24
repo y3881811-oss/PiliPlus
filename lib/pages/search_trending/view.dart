@@ -1,21 +1,30 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/trending_header.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_constrained_cross_axis.dart';
 import 'package:PiliPlus/common/widgets/sliver/trending_header.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/search/search_trending/list.dart';
 import 'package:PiliPlus/pages/search_trending/controller.dart';
@@ -23,21 +32,30 @@ import 'package:PiliPlus/utils/color_utils.dart';
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/size_ext.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart' hide ListTile;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:piliplus_share/resize_image/image.dart';
 
 const _kMaxExtent = 640.0;
 const _kHeaderRatio = 1125 / 528;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class SearchTrendingPage extends StatefulWidget {
   const SearchTrendingPage({super.key});
@@ -49,6 +67,7 @@ class SearchTrendingPage extends StatefulWidget {
 class _SearchTrendingPageState extends State<SearchTrendingPage> {
   final _controller = Get.putOrFind(SearchTrendingController.new);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   late double _offset;
   final RxDouble _scrollRatio = 0.0.obs;
@@ -143,6 +162,8 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
           ),
         ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   bool _isCentered = false;
   void _callback(bool isCentered) {
     if (_isCentered == isCentered) return;
@@ -227,11 +248,15 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
             ),
           ],
         ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBody(
     ThemeData theme,
@@ -244,6 +269,11 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
     switch (loadingState) {
       case Loading _:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildBody(LoadingState<List<SearchTrendingItemModel>?> loadingState) {
+    switch (loadingState) {
+      case Loading _:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         return linearLoading;
       case Success(:final response):
         if (response != null && response.isNotEmpty) {
@@ -251,10 +281,14 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
             height: 1,
             indent: 48,
 <<<<<<< HEAD
+<<<<<<< HEAD
             color: theme.colorScheme.outline.withValues(alpha: 0.1),
 =======
             color: colorScheme.outline.withValues(alpha: 0.1),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            color: colorScheme.outline.withValues(alpha: 0.1),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           );
           return SliverList.separated(
             itemCount: response.length,
@@ -279,10 +313,14 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
                           color: ColourUtils.index2Color(
                             index - _controller.topCount,
 <<<<<<< HEAD
+<<<<<<< HEAD
                             theme.colorScheme.outline,
 =======
                             colorScheme.outline,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                            colorScheme.outline,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                           ),
                           fontSize: 17,
                           fontStyle: FontStyle.italic,
@@ -304,6 +342,7 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
                       CachedNetworkImage(
                         height: 16,
 <<<<<<< HEAD
+<<<<<<< HEAD
                         memCacheHeight: 16.cacheSize(context),
                         imageUrl: ImageUtils.thumbnailUrl(item.icon!),
                         placeholder: (_, _) => const SizedBox.shrink(),
@@ -312,6 +351,11 @@ class _SearchTrendingPageState extends State<SearchTrendingPage> {
                         gaplessPlayback: true,
                         imageUrl: ImageUtils.thumbnailUrl(item.icon!),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                        isCacheWidth: false,
+                        gaplessPlayback: true,
+                        imageUrl: ImageUtils.thumbnailUrl(item.icon!),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                       ),
                     ] else if (item.showLiveIcon == true) ...[
                       const SizedBox(width: 4),

@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/style.dart';
@@ -7,6 +8,8 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
@@ -16,20 +19,29 @@ import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recogniz
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image/opus_gallery_layout.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/dynamic/article_type.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/models/dynamics/article_content_model.dart' show Pic;
@@ -38,6 +50,7 @@ import 'package:PiliPlus/pages/article/controller.dart';
 import 'package:PiliPlus/pages/article/widgets/article_ops.dart';
 import 'package:PiliPlus/pages/article/widgets/html_render.dart';
 import 'package:PiliPlus/pages/article/widgets/opus_content.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 import 'package:PiliPlus/pages/article/widgets/sliver_to_box_adapter.dart';
@@ -50,6 +63,8 @@ import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
 import 'package:PiliPlus/utils/grid.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/article/widgets/sliver_to_box_adapter.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_page.dart';
 import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
@@ -60,7 +75,10 @@ import 'package:PiliPlus/utils/extension/context_ext.dart';
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -135,6 +153,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
       child: SimpleScaffold(
         appBar: _buildAppBar(),
 <<<<<<< HEAD
+<<<<<<< HEAD
         body: Padding(
           padding: .only(left: padding.left, right: padding.right),
           child: _buildPage(),
@@ -142,6 +161,9 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
 =======
         body: ViewSafeArea.horizontal(child: _buildPage()),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        body: ViewSafeArea.horizontal(child: _buildPage()),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         fab: SlideTransition(
           position: fabAnimation,
           child: _buildBottom(),
@@ -151,6 +173,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
   }
 
   Widget _buildPage() {
+<<<<<<< HEAD
 <<<<<<< HEAD
     double padding = max(maxWidth / 2 - Grid.smallCardWidth, 0);
     if (isPortrait) {
@@ -162,6 +185,11 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
       return DynLayout(
         left: SelectionArea(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    if (isPortrait) {
+      return DynLayout(
+        left: SelectionArea(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: CustomScrollView(
             primary: true,
             key: _centerKey,
@@ -169,21 +197,29 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
             physics: const AlwaysScrollableScrollPhysics(),
             slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
               _buildContent(
                 maxWidth - this.padding.horizontal - 2 * padding - 24,
               ),
 =======
               _buildContent(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              _buildContent(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               SelectionContainer.disabled(
                 child: SliverToBoxAdapter(
                   child: Divider(
                     thickness: 8,
 <<<<<<< HEAD
+<<<<<<< HEAD
                     color: theme.dividerColor.withValues(alpha: 0.05),
 =======
                     color: colorScheme.outline.withValues(alpha: 0.05),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                    color: colorScheme.outline.withValues(alpha: 0.05),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   ),
                 ),
               ),
@@ -201,6 +237,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     }
 
     _centerKey = null;
+<<<<<<< HEAD
 <<<<<<< HEAD
     padding = padding / 4;
     final flex = controller.ratio[0].toInt();
@@ -260,6 +297,8 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
 
   Widget _buildContent(double maxWidth) => SliverPadding(
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return DynLayout(
       left: SelectionArea(
         child: CustomScrollView(
@@ -289,7 +328,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
   }
 
   Widget _buildContent() => SliverPadding(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     padding: const .symmetric(horizontal: 12, vertical: 8),
     sliver: Obx(
       () {
@@ -302,15 +344,19 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
               opus: controller.opus!,
               images: controller.images,
 <<<<<<< HEAD
+<<<<<<< HEAD
               maxWidth: maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               opusId: controller.id,
               reverse: reverse,
             );
           } else if (modules?.moduleBlocked case final moduleBlocked?) {
             // if (kDebugMode) debugPrint('moduleBlocked');
             content = SliverToBoxAdapter(
+<<<<<<< HEAD
 <<<<<<< HEAD
               child: moduleBlockedItem(
                 context,
@@ -320,6 +366,9 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
 =======
               child: moduleBlockedItem(context, colorScheme, moduleBlocked),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              child: moduleBlockedItem(context, colorScheme, moduleBlocked),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             );
           } else if (controller.articleData?.content != null) {
             if (controller.articleData?.type == 3) {
@@ -328,9 +377,12 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                 reverse: reverse,
                 ops: controller.articleData?.ops,
 <<<<<<< HEAD
+<<<<<<< HEAD
                 maxWidth: maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               );
             }
             // if (kDebugMode) debugPrint('html page');
@@ -341,9 +393,12 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                   context: context,
                   html: controller.articleData!.content!,
 <<<<<<< HEAD
+<<<<<<< HEAD
                   maxWidth: maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 ),
               );
             } else {
@@ -355,9 +410,12 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                     context: context,
                     element: res.body!.children[index],
 <<<<<<< HEAD
+<<<<<<< HEAD
                     maxWidth: maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   );
                 },
                 separatorBuilder: (_, _) => const SizedBox(height: 10),
@@ -390,10 +448,14 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                   child: SelectionContainer.disabled(
                     child: opusCollection(
 <<<<<<< HEAD
+<<<<<<< HEAD
                       theme.colorScheme,
 =======
                       colorScheme,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      colorScheme,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                       modules!.moduleCollection!,
                     ),
                   ),
@@ -456,10 +518,14 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   PreferredSizeWidget _buildAppBar() => AppBar(
 =======
   Widget _buildAppBar() => AppBar(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildAppBar() => AppBar(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     title: Obx(() {
       if (controller.isLoaded.value && controller.showTitle.value) {
         return Text(controller.summary.title!);
@@ -469,10 +535,14 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     actions: [
       const SizedBox(width: 4),
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (!isPortrait) ratioWidget(maxWidth),
 =======
       if (!isPortrait) ratioWidget(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      if (!isPortrait) ratioWidget(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       IconButton(
         tooltip: '浏览器打开',
         onPressed: () => PageUtils.inAppWebview(controller.url),
@@ -508,6 +578,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
               controller.opusData?.modules.moduleBlocked == null)
             PopupMenuItem(
 <<<<<<< HEAD
+<<<<<<< HEAD
               onTap: () async {
                 final summary = controller.summary;
                 try {
@@ -537,6 +608,9 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
 =======
               onTap: _onShareMsg,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              onTap: _onShareMsg,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               child: const Row(
                 spacing: 10,
                 mainAxisSize: .min,
@@ -552,6 +626,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
     ],
   );
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBottom() {
     if (!controller.showDynActionBar) {
@@ -802,6 +877,8 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
             top: 12,
             right: 12,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Future<void> _onShareMsg() async {
     final summary = controller.summary;
     try {
@@ -1060,7 +1137,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
           () => PBadge(
             top: 6,
             right: 6,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             type: .gray,
             text: '${controller.topIndex.value + 1}/$length',
           ),
@@ -1068,7 +1148,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
       ],
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     late final pic = pics.first;
     if (pics.length == 1 && pic.width != null && pic.height != null) {
       child = OpusGalleryLayout(
@@ -1086,7 +1169,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
       padding: const .only(bottom: 10),
       child: child,
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   Widget? _buildAuthor() {
@@ -1114,6 +1200,7 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                   crossAxisAlignment: .start,
                   children: [
 <<<<<<< HEAD
+<<<<<<< HEAD
                     Text(
                       controller.summary.author?.name ?? '',
                       style: TextStyle(
@@ -1123,10 +1210,14 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
 =======
                     Text(controller.summary.author?.name ?? ''),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                    Text(controller.summary.author?.name ?? ''),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     if (pubTime != null)
                       Text(
                         DateFormatUtils.format(pubTime),
                         style: TextStyle(
+<<<<<<< HEAD
 <<<<<<< HEAD
                           color: theme.colorScheme.outline,
                           fontSize: theme.textTheme.labelSmall!.fontSize,
@@ -1134,6 +1225,10 @@ class _ArticlePageState extends CommonDynPageState<ArticlePage>
                           fontSize: 11,
                           color: colorScheme.outline,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                          fontSize: 11,
+                          color: colorScheme.outline,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         ),
                       ),
                   ],

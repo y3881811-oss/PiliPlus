@@ -11,9 +11,12 @@ import 'package:PiliPlus/utils/app_sign.dart';
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/storage_pref.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
@@ -26,10 +29,13 @@ class AccountManager extends Interceptor {
   AccountManager();
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   static String blockServer = Pref.blockServer;
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   static String getCookies(List<Cookie> cookies) {
     // Sort cookies by path (longer path first).
     cookies.sort((a, b) {
@@ -222,12 +228,16 @@ class AccountManager extends Interceptor {
 
   static bool _skipCookie(String path) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return path.startsWith(blockServer) ||
         path.contains('hdslb.com') ||
         path.contains('biliimg.com');
 =======
     return path.contains('hdslb.com') || path.contains('biliimg.com');
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return path.contains('hdslb.com') || path.contains('biliimg.com');
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   static Account _findAccount(String path) => ApiType.loginApi.contains(path)

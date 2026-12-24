@@ -2,9 +2,13 @@ import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/avatars.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/button/style.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/button/style.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
@@ -23,13 +27,18 @@ import 'package:PiliPlus/models_new/space/space/images.dart';
 import 'package:PiliPlus/models_new/space/space/live.dart';
 import 'package:PiliPlus/models_new/space/space/pr_info.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/models_new/space/space/space_tag.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/models_new/space/space/space_tag.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models_new/space/space/top.dart';
 import 'package:PiliPlus/pages/fan/view.dart';
 import 'package:PiliPlus/pages/follow/view.dart';
 import 'package:PiliPlus/pages/follow_type/followed/view.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/pages/member/widget/header_layout_widget.dart';
 import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
@@ -37,6 +46,10 @@ import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
 import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
 import 'package:PiliPlus/pages/member/widget/profile_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/member/widget/medal_widget.dart';
+import 'package:PiliPlus/pages/member/widget/profile_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/member_guard/view.dart';
 import 'package:PiliPlus/pages/member_upower_rank/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
@@ -45,10 +58,14 @@ import 'package:PiliPlus/utils/bili_colors.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 import 'package:PiliPlus/utils/color_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
@@ -99,6 +116,7 @@ class UserInfoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final colorScheme = Theme.of(context).colorScheme;
     final isLight = colorScheme.isLight;
     final width = MediaQuery.widthOf(context);
@@ -112,6 +130,8 @@ class UserInfoCard extends StatelessWidget {
   }
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final colorScheme = ColorScheme.of(context);
     final isLight = colorScheme.isLight;
     final isPortrait = MediaQuery.isPortraitOf(context);
@@ -152,7 +172,10 @@ class UserInfoCard extends StatelessWidget {
           );
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _countWidget({
     required ColorScheme colorScheme,
     required UserInfoType type,
@@ -161,30 +184,42 @@ class UserInfoCard extends StatelessWidget {
     VoidCallback? onTap;
     switch (type) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       case UserInfoType.fan:
 =======
       case .fan:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case .fan:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         count = card.fans;
         onTap = () => FansPage.toFansPage(
           mid: card.mid,
           name: card.name,
         );
 <<<<<<< HEAD
+<<<<<<< HEAD
       case UserInfoType.follow:
 =======
       case .follow:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case .follow:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         count = card.attention;
         onTap = () => FollowPage.toFollowPage(
           mid: card.mid,
           name: card.name,
         );
 <<<<<<< HEAD
+<<<<<<< HEAD
       case UserInfoType.like:
 =======
       case .like:
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      case .like:
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         count = card.likes?.likeNum;
     }
     void onShowCount() => SmartDialog.showToast(
@@ -221,10 +256,14 @@ class UserInfoCard extends StatelessWidget {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   List<Widget> _buildLeft(
 =======
   List<Widget> _buildUserInfo(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  List<Widget> _buildUserInfo(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     BuildContext context,
     ColorScheme colorScheme,
     bool isLight,
@@ -272,6 +311,7 @@ class UserInfoCard extends StatelessWidget {
         }
       }
     }
+<<<<<<< HEAD
 <<<<<<< HEAD
     return Padding(
       padding: const .only(left: 20, right: 20),
@@ -340,6 +380,8 @@ class UserInfoCard extends StatelessWidget {
         ],
       ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Wrap(
       spacing: 8,
       runSpacing: 8,
@@ -403,11 +445,15 @@ class UserInfoCard extends StatelessWidget {
         //   ),
         ?liveMedal,
       ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 
   Widget _buildVerify(ColorScheme colorScheme) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     return Container(
       margin: const .only(left: 20, top: 8, right: 20),
@@ -415,6 +461,10 @@ class UserInfoCard extends StatelessWidget {
     Widget child = Container(
       margin: const .only(top: 8),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    Widget child = Container(
+      margin: const .only(top: 8),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       padding: const .symmetric(horizontal: 5, vertical: 2),
       decoration: BoxDecoration(
         borderRadius: const .all(.circular(12)),
@@ -445,10 +495,14 @@ class UserInfoCard extends StatelessWidget {
                 ),
               ),
 <<<<<<< HEAD
+<<<<<<< HEAD
               const TextSpan(text: ' '),
 =======
               const TextSpan(text: ' ', style: TextStyle(height: 1)),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              const TextSpan(text: ' ', style: TextStyle(height: 1)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ],
             TextSpan(
               text: card.officialVerify!.spliceTitle!,
@@ -463,6 +517,7 @@ class UserInfoCard extends StatelessWidget {
       ),
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
   }
 
   Widget _buildSign() {
@@ -471,6 +526,8 @@ class UserInfoCard extends StatelessWidget {
       child: SelectionText(
         card.sign!.trim().replaceAll(RegExp(r'\n{2,}'), '\n'),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return child;
   }
 
@@ -481,7 +538,10 @@ class UserInfoCard extends StatelessWidget {
       padding: const .only(top: 6),
       child: SelectionText(
         card.sign!.trim().replaceAll(_regex, '\n'),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         style: const TextStyle(fontSize: 14),
       ),
     );
@@ -489,6 +549,7 @@ class UserInfoCard extends StatelessWidget {
 
   Widget _buildExtraInfo(ColorScheme colorScheme) {
     final style = TextStyle(
+<<<<<<< HEAD
 <<<<<<< HEAD
       fontSize: 12,
       height: 1,
@@ -498,6 +559,8 @@ class UserInfoCard extends StatelessWidget {
     return Padding(
       padding: const .only(left: 20, top: 8, right: 20),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       height: 1,
       fontSize: 12,
       color: colorScheme.outline,
@@ -505,7 +568,10 @@ class UserInfoCard extends StatelessWidget {
     const strutStyle = StrutStyle(height: 1, leading: 0, fontSize: 12);
     return Padding(
       padding: const .only(top: 8),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: Wrap(
         spacing: 10,
         runSpacing: 8,
@@ -520,6 +586,7 @@ class UserInfoCard extends StatelessWidget {
             ),
           ),
           ...?card.spaceTag?.map(
+<<<<<<< HEAD
 <<<<<<< HEAD
             (item) {
               final hasUri = item.uri?.isNotEmpty ?? false;
@@ -573,13 +640,21 @@ class UserInfoCard extends StatelessWidget {
           ),
           if (hasMedal) _buildMedal(style, strutStyle),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            (tag) => _buildSpaceTag(colorScheme, tag, style, strutStyle),
+          ),
+          if (hasMedal) _buildMedal(style, strutStyle),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ],
       ),
     );
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildMedal(TextStyle style, StrutStyle strutStyle) {
     return Builder(
       builder: (context) {
@@ -634,7 +709,10 @@ class UserInfoCard extends StatelessWidget {
     return child;
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildBanWidget(ColorScheme colorScheme, bool isLight) {
     return Container(
       width: .infinity,
@@ -643,10 +721,14 @@ class UserInfoCard extends StatelessWidget {
         color: isLight ? colorScheme.errorContainer : colorScheme.error,
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
       margin: const .only(left: 20, top: 8, right: 20),
 =======
       margin: const .only(top: 8),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      margin: const .only(top: 8),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       padding: const .symmetric(horizontal: 8, vertical: 4),
       child: Text.rich(
         TextSpan(
@@ -675,6 +757,7 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Column _buildRight(ColorScheme colorScheme) => Column(
     spacing: 5,
@@ -797,6 +880,8 @@ class UserInfoCard extends StatelessWidget {
     ],
   );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Column _buildActions(ColorScheme colorScheme) {
     WidgetStateProperty<Color>? overlayColor_;
     WidgetStateProperty<Color>? foregroundColor;
@@ -924,7 +1009,10 @@ class UserInfoCard extends StatelessWidget {
       ],
     );
   }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   Widget _buildAvatar(ColorScheme scheme) {
     final pendant = card.pendant?.image;
@@ -957,6 +1045,7 @@ class UserInfoCard extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Column _buildV(
     BuildContext context,
@@ -997,19 +1086,25 @@ class UserInfoCard extends StatelessWidget {
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildCollectionHeader(
     BuildContext context,
     ColorScheme scheme,
     bool isLight,
     List<TopImage> imgUrls,
 <<<<<<< HEAD
+<<<<<<< HEAD
     double width,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ) {
     if (imgUrls.length == 1) {
       final img = imgUrls.first;
       final title = img.title;
+<<<<<<< HEAD
 <<<<<<< HEAD
       Widget child = _buildHeader(
         context,
@@ -1020,6 +1115,11 @@ class UserInfoCard extends StatelessWidget {
         context,
         isLight,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      Widget child = _buildCommonHeader(
+        context,
+        isLight,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         img.header,
         filter: false,
         fullCover: img.fullCover,
@@ -1028,9 +1128,13 @@ class UserInfoCard extends StatelessWidget {
       if (title != null) {
         return Stack(
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
           fit: .passthrough,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          fit: .passthrough,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           clipBehavior: .none,
           children: [
             child,
@@ -1046,9 +1150,12 @@ class UserInfoCard extends StatelessWidget {
     }
     final controller = headerControllerBuilder();
 <<<<<<< HEAD
+<<<<<<< HEAD
     final memCacheWidth = width.cacheSize(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return GestureDetector(
       behavior: .opaque,
       onTap: () => PageUtils.imageView(
@@ -1056,14 +1163,20 @@ class UserInfoCard extends StatelessWidget {
         imgList: imgUrls.map((e) => SourceModel(url: e.fullCover)).toList(),
         onPageChanged: controller.jumpToPage,
 <<<<<<< HEAD
+<<<<<<< HEAD
       ),
       child: Stack(
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         tag: hashCode.toString(),
       ),
       child: Stack(
         fit: .passthrough,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         clipBehavior: .none,
         children: [
           SizedBox(
@@ -1077,6 +1190,7 @@ class UserInfoCard extends StatelessWidget {
                 final img = imgUrls[index];
                 return fromHero(
 <<<<<<< HEAD
+<<<<<<< HEAD
                   tag: img.fullCover,
                   child: CachedNetworkImage(
                     fit: .cover,
@@ -1086,13 +1200,18 @@ class UserInfoCard extends StatelessWidget {
                     width: width,
                     memCacheWidth: memCacheWidth,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   tag: '${img.fullCover}$hashCode',
                   child: CachedNetworkImage(
                     fit: .cover,
                     height: kHeaderHeight,
                     gaplessPlayback: true,
                     alignment: Alignment(0.0, img.dy),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     imageUrl: ImageUtils.thumbnailUrl(img.header),
                     fadeInDuration: const Duration(milliseconds: 120),
                     fadeOutDuration: const Duration(milliseconds: 120),
@@ -1128,6 +1247,7 @@ class UserInfoCard extends StatelessWidget {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildHeader(
     BuildContext context,
     bool isLight,
@@ -1137,6 +1257,11 @@ class UserInfoCard extends StatelessWidget {
     BuildContext context,
     bool isLight,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildCommonHeader(
+    BuildContext context,
+    bool isLight,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     String imgUrl, {
     bool filter = true,
     String? fullCover,
@@ -1146,27 +1271,36 @@ class UserInfoCard extends StatelessWidget {
     return GestureDetector(
       behavior: .opaque,
 <<<<<<< HEAD
+<<<<<<< HEAD
       onTap: () => PageUtils.imageView(imgList: [SourceModel(url: img)]),
       child: fromHero(
         tag: img,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       onTap: () => PageUtils.imageView(
         imgList: [SourceModel(url: img)],
         tag: hashCode.toString(),
       ),
       child: fromHero(
         tag: '$img$hashCode',
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: CachedNetworkImage(
           fit: .cover,
           alignment: alignment,
           height: kHeaderHeight,
           gaplessPlayback: true,
 <<<<<<< HEAD
+<<<<<<< HEAD
           width: width,
           memCacheWidth: width.cacheSize(context),
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           imageUrl: ImageUtils.thumbnailUrl(imgUrl),
           placeholder: (_, _) =>
               const SizedBox(width: .infinity, height: kHeaderHeight),
@@ -1204,9 +1338,12 @@ class UserInfoCard extends StatelessWidget {
 
     Widget child = Container(
 <<<<<<< HEAD
+<<<<<<< HEAD
       margin: const .only(top: 8),
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       padding: const .symmetric(horizontal: 16, vertical: 10),
       color: ColourUtils.parseColor(
         isLight ? prInfo.bgColor : prInfo.bgColorNight,
@@ -1217,6 +1354,7 @@ class UserInfoCard extends StatelessWidget {
             CachedNetworkImage(
               height: 20,
 <<<<<<< HEAD
+<<<<<<< HEAD
               memCacheHeight: 20.cacheSize(context),
               imageUrl: ImageUtils.thumbnailUrl(icon),
               placeholder: (_, _) => const SizedBox.shrink(),
@@ -1225,6 +1363,11 @@ class UserInfoCard extends StatelessWidget {
               gaplessPlayback: true,
               imageUrl: ImageUtils.thumbnailUrl(icon),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              isCacheWidth: false,
+              gaplessPlayback: true,
+              imageUrl: ImageUtils.thumbnailUrl(icon),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               fadeInDuration: .zero,
               fadeOutDuration: .zero,
             ),
@@ -1249,16 +1392,21 @@ class UserInfoCard extends StatelessWidget {
     if (prInfo.url?.isNotEmpty ?? false) {
       return GestureDetector(
 <<<<<<< HEAD
+<<<<<<< HEAD
         onTap: () => PageUtils.handleWebview(prInfo.url!),
 =======
         onTap: () => PiliScheme.routePushFromUrl(prInfo.url!),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        onTap: () => PiliScheme.routePushFromUrl(prInfo.url!),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: child,
       );
     }
     return child;
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Column _buildH(BuildContext context, ColorScheme scheme, bool isLight) =>
       Column(
@@ -1301,6 +1449,8 @@ class UserInfoCard extends StatelessWidget {
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildChargeItem(
     ColorScheme colorScheme,
     List<Owner>? list,
@@ -1382,6 +1532,7 @@ class UserInfoCard extends StatelessWidget {
         child = children.first;
       } else {
 <<<<<<< HEAD
+<<<<<<< HEAD
         child = isPortrait
             ? Row(mainAxisAlignment: .spaceBetween, children: children)
             : Wrap(spacing: 10, runSpacing: 6, children: children);
@@ -1389,6 +1540,8 @@ class UserInfoCard extends StatelessWidget {
       return Padding(
         padding: const .only(left: 20, right: 20, top: 6),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child = Row(
           spacing: isPortrait ? 0 : 10,
           mainAxisAlignment: isPortrait ? .spaceBetween : .start,
@@ -1397,7 +1550,10 @@ class UserInfoCard extends StatelessWidget {
       }
       return Padding(
         padding: const .only(top: 6),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: child,
       );
     }
@@ -1413,10 +1569,14 @@ class UserInfoCard extends StatelessWidget {
     if (flag) list = list.sublist(0, 3);
     Widget child = Padding(
 <<<<<<< HEAD
+<<<<<<< HEAD
       padding: const .only(left: 20, top: 6, right: 20),
 =======
       padding: const .only(top: 6),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      padding: const .only(top: 6),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: Row(
         mainAxisSize: .min,
         children: [

@@ -2,10 +2,15 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/sub/sub/list.dart';
 import 'package:PiliPlus/models_new/sub/sub_detail/data.dart';
@@ -48,9 +53,13 @@ class _SubDetailPageState extends State<SubDetailPage>
   @override
   late final SubDetailController controller;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   late ThemeData theme;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  late ThemeData theme;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -63,10 +72,13 @@ class _SubDetailPageState extends State<SubDetailPage>
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final padding = MediaQuery.viewPaddingOf(context);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void didChangeDependencies() {
     super.didChangeDependencies();
     theme = Theme.of(context);
@@ -75,7 +87,10 @@ class _SubDetailPageState extends State<SubDetailPage>
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Material(
       color: theme.colorScheme.surface,
       child: refreshIndicator(
@@ -84,6 +99,7 @@ class _SubDetailPageState extends State<SubDetailPage>
           controller: controller.scrollController,
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
             _appBar(theme, padding),
             SliverPadding(
@@ -98,6 +114,11 @@ class _SubDetailPageState extends State<SubDetailPage>
             ViewSliverSafeArea.all(
               minTop: 7,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            _appBar(),
+            ViewSliverSafeArea.all(
+              minTop: 7,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(
                 () => _buildBody(controller.loadingState.value),
               ),
@@ -134,6 +155,7 @@ class _SubDetailPageState extends State<SubDetailPage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _appBar(ThemeData theme, EdgeInsets padding) {
     final info = controller.subInfo;
     if (info != null) return _buildAppBar(theme, padding, info);
@@ -146,6 +168,8 @@ class _SubDetailPageState extends State<SubDetailPage>
           controller.subInfo!,
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _appBar() {
     final info = controller.subInfo;
     if (info != null) return _buildAppBar(info);
@@ -153,16 +177,23 @@ class _SubDetailPageState extends State<SubDetailPage>
       return switch (controller.loadingState.value) {
         Loading() || Error() => const SliverAppBar(),
         Success() => _buildAppBar(controller.subInfo!),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       };
     });
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildAppBar(ThemeData theme, EdgeInsets padding, SubItemModel info) {
 =======
   Widget _buildAppBar(SubItemModel info) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildAppBar(SubItemModel info) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final style = TextStyle(
       height: 1,
       fontSize: 12.5,
@@ -199,10 +230,14 @@ class _SubDetailPageState extends State<SubDetailPage>
       ),
       flexibleSpace: FlexibleSpaceBar(
 <<<<<<< HEAD
+<<<<<<< HEAD
         background: Container(
 =======
         background: DecoratedBox(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        background: DecoratedBox(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           decoration: BoxDecoration(
             border: Border(
               bottom: BorderSide(
@@ -210,6 +245,7 @@ class _SubDetailPageState extends State<SubDetailPage>
               ),
             ),
           ),
+<<<<<<< HEAD
 <<<<<<< HEAD
           padding: EdgeInsets.only(
             top: kToolbarHeight + padding.top + 10,
@@ -257,6 +293,8 @@ class _SubDetailPageState extends State<SubDetailPage>
               ),
             ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: ViewSafeArea.only(
             top: true,
             left: true,
@@ -304,7 +342,10 @@ class _SubDetailPageState extends State<SubDetailPage>
                 ),
               ],
             ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ),
         ),
       ),

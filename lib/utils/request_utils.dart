@@ -1,15 +1,21 @@
 import 'dart:convert' show jsonEncode;
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/grpc/bilibili/im/type.pbenum.dart';
 import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
@@ -203,12 +209,16 @@ abstract final class RequestUtils {
                     useSafeArea: true,
                     isScrollControlled: true,
 <<<<<<< HEAD
+<<<<<<< HEAD
                     constraints: BoxConstraints(
                       maxWidth: min(640, MediaQuery.shortestSideOf(context)),
                     ),
 =======
                     constraints: const BoxConstraints(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                    constraints: const BoxConstraints(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     builder: (BuildContext context) {
                       final maxChildSize =
                           PlatformUtils.isMobile &&
@@ -216,10 +226,14 @@ abstract final class RequestUtils {
                           ? 1.0
                           : 0.7;
 <<<<<<< HEAD
+<<<<<<< HEAD
                       return DraggableScrollableSheet(
 =======
                       final child = DraggableScrollableSheet(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      final child = DraggableScrollableSheet(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         minChildSize: 0,
                         maxChildSize: 1,
                         snap: true,
@@ -235,9 +249,13 @@ abstract final class RequestUtils {
                         },
                       );
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
                       return ModalBottomSheetLayout.width(child: child);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      return ModalBottomSheetLayout.width(child: child);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     },
                   );
                   if (result != null) {

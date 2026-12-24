@@ -1,14 +1,20 @@
 import 'dart:async';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_top/topic_item.dart';
 import 'package:PiliPlus/pages/dynamics_select_topic/controller.dart';
@@ -38,6 +44,7 @@ class SelectTopicPanel extends StatefulWidget {
       useSafeArea: true,
       isScrollControlled: true,
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(600, MediaQuery.shortestSideOf(context)),
       ),
@@ -53,6 +60,8 @@ class SelectTopicPanel extends StatefulWidget {
           scrollController: scrollController,
           onCachePos: onCachePos,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       constraints: const BoxConstraints(),
       builder: (context) => ModalBottomSheetLayout.width(
         child: DraggableScrollableSheet(
@@ -67,7 +76,10 @@ class SelectTopicPanel extends StatefulWidget {
             scrollController: scrollController,
             onCachePos: onCachePos,
           ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ),
       ),
     );
@@ -213,6 +225,7 @@ class _SelectTopicPanelState
       Success<List<TopicItem>?>(:final response) =>
         response != null && response.isNotEmpty
 <<<<<<< HEAD
+<<<<<<< HEAD
             ? ListView.builder(
                 padding: EdgeInsets.only(
                   bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -229,6 +242,8 @@ class _SelectTopicPanelState
                 },
                 itemCount: response.length,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ? CustomScrollView(
                 controller: widget.scrollController,
                 slivers: [
@@ -247,7 +262,10 @@ class _SelectTopicPanelState
                     ),
                   ),
                 ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               )
             : _errWidget(),
       Error(:final errMsg) => _errWidget(errMsg),

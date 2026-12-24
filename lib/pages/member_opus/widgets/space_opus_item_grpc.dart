@@ -20,11 +20,14 @@ class SpaceOpusItemGrpc extends StatelessWidget {
   Widget build(BuildContext context) {
     final flowItemOpus = item.flowItemOpus;
 <<<<<<< HEAD
+<<<<<<< HEAD
     final hasPic = flowItemOpus.hasCoverPic();
     final coverPic = hasPic ? flowItemOpus.coverPic : null;
     final hasExtend = item.hasExtend();
     final extend = hasExtend ? item.extend : null;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final hasExtend = item.hasExtend();
     final extend = hasExtend ? item.extend : null;
 
@@ -82,7 +85,10 @@ class SpaceOpusItemGrpc extends StatelessWidget {
       cover = null;
     }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Card(
       shape: const RoundedRectangleBorder(borderRadius: Style.borderRadius6),
       child: InkWell(
@@ -91,6 +97,7 @@ class SpaceOpusItemGrpc extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
 <<<<<<< HEAD
             if (hasPic)
               Stack(
@@ -146,6 +153,9 @@ class SpaceOpusItemGrpc extends StatelessWidget {
 =======
             ?cover,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ?cover,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             if (hasExtend)
               Padding(
                 padding: const EdgeInsets.symmetric(

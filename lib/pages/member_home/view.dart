@@ -4,9 +4,13 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show platformAlwaysClampingPhysics;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/space/space/data.dart';
 import 'package:PiliPlus/models_new/space/space/tab2.dart';
@@ -59,9 +63,12 @@ class _MemberHomeState extends State<MemberHome>
   late final _ctr = Get.find<MemberController>(tag: widget.heroTag);
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   late bool isVertical;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late ColorScheme colorScheme;
 
   @override
@@ -69,9 +76,12 @@ class _MemberHomeState extends State<MemberHome>
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     isVertical = MediaQuery.widthOf(context) < 600;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
@@ -139,6 +149,7 @@ class _MemberHomeState extends State<MemberHome>
               ..._buildSeason(response.season!.count!, seasons),
             ?_buildLiveItem,
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 100 + MediaQuery.viewPaddingOf(context).bottom,
@@ -147,6 +158,9 @@ class _MemberHomeState extends State<MemberHome>
 =======
             const ViewSliverSafeArea.bottom(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            const ViewSliverSafeArea.bottom(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ],
         );
       case Error(:final errMsg):
@@ -317,10 +331,14 @@ class _MemberHomeState extends State<MemberHome>
           builder: (context, opusGridInfo) => archives
               .take(
 <<<<<<< HEAD
+<<<<<<< HEAD
                 isVertical
 =======
                 opusGridInfo.crossAxisExtent < 600
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                opusGridInfo.crossAxisExtent < 600
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     ? opusGridInfo.crossAxisCount * 2
                     : opusGridInfo.crossAxisCount,
               )

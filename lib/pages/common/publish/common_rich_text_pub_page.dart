@@ -152,10 +152,14 @@ abstract class CommonRichTextPubPageState<T extends CommonRichTextPubPage>
                   height: height,
                   filterQuality: .low,
 <<<<<<< HEAD
+<<<<<<< HEAD
                   memCacheHeight: height.cacheSize(context),
 =======
                   isCacheWidth: false,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                  isCacheWidth: false,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   fadeInDuration: .zero,
                   fadeOutDuration: .zero,
                   placeholder: (_, _) => const SizedBox(width: 42),

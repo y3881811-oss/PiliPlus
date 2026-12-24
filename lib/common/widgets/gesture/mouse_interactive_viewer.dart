@@ -13,6 +13,21 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math_64.dart' show Quad, Vector3;
 
+<<<<<<< HEAD
+=======
+class _PlayerGestureSettings extends DeviceGestureSettings {
+  const _PlayerGestureSettings();
+
+  static final double _kTouchSlop = Platform.isIOS ? 9 : 4;
+
+  @override
+  double get touchSlop => _kTouchSlop;
+
+  @override
+  double get panSlop => _kTouchSlop;
+}
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 class MouseInteractiveViewer extends StatefulWidget {
   const MouseInteractiveViewer({
     super.key,
@@ -97,10 +112,13 @@ class _MouseInteractiveViewerState extends State<MouseInteractiveViewer>
   double _currentRotation = 0.0;
   _GestureType? _gestureType;
 
+<<<<<<< HEAD
   static final gestureSettings = DeviceGestureSettings(
     touchSlop: Platform.isIOS ? 9 : 4,
   );
 
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late final ScaleGestureRecognizer _scaleGestureRecognizer;
 
   final bool _rotateEnabled = false;
@@ -653,7 +671,11 @@ class _MouseInteractiveViewerState extends State<MouseInteractiveViewer>
   void initState() {
     super.initState();
     _scaleGestureRecognizer = widget.scaleGestureRecognizer
+<<<<<<< HEAD
       ..gestureSettings = gestureSettings
+=======
+      ..gestureSettings = const _PlayerGestureSettings()
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ..onStart = _onScaleStart
       ..onUpdate = _onScaleUpdate
       ..onEnd = _onScaleEnd;

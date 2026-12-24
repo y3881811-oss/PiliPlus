@@ -27,9 +27,12 @@ import 'package:PiliPlus/pages/danmaku/danmaku_model.dart';
 import 'package:PiliPlus/pages/fans_medal/controller.dart';
 import 'package:PiliPlus/pages/live_room/send_danmaku/view.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/video/widgets/header_control.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/models/data_source.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/danmaku_options.dart';
@@ -100,6 +103,7 @@ class LiveRoomController extends GetxController
   final plPlayerController = PlPlayerController.getInstance(isLive: true);
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   void startService({bool startDM = true}) {
     _startLiveTimeTimer();
     _startLiveTraceTimer();
@@ -110,6 +114,8 @@ class LiveRoomController extends GetxController
     _stopLiveTimeTimer();
     _stopLiveTraceTimer();
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void startService({bool startTrace = true, bool startDM = true}) {
     _startLiveTimeTimer();
     if (startTrace) _startLiveTraceTimer();
@@ -119,7 +125,10 @@ class LiveRoomController extends GetxController
   void stopService({bool stopTrace = true, bool stopDM = true}) {
     _stopLiveTimeTimer();
     if (stopTrace) _stopLiveTraceTimer();
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (stopDM) stopLiveMsgStream();
   }
 
@@ -146,10 +155,14 @@ class LiveRoomController extends GetxController
       isLive: true,
       autoplay: autoplay,
 <<<<<<< HEAD
+<<<<<<< HEAD
       isVertical: isPortrait.value,
 =======
       isVertical: isVertical.value,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      isVertical: isVertical.value,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       autoFullScreenFlag: autoFullScreenFlag,
     );
   }
@@ -189,10 +202,14 @@ class LiveRoomController extends GetxController
       _startLiveTimeTimer();
 
 <<<<<<< HEAD
+<<<<<<< HEAD
       isPortrait.value = response.isPortrait ?? false;
 =======
       isVertical.value = response.isPortrait ?? false;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      isVertical.value = response.isPortrait ?? false;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       stream = playurl.stream;
       _initStreamIndex();
       await Future.wait([

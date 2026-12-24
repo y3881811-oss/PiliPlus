@@ -38,9 +38,13 @@ class VideoCardH extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     final progress = videoItem.progress;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final progress = videoItem.progress;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Material(
       type: .transparency,
       child: Stack(
@@ -58,6 +62,7 @@ class VideoCardH extends StatelessWidget {
               child: Row(
                 crossAxisAlignment: .start,
                 children: [
+<<<<<<< HEAD
 <<<<<<< HEAD
                   AspectRatio(
                     aspectRatio: Style.aspectRatio,
@@ -122,6 +127,8 @@ class VideoCardH extends StatelessWidget {
                       },
                     ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   Stack(
                     clipBehavior: .none,
                     children: [
@@ -172,7 +179,10 @@ class VideoCardH extends StatelessWidget {
                           type: .gray,
                         ),
                     ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   ),
                   const SizedBox(width: 10),
                   content(theme),

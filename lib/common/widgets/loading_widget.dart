@@ -1,7 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_arc.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -32,6 +35,7 @@ class LoadingWidget extends StatelessWidget {
         children: [
           //loading animation
 <<<<<<< HEAD
+<<<<<<< HEAD
           Obx(
             () => Arc(
               size: 40,
@@ -39,6 +43,8 @@ class LoadingWidget extends StatelessWidget {
               strokeWidth: 3,
               progress: progress.value,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           SizedBox.square(
             dimension: 40,
             child: Obx(
@@ -47,7 +53,10 @@ class LoadingWidget extends StatelessWidget {
                 strokeWidth: 3,
                 value: progress.value,
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ),
           //msg

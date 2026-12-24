@@ -4,10 +4,14 @@ import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recogniz
     show deviceTouchSlop;
 import 'package:PiliPlus/common/widgets/pair.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 =======
 import 'package:PiliPlus/http/sponsor_block_api.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/http/sponsor_block_api.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/bar_hide_type.dart';
 import 'package:PiliPlus/models/common/dynamic/dynamic_badge_mode.dart';
 import 'package:PiliPlus/models/common/dynamic/dynamics_type.dart';
@@ -61,6 +65,7 @@ abstract final class Pref {
       GStorage.userInfo.get('userInfoCache');
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   static List<double> get dynamicDetailRatio => List<double>.from(
     _setting.get(
       SettingBoxKey.dynamicDetailRatio,
@@ -71,6 +76,10 @@ abstract final class Pref {
   static double get dynamicDetailRatioV2 =>
       _setting.get(SettingBoxKey.dynamicDetailRatioV2, defaultValue: 0.6);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  static double get dynamicDetailRatioV2 =>
+      _setting.get(SettingBoxKey.dynamicDetailRatioV2, defaultValue: 0.6);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   static Set<int> get blackMids =>
       _localCache.get(LocalCacheKey.blackMids, defaultValue: <int>{});
@@ -358,10 +367,14 @@ abstract final class Pref {
   static String get blockServer => _setting.get(
     SettingBoxKey.blockServer,
 <<<<<<< HEAD
+<<<<<<< HEAD
     defaultValue: HttpString.sponsorBlockBaseUrl,
 =======
     defaultValue: SponsorBlockApi.server,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    defaultValue: SponsorBlockApi.server,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   );
 
   static bool get blockTrack =>

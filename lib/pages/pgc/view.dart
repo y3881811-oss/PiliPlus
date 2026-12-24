@@ -259,10 +259,14 @@ class _PgcPageState extends State<PgcPage> with AutomaticKeepAliveClientMixin {
                           return Column(
                             children: [
 <<<<<<< HEAD
+<<<<<<< HEAD
                               ViewSafeArea(
 =======
                               ViewSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                              ViewSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                                 child: TabBar(
                                   tabs: titles
                                       .map((title) => Tab(text: title))

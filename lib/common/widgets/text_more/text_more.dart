@@ -1,8 +1,13 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'dart:ui' as ui show Hyphens;
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:ui' as ui show Hyphens;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/flutter/text/text.dart';
 import 'package:PiliPlus/common/widgets/text_more/rich_text_more.dart';
 import 'package:material_ui/material_ui.dart';
@@ -19,9 +24,12 @@ class TextMore extends BaseText {
     super.softWrap,
     super.overflow,
 <<<<<<< HEAD
+<<<<<<< HEAD
     super.textScaleFactor,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.textScaler,
     super.maxLines,
     super.semanticsLabel,
@@ -29,9 +37,13 @@ class TextMore extends BaseText {
     super.textWidthBasis,
     super.textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     super.hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    super.hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.selectionColor,
     required this.primary,
     this.onShowMore,
@@ -48,9 +60,12 @@ class TextMore extends BaseText {
     super.softWrap,
     super.overflow,
 <<<<<<< HEAD
+<<<<<<< HEAD
     super.textScaleFactor,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.textScaler,
     super.maxLines,
     super.semanticsLabel,
@@ -58,9 +73,13 @@ class TextMore extends BaseText {
     super.textWidthBasis,
     super.textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     super.hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    super.hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.selectionColor,
     required this.primary,
     this.onShowMore,
@@ -83,9 +102,13 @@ class TextMore extends BaseText {
     required TextWidthBasis textWidthBasis,
     TextHeightBehavior? textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     required ui.Hyphens hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required ui.Hyphens hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required Color selectionColor,
     required TextSpan text,
   }) {
@@ -101,9 +124,13 @@ class TextMore extends BaseText {
       textWidthBasis: textWidthBasis,
       textHeightBehavior: textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
       hyphens: hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      hyphens: hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       selectionColor: selectionColor,
       text: text,
       primary: primary,

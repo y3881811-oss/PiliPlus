@@ -2,9 +2,12 @@ import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
@@ -14,10 +17,15 @@ import 'package:html/dom.dart' as dom;
 import 'package:material_ui/material_ui.dart';
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 final _heightRegex = RegExp(r'max-height:(\d+)px');
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+final _heightRegex = RegExp(r'max-height:(\d+)px');
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 Widget htmlRender({
   required BuildContext context,
   dom.Element? element,
@@ -25,9 +33,12 @@ Widget htmlRender({
   int? imgCount,
   List<String>? imgList,
 <<<<<<< HEAD
+<<<<<<< HEAD
   required double maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }) {
   // if (kDebugMode) debugPrint('htmlRender');
   final extensions = [
@@ -49,6 +60,7 @@ Widget htmlRender({
 
           String? clazz = attributes['class'];
 <<<<<<< HEAD
+<<<<<<< HEAD
           String? height = RegExp(
             r'max-height:(\d+)px',
           ).firstMatch('${attributes['style']}')?.group(1);
@@ -65,6 +77,8 @@ Widget htmlRender({
           }
           final width = isEmote ? 22.0 : maxWidth;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           String? height = _heightRegex
               .firstMatch('${attributes['style']}')
               ?.group(1);
@@ -88,7 +102,10 @@ Widget htmlRender({
               placeholder: (context, url) => Image.asset(Assets.loading),
             );
           }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           return GestureDetector(
             onTap: () => PageUtils.imageView(
               imgList: [SourceModel(url: imgUrl)],
@@ -97,6 +114,7 @@ Widget htmlRender({
             child: fromHero(
               tag: imgUrl,
               child: CachedNetworkImage(
+<<<<<<< HEAD
 <<<<<<< HEAD
                 width: width,
                 gaplessPlayback: true,
@@ -107,6 +125,10 @@ Widget htmlRender({
                 gaplessPlayback: true,
                 imageUrl: ImageUtils.thumbnailUrl(imgUrl, quality: 60),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                gaplessPlayback: true,
+                imageUrl: ImageUtils.thumbnailUrl(imgUrl, quality: 60),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 fadeInDuration: const Duration(milliseconds: 120),
                 fadeOutDuration: const Duration(milliseconds: 120),
                 placeholder: (context, url) => Image.asset(Assets.loading),
@@ -123,6 +145,7 @@ Widget htmlRender({
   final style = {
     'html': Style(
       fontSize: FontSize(16),
+<<<<<<< HEAD
 <<<<<<< HEAD
       lineHeight: LineHeight.percent(160),
       letterSpacing: 0.3,
@@ -169,6 +192,8 @@ Widget htmlRender({
     'figure': Style(
       margin: Margins.zero,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       lineHeight: .percent(160),
       letterSpacing: 0.3,
     ),
@@ -213,7 +238,10 @@ Widget htmlRender({
     'strong': Style(fontWeight: .bold),
     'figure': Style(
       margin: .zero,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     ),
   };
   return element != null

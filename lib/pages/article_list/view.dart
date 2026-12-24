@@ -3,15 +3,21 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models_new/article/article_list/article.dart';
 import 'package:PiliPlus/models_new/article/article_list/list.dart';
 import 'package:PiliPlus/pages/article_list/controller.dart';
@@ -39,9 +45,12 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 
   bool _reverse = false;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late ColorScheme colorScheme;
 
   @override
@@ -49,24 +58,31 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override
   Widget build(BuildContext context) {
     return Material(
 <<<<<<< HEAD
+<<<<<<< HEAD
       color: colorScheme.surface,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: refreshIndicator(
         onRefresh: _controller.onRefresh,
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
             Obx(() => _buildHeader(_controller.list.value)),
+<<<<<<< HEAD
 <<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
@@ -77,6 +93,9 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
             ViewSliverSafeArea.all(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(
                 () => _buildBody(_controller.loadingState.value),
               ),
@@ -89,19 +108,25 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget get gridSkeleton => SliverPadding(
     padding: EdgeInsets.only(
       top: padding.top + kToolbarHeight + 120,
     ),
     sliver: super.gridSkeleton,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget get gridSkeleton => SliverSafeArea(
     top: true,
     sliver: SliverPadding(
       padding: const .only(top: kToolbarHeight + 120),
       sliver: super.gridSkeleton,
     ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   );
 
   Widget _buildBody(LoadingState<List<ArticleListItemModel>?> loadingState) {
@@ -129,22 +154,29 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
       return const SliverToBoxAdapter();
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     late final style = TextStyle(color: colorScheme.onSurfaceVariant);
     late final divider = TextSpan(
       text: '  |  ',
       style: TextStyle(color: colorScheme.outline.withValues(alpha: 0.7)),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     late final style = TextStyle(fontSize: 13, color: colorScheme.outline);
     late final divider = TextSpan(
       text: '  |  ',
       style: TextStyle(color: colorScheme.outlineVariant),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
     return SliverAppBar.medium(
       title: Text(item.name!),
       pinned: true,
       expandedHeight: kToolbarHeight + 127,
       flexibleSpace: FlexibleSpaceBar(
+<<<<<<< HEAD
 <<<<<<< HEAD
         background: Container(
           height: 120,
@@ -158,6 +190,8 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
             children: [
               if (item.imageUrl?.isNotEmpty == true) ...[
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         background: ViewSafeArea.only(
           left: true,
           top: true,
@@ -170,11 +204,15 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
             crossAxisAlignment: .start,
             children: [
               if (item.imageUrl?.isNotEmpty == true)
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 NetworkImgLayer(
                   width: 91,
                   height: 120,
                   src: item.imageUrl,
+<<<<<<< HEAD
 <<<<<<< HEAD
                   borderRadius: const BorderRadius.all(
                     Radius.circular(6),
@@ -245,6 +283,8 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
                   ),
                 ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   borderRadius: const .all(.circular(6)),
                 ),
               Expanded(
@@ -317,7 +357,10 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
                     ),
                   ],
                 ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               ),
             ],
           ),

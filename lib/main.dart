@@ -23,9 +23,13 @@ import 'package:PiliPlus/utils/extension/core_palettes_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/font_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/ios/pip_helper.dart';
 import 'package:PiliPlus/utils/json_file_handler.dart';
 import 'package:PiliPlus/utils/max_screen_size.dart';
@@ -122,10 +126,14 @@ void main() async {
     if (Platform.isAndroid) MaxScreenSize.init();
     await Future.wait([
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (Pref.horizontalScreen) ?fullMode() else ?portraitUpMode(),
 =======
       if (GlobalData().horizontalScreen) ?fullMode() else ?portraitUpMode(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      if (GlobalData().horizontalScreen) ?fullMode() else ?portraitUpMode(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       setupServiceLocator(),
       if (Platform.isIOS) IOSPipHelper.init(),
     ]);
@@ -223,12 +231,17 @@ void main() async {
       if (Pref.isWindowMaximized) window.maximize();
       void show([_]) => window
 <<<<<<< HEAD
+<<<<<<< HEAD
         ..focus()
         ..show();
 =======
         ..show()
         ..focus();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        ..show()
+        ..focus();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       switch (WidgetsBinding.instance.schedulerPhase) {
         case .idle || .postFrameCallbacks:
           WidgetsBinding.instance.scheduleFrameCallback(show);
@@ -364,18 +377,26 @@ class MyApp extends StatelessWidget {
     }
     if (PlatformUtils.isDesktop) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       return BackDetector(
 =======
       child = BackDetector(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      child = BackDetector(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         onBack: _onBack,
         child: child,
       );
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     tmpPadding = null;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    tmpPadding = null;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return child;
   }
 

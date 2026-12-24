@@ -21,6 +21,7 @@ mixin HeaderMixin<T extends StatefulWidget> on State<T> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Future<void>? showBottomSheet(
     StatefulWidgetBuilder builder, {
     ValueGetter<EdgeInsets>? padding,
@@ -29,6 +30,11 @@ mixin HeaderMixin<T extends StatefulWidget> on State<T> {
     StatefulWidgetBuilder builder, {
     double padding = 0.0,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Future<void>? showBottomSheet_(
+    StatefulWidgetBuilder builder, {
+    double padding = 0.0,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }) {
     final theme = this.theme;
     return PageUtils.showVideoBottomSheet(
@@ -71,10 +77,14 @@ mixin HeaderMixin<T extends StatefulWidget> on State<T> {
     final isFullScreen = this.isFullScreen;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
 =======
     showBottomSheet_(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    showBottomSheet_(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       (context, setState) {
         final theme = Theme.of(context);
 

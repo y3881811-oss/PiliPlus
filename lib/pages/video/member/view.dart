@@ -11,9 +11,13 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show platformAlwaysClampingPhysics;
 import 'package:PiliPlus/common/widgets/sliver/sliver_pinned_header.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
@@ -30,9 +34,13 @@ import 'package:PiliPlus/pages/video/member/controller.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/extension/get_ext.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -51,10 +59,14 @@ class HorizontalMemberPage extends StatefulWidget {
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   final dynamic mid;
 =======
   final int mid;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final int mid;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final VideoDetailController videoDetailController;
   final UgcIntroController ugcIntroController;
 
@@ -73,18 +85,24 @@ class _HorizontalMemberPageState extends State<HorizontalMemberPage> {
   void initState() {
     super.initState();
 <<<<<<< HEAD
+<<<<<<< HEAD
     _controller = Get.put(
       HorizontalMemberPageController(
 =======
     _controller = Get.putOrFind(
       () => HorizontalMemberPageController(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _controller = Get.putOrFind(
+      () => HorizontalMemberPageController(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         mid: widget.mid,
         currAid: widget.videoDetailController.aid.toString(),
       ),
       tag: widget.videoDetailController.heroTag,
     );
     _bvid = widget.videoDetailController.bvid;
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (_controller.loadingState.value
         case Success<List<SpaceArchiveItem>?> res) {
@@ -94,6 +112,8 @@ class _HorizontalMemberPageState extends State<HorizontalMemberPage> {
           _controller.scrollController.jumpTo(112.0 * index);
         });
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (_controller.mid != widget.mid) {
       _controller
         ..mid = widget.mid
@@ -108,7 +128,10 @@ class _HorizontalMemberPageState extends State<HorizontalMemberPage> {
             (_) => _controller.scrollController.jumpTo(112.0 * index),
           );
         }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       }
     }
   }
@@ -168,6 +191,7 @@ class _HorizontalMemberPageState extends State<HorizontalMemberPage> {
                     controller: _controller.scrollController,
                     slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
                       SliverPadding(
                         padding: EdgeInsets.only(
                           bottom:
@@ -176,6 +200,9 @@ class _HorizontalMemberPageState extends State<HorizontalMemberPage> {
 =======
                       ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         sliver: Obx(
                           () => _buildVideoList(_controller.loadingState.value),
                         ),

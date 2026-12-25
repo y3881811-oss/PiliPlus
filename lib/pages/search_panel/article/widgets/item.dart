@@ -37,6 +37,7 @@ class SearchArticleItem extends StatelessWidget {
           ),
           child: Row(
 <<<<<<< HEAD
+<<<<<<< HEAD
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
               if (item.imageUrls?.isNotEmpty == true)
@@ -56,6 +57,8 @@ class SearchArticleItem extends StatelessWidget {
                 ),
               const SizedBox(width: 10),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             spacing: 10,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
@@ -65,7 +68,10 @@ class SearchArticleItem extends StatelessWidget {
                   height: 100,
                   src: item.imageUrls?.firstOrNull,
                 ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               Expanded(
                 child: Column(
                   mainAxisSize: MainAxisSize.min,

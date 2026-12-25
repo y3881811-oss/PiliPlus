@@ -8,9 +8,13 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/common/widgets/sliver/sliver_pinned_header.dart';
 import 'package:PiliPlus/common/widgets/video_card/video_card_h.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/enum_with_label.dart';
 import 'package:PiliPlus/models/horizontal_video_model.dart';
@@ -72,6 +76,7 @@ abstract class BaseVideoWebState<
           physics: ReloadScrollPhysics(controller: controller),
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: .only(
                 bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -79,6 +84,9 @@ abstract class BaseVideoWebState<
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(
                 () => buildBody(colorScheme, controller.loadingState.value),
               ),

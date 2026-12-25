@@ -1,8 +1,12 @@
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/fav/fav_folder/list.dart';
 import 'package:PiliPlus/pages/common/common_intro_controller.dart';
@@ -180,6 +184,7 @@ class _FavPanelState extends State<FavPanel> {
           color: colorScheme.outline.withValues(alpha: 0.1),
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
         Padding(
           padding: .only(
             left: 20,
@@ -188,12 +193,17 @@ class _FavPanelState extends State<FavPanel> {
             bottom: MediaQuery.viewPaddingOf(context).bottom + 12,
           ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ViewSafeArea.bottom(
           minLeft: 20,
           minRight: 20,
           minTop: 12,
           minBottom: 12,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: Row(
             spacing: 25,
             mainAxisAlignment: .end,

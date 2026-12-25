@@ -11,9 +11,13 @@ import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/services/logger.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/android/bindings.g.dart';
@@ -91,6 +95,7 @@ class _AboutPageState extends State<AboutPage> {
     final outline = theme.colorScheme.outline;
     final subTitleStyle = TextStyle(fontSize: 13, color: outline);
     final showAppBar = widget.showAppBar;
+<<<<<<< HEAD
 <<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     return SimpleScaffold(
@@ -299,6 +304,8 @@ Commit Hash: ${BuildConfig.commitHash}''',
                 );
               },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SimpleScaffold(
       appBar: showAppBar ? AppBar(title: const Text('关于')) : null,
       body: CustomScrollView(
@@ -511,7 +518,10 @@ Commit Hash: ${BuildConfig.commitHash}''',
                   ),
                 ),
               ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ),
         ],

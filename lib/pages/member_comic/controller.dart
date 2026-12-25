@@ -1,9 +1,12 @@
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/member.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/models/common/member/contribute_type.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models_new/space/space_archive/data.dart';
 import 'package:PiliPlus/models_new/space/space_archive/item.dart';
 import 'package:PiliPlus/pages/common/common_list_controller.dart';
@@ -39,6 +42,7 @@ class MemberComicController
   Future<LoadingState<SpaceArchiveData>> customGetData() =>
       MemberHttp.spaceArchive(
 <<<<<<< HEAD
+<<<<<<< HEAD
         type: ContributeType.comic,
         mid: mid,
 =======
@@ -46,5 +50,10 @@ class MemberComicController
         mid: mid,
         pn: page,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        type: .comic,
+        mid: mid,
+        pn: page,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       );
 }

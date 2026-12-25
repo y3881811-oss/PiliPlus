@@ -10,12 +10,17 @@ library;
 import 'package:PiliPlus/common/widgets/flutter/text_field/editable_text.dart'
     show EditableTextContextMenuBuilder;
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/foundation.dart';
 import 'package:flutter/painting.dart';
 =======
 import 'package:flutter/foundation.dart' show immutable, objectRuntimeType;
 import 'package:flutter/rendering.dart' show Color, TextStyle;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:flutter/foundation.dart' show immutable, objectRuntimeType;
+import 'package:flutter/rendering.dart' show Color, TextStyle;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:flutter/services.dart' show SpellCheckService;
 
 /// Controls how spell check is performed for text input.

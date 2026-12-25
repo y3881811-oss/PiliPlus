@@ -1,8 +1,12 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:convert';
 =======
 import 'dart:convert' show jsonEncode;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:convert' show jsonEncode;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/build_config.dart';
 import 'package:PiliPlus/common/constants.dart';
@@ -14,28 +18,39 @@ import 'package:PiliPlus/models/common/sponsor_block/segment_type.dart';
 import 'package:PiliPlus/models_new/sponsor_block/segment_item.dart';
 import 'package:PiliPlus/models_new/sponsor_block/user_info.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:PiliPlus/utils/utils.dart';
 =======
 import 'package:PiliPlus/utils/accounts/account.dart' show NoAccount;
 import 'package:PiliPlus/utils/storage_pref.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/accounts/account.dart' show NoAccount;
+import 'package:PiliPlus/utils/storage_pref.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 
 /// https://github.com/hanydd/BilibiliSponsorBlock/wiki/API
 abstract final class SponsorBlock {
 <<<<<<< HEAD
+<<<<<<< HEAD
   static String get blockServer => Pref.blockServer;
   static final options = Options(
     followRedirects: true,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   static String get _blockServer => Pref.blockServer;
 
   static final _options = Options(
     followRedirects: true,
     extra: const {'account': NoAccount()},
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     // https://github.com/hanydd/BilibiliSponsorBlock/wiki/API#1-%E5%85%AC%E7%94%A8%E5%8F%82%E6%95%B0
     headers: kDebugMode
         ? null
@@ -47,10 +62,14 @@ abstract final class SponsorBlock {
   );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   static Error getErrMsg(Response res) {
 =======
   static Error _getErrMsg(Response res) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  static Error _getErrMsg(Response res) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     String statusMessage = switch (res.statusCode) {
       200 => '意料之外的响应',
       400 => '参数错误',
@@ -73,8 +92,11 @@ abstract final class SponsorBlock {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   static String _api(String url) => '$blockServer/api/$url';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   static String _api(String api) => '$_blockServer/api/$api';
 
   static Future<Response> _get(
@@ -96,12 +118,16 @@ abstract final class SponsorBlock {
     queryParameters: queryParameters,
     options: _options,
   );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   static Future<LoadingState<List<SegmentItemModel>>> getSkipSegments({
     required String bvid,
     required int cid,
   }) async {
+<<<<<<< HEAD
 <<<<<<< HEAD
     final res = await Request().get(
       _api(SponsorBlockApi.skipSegments),
@@ -115,6 +141,11 @@ abstract final class SponsorBlock {
       SponsorBlockApi.skipSegments,
       queryParameters: {'videoID': bvid, 'cid': cid},
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _get(
+      SponsorBlockApi.skipSegments,
+      queryParameters: {'videoID': bvid, 'cid': cid},
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
 
     if (res.statusCode == 200) {
@@ -123,10 +154,14 @@ abstract final class SponsorBlock {
       }
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return getErrMsg(res);
 =======
     return _getErrMsg(res);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return _getErrMsg(res);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   static Future<LoadingState<void>> voteOnSponsorTime({
@@ -136,18 +171,24 @@ abstract final class SponsorBlock {
   }) async {
     assert((type == null) != (category == null));
 <<<<<<< HEAD
+<<<<<<< HEAD
     final res = await Request().post(
       _api(SponsorBlockApi.voteOnSponsorTime),
 =======
     final res = await _post(
       SponsorBlockApi.voteOnSponsorTime,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _post(
+      SponsorBlockApi.voteOnSponsorTime,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       queryParameters: {
         'UUID': uuid,
         'type': ?type,
         'category': ?category?.name,
         'userID': Pref.blockUserID,
       },
+<<<<<<< HEAD
 <<<<<<< HEAD
       options: options,
     );
@@ -175,6 +216,8 @@ abstract final class SponsorBlock {
     }
     return getErrMsg(res);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
     return res.statusCode == 200 ? const Success(null) : _getErrMsg(res);
   }
@@ -193,7 +236,10 @@ abstract final class SponsorBlock {
       return const Success(null);
     }
     return _getErrMsg(res);
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   static Future<LoadingState<UserInfo>> userInfo(
@@ -201,29 +247,41 @@ abstract final class SponsorBlock {
     String? userId,
   }) async {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final res = await Request().get(
       _api(SponsorBlockApi.userInfo),
 =======
     final res = await _get(
       SponsorBlockApi.userInfo,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _get(
+      SponsorBlockApi.userInfo,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       queryParameters: {
         'userID': userId ?? Pref.blockUserID,
         'values': jsonEncode(query),
       },
 <<<<<<< HEAD
+<<<<<<< HEAD
       options: options,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
     if (res.statusCode == 200) {
       return Success(UserInfo.fromJson(res.data));
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return getErrMsg(res);
 =======
     return _getErrMsg(res);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return _getErrMsg(res);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   static Future<LoadingState<List<SegmentItemModel>>> postSkipSegments({
@@ -233,12 +291,17 @@ abstract final class SponsorBlock {
     required List<PostSegmentModel> segments,
   }) async {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final res = await Request().post(
       _api(SponsorBlockApi.skipSegments),
 =======
     final res = await _post(
       SponsorBlockApi.skipSegments,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _post(
+      SponsorBlockApi.skipSegments,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       data: {
         'videoID': bvid,
         'cid': cid.toString(),
@@ -258,9 +321,12 @@ abstract final class SponsorBlock {
             .toList(),
       },
 <<<<<<< HEAD
+<<<<<<< HEAD
       options: options,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
 
     if (res.statusCode == 200) {
@@ -269,10 +335,14 @@ abstract final class SponsorBlock {
       }
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return getErrMsg(res);
 =======
     return _getErrMsg(res);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return _getErrMsg(res);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   /// {
@@ -289,20 +359,28 @@ abstract final class SponsorBlock {
     required int cid,
   }) async {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final res = await Request().get(
       _api(SponsorBlockApi.portVideo),
 =======
     final res = await _get(
       SponsorBlockApi.portVideo,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _get(
+      SponsorBlockApi.portVideo,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       queryParameters: {
         'videoID': bvid,
         'cid': cid.toString(),
       },
 <<<<<<< HEAD
+<<<<<<< HEAD
       options: options,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
 
     if (res.statusCode == 200) {
@@ -313,10 +391,14 @@ abstract final class SponsorBlock {
       }
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return getErrMsg(res);
 =======
     return _getErrMsg(res);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return _getErrMsg(res);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   static Future<LoadingState<String>> postPortVideo({
@@ -326,12 +408,17 @@ abstract final class SponsorBlock {
     required int videoDuration,
   }) async {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final res = await Request().post(
       _api(SponsorBlockApi.portVideo),
 =======
     final res = await _post(
       SponsorBlockApi.portVideo,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final res = await _post(
+      SponsorBlockApi.portVideo,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       data: {
         'bvID': bvid,
         'cid': cid.toString(),
@@ -340,9 +427,12 @@ abstract final class SponsorBlock {
         'biliDuration': videoDuration,
       },
 <<<<<<< HEAD
+<<<<<<< HEAD
       options: options,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
 
     if (res.statusCode == 200) {
@@ -353,9 +443,13 @@ abstract final class SponsorBlock {
       }
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return getErrMsg(res);
 =======
     return _getErrMsg(res);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return _getErrMsg(res);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 }

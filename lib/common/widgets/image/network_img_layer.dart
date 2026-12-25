@@ -12,6 +12,7 @@ class NetworkImgLayer extends StatelessWidget {
     super.key,
     required this.src,
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.width,
     required this.height,
     this.type = .def,
@@ -38,6 +39,8 @@ class NetworkImgLayer extends StatelessWidget {
   final Alignment alignment;
   final bool? cacheWidth;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required double this.width,
     required double this.height,
     this.type = .def,
@@ -75,7 +78,10 @@ class NetworkImgLayer extends StatelessWidget {
   final BoxFit fit;
   final Alignment alignment;
   final bool isCacheWidth;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   static Color? reduceLuxColor = Pref.reduceLuxColor;
   static bool reduce = false;
@@ -83,12 +89,17 @@ class NetworkImgLayer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final isEmote = type == ImageType.emote;
     final isAvatar = type == ImageType.avatar;
 =======
     final isEmote = type == .emote;
     final isAvatar = type == .avatar;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final isEmote = type == .emote;
+    final isAvatar = type == .avatar;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (src?.isNotEmpty == true) {
       Widget child = _buildImage(context, isEmote: isEmote, isAvatar: isAvatar);
       if (isEmote) {
@@ -100,10 +111,14 @@ class NetworkImgLayer extends StatelessWidget {
       }
     } else {
 <<<<<<< HEAD
+<<<<<<< HEAD
       return getPlaceHolder?.call() ??
 =======
       return placeHolder?.call() ??
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      return placeHolder?.call() ??
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           _placeholder(context, isEmote: isEmote, isAvatar: isAvatar);
     }
   }
@@ -113,6 +128,7 @@ class NetworkImgLayer extends StatelessWidget {
     required bool isEmote,
     required bool isAvatar,
   }) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     int? memCacheWidth, memCacheHeight;
     if (cacheWidth ?? width <= height) {
@@ -139,6 +155,8 @@ class NetworkImgLayer extends StatelessWidget {
           _placeholder(context, isEmote: isEmote, isAvatar: isAvatar),
       colorBlendMode: reduce ? BlendMode.modulate : null,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return CachedNetworkImage(
       gaplessPlayback: true,
       isCacheWidth: isCacheWidth,
@@ -155,7 +173,10 @@ class NetworkImgLayer extends StatelessWidget {
       errorBuilder: (_, _, _) =>
           _placeholder(context, isEmote: isEmote, isAvatar: isAvatar),
       colorBlendMode: reduce ? .modulate : null,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       color: reduce ? reduceLuxColor : null,
     );
   }
@@ -168,6 +189,7 @@ class NetworkImgLayer extends StatelessWidget {
     return Container(
       width: width,
       height: height,
+<<<<<<< HEAD
 <<<<<<< HEAD
       clipBehavior: isEmote ? Clip.none : Clip.antiAlias,
       decoration: BoxDecoration(
@@ -185,6 +207,8 @@ class NetworkImgLayer extends StatelessWidget {
           color: reduce ? reduceLuxColor : null,
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       clipBehavior: isEmote ? .none : .antiAlias,
       decoration: BoxDecoration(
         shape: isAvatar ? .circle : .rectangle,
@@ -199,7 +223,10 @@ class NetworkImgLayer extends StatelessWidget {
         cacheWidth: width?.cacheSize(context),
         colorBlendMode: reduce ? .modulate : null,
         color: reduce ? reduceLuxColor : null,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }

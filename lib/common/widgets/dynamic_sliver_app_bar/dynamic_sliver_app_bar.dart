@@ -17,6 +17,7 @@
 
 import 'dart:math' as math;
 
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_height_widget.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/rendering/sliver_persistent_header.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/sliver_persistent_header.dart';
@@ -219,6 +220,36 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.actions,
     this.automaticallyImplyActions = true,
     required this.flexibleSpace,
+=======
+import 'package:PiliPlus/common/widgets/custom_offset.dart';
+import 'package:flutter/foundation.dart' show clampDouble;
+import 'package:flutter/rendering.dart'
+    show
+        ClipRectLayer,
+        RenderSliverPersistentHeader,
+        SliverConstraints,
+        SliverGeometry;
+import 'package:flutter/services.dart' show SystemUiOverlayStyle;
+import 'package:material_ui/material_ui.dart';
+
+part 'rendering/sliver_persistent_header.dart';
+
+typedef DynAppBarLayoutCallback = void Function(
+  double height,
+  double topPadding,
+);
+
+/// [SliverAppBar]
+class DynamicSliverAppBar extends StatelessWidget {
+  const DynamicSliverAppBar({
+    super.key,
+    this.leading,
+    this.automaticallyImplyLeading = true,
+    this.title,
+    this.actions,
+    this.automaticallyImplyActions = true,
+    this.flexibleSpace,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.bottom,
     this.elevation,
     this.scrolledUnderElevation,
@@ -234,6 +265,10 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.excludeHeaderSemantics = false,
     this.titleSpacing,
     this.shape,
+<<<<<<< HEAD
+=======
+    this.toolbarHeight = kToolbarHeight,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.leadingWidth,
     this.toolbarTextStyle,
     this.titleTextStyle,
@@ -242,6 +277,7 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.useDefaultSemanticsOrder = true,
     this.clipBehavior,
     this.actionsPadding,
+<<<<<<< HEAD
     this.onPerformLayout,
   });
 
@@ -304,6 +340,83 @@ class DynamicSliverAppBar extends StatelessWidget {
   final Clip? clipBehavior;
 
   final EdgeInsetsGeometry? actionsPadding;
+=======
+    this.layoutCallback,
+    double? maxExtent,
+  }) : _variant = SliverAppVariant.small,
+       maxExtent = maxExtent ?? .infinity;
+
+  const DynamicSliverAppBar.medium({
+    super.key,
+    this.leading,
+    this.automaticallyImplyLeading = true,
+    this.title,
+    this.actions,
+    this.automaticallyImplyActions = true,
+    this.flexibleSpace,
+    this.bottom,
+    this.elevation,
+    this.scrolledUnderElevation,
+    this.shadowColor,
+    this.surfaceTintColor,
+    this.forceElevated = false,
+    this.backgroundColor,
+    this.foregroundColor,
+    this.iconTheme,
+    this.actionsIconTheme,
+    this.primary = true,
+    this.centerTitle,
+    this.excludeHeaderSemantics = false,
+    this.titleSpacing,
+    this.shape,
+    this.toolbarHeight = kToolbarHeight,
+    this.leadingWidth,
+    this.toolbarTextStyle,
+    this.titleTextStyle,
+    this.systemOverlayStyle,
+    this.forceMaterialTransparency = false,
+    this.useDefaultSemanticsOrder = true,
+    this.clipBehavior,
+    this.actionsPadding,
+    this.layoutCallback,
+    double? maxExtent,
+  }) : _variant = SliverAppVariant.medium,
+       maxExtent = maxExtent ?? .infinity;
+
+  final DynAppBarLayoutCallback? layoutCallback;
+  final Widget? leading;
+  final bool automaticallyImplyLeading;
+  final Widget? title;
+  final List<Widget>? actions;
+  final bool automaticallyImplyActions;
+  final Widget? flexibleSpace;
+  final PreferredSizeWidget? bottom;
+  final double? elevation;
+  final double? scrolledUnderElevation;
+  final Color? shadowColor;
+  final Color? surfaceTintColor;
+  final bool forceElevated;
+  final Color? backgroundColor;
+  final Color? foregroundColor;
+  final IconThemeData? iconTheme;
+  final IconThemeData? actionsIconTheme;
+  final bool primary;
+  final bool? centerTitle;
+  final bool excludeHeaderSemantics;
+  final double? titleSpacing;
+  final ShapeBorder? shape;
+  final double toolbarHeight;
+  final double? leadingWidth;
+  final TextStyle? toolbarTextStyle;
+  final TextStyle? titleTextStyle;
+  final SystemUiOverlayStyle? systemOverlayStyle;
+  final bool forceMaterialTransparency;
+  final bool useDefaultSemanticsOrder;
+  final Clip? clipBehavior;
+  final EdgeInsetsGeometry? actionsPadding;
+  final double maxExtent;
+  final SliverAppVariant _variant;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget build(BuildContext context) {
@@ -312,6 +425,7 @@ class DynamicSliverAppBar extends StatelessWidget {
         ? MediaQuery.viewPaddingOf(context).top
         : 0.0;
     final double effectiveCollapsedHeight =
+<<<<<<< HEAD
         topPadding + kToolbarHeight + bottomHeight + 1;
 
     return SliverPinnedHeader(
@@ -322,6 +436,14 @@ class DynamicSliverAppBar extends StatelessWidget {
           ? null
           : (size) => onPerformLayout!(size, topPadding),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        topPadding + toolbarHeight + bottomHeight;
+
+    return _SliverPinnedHeader(
+      layoutCallback: layoutCallback == null
+          ? null
+          : (height) => layoutCallback!(height, topPadding),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       delegate: _SliverAppBarDelegate(
         leading: leading,
         automaticallyImplyLeading: automaticallyImplyLeading,
@@ -346,7 +468,11 @@ class DynamicSliverAppBar extends StatelessWidget {
         collapsedHeight: effectiveCollapsedHeight,
         topPadding: topPadding,
         shape: shape,
+<<<<<<< HEAD
         toolbarHeight: kToolbarHeight,
+=======
+        toolbarHeight: toolbarHeight,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         leadingWidth: leadingWidth,
         toolbarTextStyle: toolbarTextStyle,
         titleTextStyle: titleTextStyle,
@@ -354,6 +480,131 @@ class DynamicSliverAppBar extends StatelessWidget {
         forceMaterialTransparency: forceMaterialTransparency,
         useDefaultSemanticsOrder: useDefaultSemanticsOrder,
         clipBehavior: clipBehavior,
+<<<<<<< HEAD
+=======
+        variant: _variant,
+        actionsPadding: actionsPadding,
+        maxExtent: maxExtent,
+      ),
+    );
+  }
+}
+
+class _SliverAppBarDelegate extends SliverAppBarDelegate {
+  _SliverAppBarDelegate({
+    required super.leading,
+    required super.automaticallyImplyLeading,
+    required super.title,
+    required super.actions,
+    required super.automaticallyImplyActions,
+    required super.flexibleSpace,
+    required super.bottom,
+    required super.elevation,
+    required super.scrolledUnderElevation,
+    required super.shadowColor,
+    required super.surfaceTintColor,
+    required super.forceElevated,
+    required super.backgroundColor,
+    required super.foregroundColor,
+    required super.iconTheme,
+    required super.actionsIconTheme,
+    required super.primary,
+    required super.centerTitle,
+    required super.excludeHeaderSemantics,
+    required super.titleSpacing,
+    required super.collapsedHeight,
+    required super.topPadding,
+    required super.shape,
+    required super.toolbarHeight,
+    required super.leadingWidth,
+    required super.toolbarTextStyle,
+    required super.titleTextStyle,
+    required super.systemOverlayStyle,
+    required super.forceMaterialTransparency,
+    required super.useDefaultSemanticsOrder,
+    required super.clipBehavior,
+    required super.variant,
+    required super.actionsPadding,
+    this.maxExtent = .infinity,
+  }) : super(
+         vsync: null,
+         pinned: true,
+         floating: false,
+         expandedHeight: null,
+         snapConfiguration: null,
+         stretchConfiguration: null,
+         showOnScreenConfiguration: null,
+         accessibleNavigation: false,
+       );
+
+  @override
+  double get minExtent => collapsedHeight;
+
+  @override
+  final double maxExtent;
+
+  @override
+  Widget build(
+    BuildContext context,
+    double shrinkOffset,
+    bool overlapsContent, {
+    double? childExtent,
+  }) {
+    childExtent ??= maxExtent;
+    final bool isScrolledUnder =
+        overlapsContent ||
+        forceElevated ||
+        (shrinkOffset > childExtent - minExtent - .1);
+    final effectiveTitle = switch (variant) {
+      SliverAppVariant.small => title,
+      _ => AnimatedOpacity(
+        opacity: isScrolledUnder ? 1 : 0,
+        duration: const Duration(milliseconds: 500),
+        curve: const Cubic(0.2, 0.0, 0.0, 1.0),
+        child: title,
+      ),
+    };
+
+    return FlexibleSpaceBar.createSettings(
+      minExtent: minExtent,
+      maxExtent: childExtent,
+      currentExtent: math.max(minExtent, childExtent - shrinkOffset),
+      isScrolledUnder: isScrolledUnder,
+      hasLeading: leading != null || automaticallyImplyLeading,
+      child: AppBar(
+        clipBehavior: clipBehavior,
+        leading: leading,
+        automaticallyImplyLeading: automaticallyImplyLeading,
+        title: effectiveTitle,
+        actions: actions,
+        automaticallyImplyActions: automaticallyImplyActions,
+        flexibleSpace: flexibleSpace == null
+            ? null
+            : IgnorePointer(
+                ignoring: isScrolledUnder,
+                child: DynamicFlexibleSpaceBar(background: flexibleSpace!),
+              ),
+        bottom: bottom,
+        elevation: isScrolledUnder ? elevation : 0.0,
+        scrolledUnderElevation: scrolledUnderElevation,
+        shadowColor: shadowColor,
+        surfaceTintColor: surfaceTintColor,
+        backgroundColor: backgroundColor,
+        foregroundColor: foregroundColor,
+        iconTheme: iconTheme,
+        actionsIconTheme: actionsIconTheme,
+        primary: primary,
+        centerTitle: centerTitle,
+        excludeHeaderSemantics: excludeHeaderSemantics,
+        titleSpacing: titleSpacing,
+        shape: shape,
+        leadingWidth: leadingWidth,
+        toolbarTextStyle: toolbarTextStyle,
+        titleTextStyle: titleTextStyle,
+        systemOverlayStyle: systemOverlayStyle,
+        forceMaterialTransparency: forceMaterialTransparency,
+        useDefaultSemanticsOrder: useDefaultSemanticsOrder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         actionsPadding: actionsPadding,
       ),
     );
@@ -390,18 +641,30 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     final FlexibleSpaceBarSettings settings = context
         .dependOnInheritedWidgetOfExactType<FlexibleSpaceBarSettings>()!;
 
     double? height;
     final double opacity;
     final double topPadding;
+=======
+    final settings = context
+        .dependOnInheritedWidgetOfExactType<FlexibleSpaceBarSettings>()!;
+
+    final double opacity;
+    final double topPadding;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (settings.maxExtent == .infinity) {
       opacity = 1.0;
       topPadding = 0.0;
     } else {
+<<<<<<< HEAD
       height = settings.maxExtent;
 
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       final double deltaExtent = settings.maxExtent - settings.minExtent;
 
       // 0.0 -> Expanded
@@ -427,6 +690,7 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
       topPadding = _getCollapsePadding(collapseMode, t, settings);
     }
 
+<<<<<<< HEAD
     return ClipRect(
       child: CustomHeightWidget(
         height: height,
@@ -438,10 +702,21 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
           opacity: opacity,
           child: background,
         ),
+=======
+    return CustomOffset(
+      offset: Offset(0.0, topPadding),
+      child: FlexibleSpaceHeaderOpacity(
+        // IOS is relying on this semantics node to correctly traverse
+        // through the app bar when it is collapsed.
+        alwaysIncludeSemantics: true,
+        opacity: opacity,
+        child: background,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
 }
+<<<<<<< HEAD
 
 /// [_FlexibleSpaceHeaderOpacity]
 class _FlexibleSpaceHeaderOpacity extends SingleChildRenderObjectWidget {
@@ -504,3 +779,5 @@ class _RenderFlexibleSpaceHeaderOpacity extends RenderOpacity {
     }());
   }
 }
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312

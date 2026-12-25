@@ -5,13 +5,18 @@
 import 'dart:io' show File;
 import 'dart:math' as math;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'dart:typed_data' show Uint8List;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:typed_data' show Uint8List;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/gesture/image_horizontal_drag_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/viewer.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart' show DoubleTapGestureRecognizer;
@@ -19,17 +24,23 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter/semantics.dart';
 import 'package:material_ui/material_ui.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/gestures.dart' show DoubleTapGestureRecognizer;
 import 'package:flutter/scheduler.dart' show SchedulerBinding;
 import 'package:flutter/widgets.dart' hide Image;
 import 'package:piliplus_share/image_layout/image_layout.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class Image extends StatefulWidget {
   const Image({
     super.key,
     required this.image,
+<<<<<<< HEAD
 <<<<<<< HEAD
     this.frameBuilder,
     this.loadingBuilder,
@@ -37,12 +48,17 @@ class Image extends StatefulWidget {
     this.semanticLabel,
     this.excludeFromSemantics = false,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.placeholderBuilder,
     this.progressBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = true,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.width,
     this.height,
     this.color,
@@ -57,10 +73,15 @@ class Image extends StatefulWidget {
     this.isAntiAlias = false,
     this.filterQuality = FilterQuality.medium,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
     required this.placeholder,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+    required this.placeholder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.minScale,
     required this.maxScale,
     required this.containerSize,
@@ -77,18 +98,24 @@ class Image extends StatefulWidget {
     super.key,
     double scale = 1.0,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.frameBuilder,
     this.loadingBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = false,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.placeholderBuilder,
     this.progressBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = true,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.width,
     this.height,
     this.color,
@@ -108,10 +135,15 @@ class Image extends StatefulWidget {
     WebHtmlElementStrategy webHtmlElementStrategy =
         WebHtmlElementStrategy.never,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
     required this.placeholder,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+    required this.placeholder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.minScale,
     required this.maxScale,
     required this.containerSize,
@@ -139,16 +171,22 @@ class Image extends StatefulWidget {
     super.key,
     double scale = 1.0,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.frameBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = false,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.placeholderBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = true,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.width,
     this.height,
     this.color,
@@ -165,10 +203,15 @@ class Image extends StatefulWidget {
     int? cacheWidth,
     int? cacheHeight,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
     required this.placeholder,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+    required this.placeholder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.minScale,
     required this.maxScale,
     required this.containerSize,
@@ -179,6 +222,7 @@ class Image extends StatefulWidget {
     required this.horizontalDragGestureRecognizer,
     required this.onChangePage,
 <<<<<<< HEAD
+<<<<<<< HEAD
   }) : assert(
          !kIsWeb,
          'Image.file is not supported on Flutter Web. '
@@ -188,15 +232,22 @@ class Image extends StatefulWidget {
 =======
   }) : image = ResizeImage.resizeIfNeeded(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  }) : image = ResizeImage.resizeIfNeeded(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
          cacheWidth,
          cacheHeight,
          FileImage(file, scale: scale),
        ),
 <<<<<<< HEAD
+<<<<<<< HEAD
        loadingBuilder = null,
 =======
        progressBuilder = null,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+       progressBuilder = null,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
        assert(cacheWidth == null || cacheWidth > 0),
        assert(cacheHeight == null || cacheHeight > 0);
 
@@ -205,16 +256,22 @@ class Image extends StatefulWidget {
     super.key,
     AssetBundle? bundle,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.frameBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = false,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.placeholderBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = true,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     double? scale,
     this.width,
     this.height,
@@ -233,10 +290,15 @@ class Image extends StatefulWidget {
     int? cacheWidth,
     int? cacheHeight,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
     required this.placeholder,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+    required this.placeholder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.minScale,
     required this.maxScale,
     required this.containerSize,
@@ -259,10 +321,14 @@ class Image extends StatefulWidget {
              : AssetImage(name, bundle: bundle, package: package),
        ),
 <<<<<<< HEAD
+<<<<<<< HEAD
        loadingBuilder = null,
 =======
        progressBuilder = null,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+       progressBuilder = null,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
        assert(cacheWidth == null || cacheWidth > 0),
        assert(cacheHeight == null || cacheHeight > 0);
 
@@ -271,16 +337,22 @@ class Image extends StatefulWidget {
     super.key,
     double scale = 1.0,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.frameBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = false,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.placeholderBuilder,
     this.errorBuilder,
     this.semanticLabel,
     this.excludeFromSemantics = true,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.width,
     this.height,
     this.color,
@@ -297,10 +369,15 @@ class Image extends StatefulWidget {
     int? cacheWidth,
     int? cacheHeight,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
     required this.placeholder,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+    required this.placeholder,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.minScale,
     required this.maxScale,
     required this.containerSize,
@@ -316,14 +393,19 @@ class Image extends StatefulWidget {
          MemoryImage(bytes, scale: scale),
        ),
 <<<<<<< HEAD
+<<<<<<< HEAD
        loadingBuilder = null,
 =======
        progressBuilder = null,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+       progressBuilder = null,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
        assert(cacheWidth == null || cacheWidth > 0),
        assert(cacheHeight == null || cacheHeight > 0);
 
   final ImageProvider image;
+<<<<<<< HEAD
 <<<<<<< HEAD
 
   final ImageFrameBuilder? frameBuilder;
@@ -363,6 +445,8 @@ class Image extends StatefulWidget {
   final bool isAntiAlias;
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final PImagePlaceholderBuilder? placeholderBuilder;
   final PImageProgressBuilder? progressBuilder;
   final ImageErrorWidgetBuilder? errorBuilder;
@@ -384,7 +468,10 @@ class Image extends StatefulWidget {
 
   final ImageProvider? placeholder;
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final double minScale;
   final double maxScale;
   final Size containerSize;
@@ -399,6 +486,7 @@ class Image extends StatefulWidget {
 
   @override
   State<Image> createState() => _ImageState();
+<<<<<<< HEAD
 <<<<<<< HEAD
 
   @override
@@ -469,6 +557,8 @@ class Image extends StatefulWidget {
   }
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }
 
 class _ImageState extends State<Image> with WidgetsBindingObserver {
@@ -486,7 +576,10 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
   bool _isPaused = false;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ImageStream? _placeholderStream;
   ImageStreamListener? _placeholderStreamListener;
 
@@ -522,7 +615,10 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
     _placeholderStream = null;
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   void initState() {
     super.initState();
@@ -533,30 +629,44 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
   @override
   void dispose() {
 <<<<<<< HEAD
+<<<<<<< HEAD
     assert(_imageStream != null);
 =======
     _stopListeningToPlaceholder();
     // assert(_imageStream != null);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _stopListeningToPlaceholder();
+    // assert(_imageStream != null);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     WidgetsBinding.instance.removeObserver(this);
     _stopListeningToStream();
     _completerHandle?.dispose();
     _scrollAwareContext.dispose();
     _replaceImage(info: null);
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _imageStream = null;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _imageStream = null;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.dispose();
   }
 
   @override
   void didChangeDependencies() {
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _resolvePlaceholderIfNeeded();
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _resolvePlaceholderIfNeeded();
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _resolveImage();
 
     _isPaused = !TickerMode.valuesOf(context).enabled;
@@ -575,11 +685,16 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
     super.didUpdateWidget(oldWidget);
     if (_isListeningToStream &&
 <<<<<<< HEAD
+<<<<<<< HEAD
         (widget.loadingBuilder == null) != (oldWidget.loadingBuilder == null)) {
 =======
         (widget.progressBuilder == null) !=
             (oldWidget.progressBuilder == null)) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        (widget.progressBuilder == null) !=
+            (oldWidget.progressBuilder == null)) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       final ImageStreamListener oldListener = _getListener();
       _imageStream!.addListener(_getListener(recreateListener: true));
       _imageStream!.removeListener(oldListener);
@@ -620,10 +735,14 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
       _imageStreamListener = ImageStreamListener(
         _handleImageFrame,
 <<<<<<< HEAD
+<<<<<<< HEAD
         onChunk: widget.loadingBuilder == null ? null : _handleImageChunk,
 =======
         onChunk: widget.progressBuilder == null ? null : _handleImageChunk,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        onChunk: widget.progressBuilder == null ? null : _handleImageChunk,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         onError: widget.errorBuilder != null || kDebugMode
             ? (Object error, StackTrace? stackTrace) {
                 setState(() {
@@ -659,10 +778,14 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
 
   void _handleImageChunk(ImageChunkEvent event) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     assert(widget.loadingBuilder != null);
 =======
     assert(widget.progressBuilder != null);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    assert(widget.progressBuilder != null);
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     setState(() {
       _loadingProgress = event;
       _lastException = null;
@@ -672,9 +795,13 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
 
   void _replaceImage({required ImageInfo? info}) {
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _stopListeningToPlaceholder();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _stopListeningToPlaceholder();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final ImageInfo? oldImageInfo = _imageInfo;
     if (oldImageInfo != null) {
       SchedulerBinding.instance.addPostFrameCallback(
@@ -737,6 +864,7 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
     if (_imageStream!.completer != null && widget.errorBuilder != null) {
       _imageStream!.completer!.addEphemeralErrorListener(
 <<<<<<< HEAD
+<<<<<<< HEAD
         (
           Object exception,
           StackTrace? stackTrace,
@@ -744,12 +872,16 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
 =======
         (Object exception, StackTrace? stackTrace) {},
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        (Object exception, StackTrace? stackTrace) {},
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       );
     }
     _imageStream!.removeListener(_getListener());
     _isListeningToStream = false;
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   // Widget _debugBuildErrorWidget(BuildContext context, Object error) {
   //   return Stack(
@@ -775,6 +907,9 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
 =======
   bool _isLoaded = false;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  bool _isLoaded = false;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget build(BuildContext context) {
@@ -783,11 +918,14 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
         return widget.errorBuilder!(context, _lastException!, _lastStack);
       }
 <<<<<<< HEAD
+<<<<<<< HEAD
       // if (kDebugMode) {
       //   return _debugBuildErrorWidget(context, _lastException!);
       // }
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     }
 
     final Size childSize;
@@ -811,10 +949,14 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
       isLongPic = false;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     Widget result = Viewer(
 =======
     Widget image = Viewer(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    Widget image = Viewer(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       minScale: minScale ?? widget.minScale,
       maxScale: maxScale ?? widget.maxScale,
       isLongPic: isLongPic,
@@ -830,6 +972,7 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
     );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (!widget.excludeFromSemantics) {
       result = Semantics(
         container: widget.semanticLabel != null,
@@ -844,6 +987,8 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
         context,
         result,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     // if (!widget.excludeFromSemantics) {
     //   result = Semantics(
     //     container: widget.semanticLabel != null,
@@ -866,12 +1011,16 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
     } else {
       placeholder = widget.placeholderBuilder?.call(
         context,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         _frameNumber,
         _wasSynchronouslyLoaded,
       );
     }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (widget.loadingBuilder != null) {
       result = widget.loadingBuilder!(context, result, _loadingProgress);
@@ -900,6 +1049,8 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
         ),
       );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final progress = widget.progressBuilder?.call(context, _loadingProgress);
 
     return ImageLayout(
@@ -907,6 +1058,9 @@ class _ImageState extends State<Image> with WidgetsBindingObserver {
       placeholder: placeholder,
       progress: progress,
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 }

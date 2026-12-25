@@ -30,9 +30,13 @@ import 'package:PiliPlus/plugin/pl_player/models/video_fit_type.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/danmaku_options.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/plugin/pl_player/widgets/screenshot_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/plugin/pl_player/widgets/screenshot_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/services/service_locator.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/android/android_helper.dart';
@@ -46,9 +50,13 @@ import 'package:PiliPlus/utils/extension/native_geometry_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/feed_back.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/ios/pip_helper.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -286,9 +294,13 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
 
     isDesktopPip = false;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     isFullScreen.value = false;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    isFullScreen.value = false;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (showWindowTitleBar) window.titleBarStyle = .normal;
     window
       ..minimumSize = DeviceUtils.desktopMinSize
@@ -305,9 +317,13 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
 
     isDesktopPip = true;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     isFullScreen.value = true;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    isFullScreen.value = true;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
     _lastWindowBounds = window.bounds;
 
@@ -1475,10 +1491,14 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
   bool isManualFS = true;
   late final FullScreenMode mode = Pref.fullScreenMode;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late final horizontalScreen = Pref.horizontalScreen;
 =======
   late final horizontalScreen = GlobalData().horizontalScreen;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  late final horizontalScreen = GlobalData().horizontalScreen;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late final removeSafeArea = Pref.removeSafeArea;
 
   Future<void>? changeOrientation({
@@ -1836,6 +1856,7 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
             child: GestureDetector(
               onTap: save,
 <<<<<<< HEAD
+<<<<<<< HEAD
               child: Align(
                 alignment: Alignment.centerRight,
                 child: Padding(
@@ -1863,6 +1884,11 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
                 color: ColorScheme.of(context).onInverseSurface,
                 child: RawImage(image: image),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              child: ScreenshotLayout(
+                color: ColorScheme.of(context).onInverseSurface,
+                child: RawImage(image: image),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               ),
             ),
           );

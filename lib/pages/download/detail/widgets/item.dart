@@ -1,10 +1,15 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:io';
 =======
 import 'dart:async' show Timer;
 import 'dart:io' show File;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'dart:async' show Timer;
+import 'dart:io' show File;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
@@ -14,9 +19,12 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/progress_bar/video_progress_indicator.dart';
 import 'package:PiliPlus/common/widgets/select_mask.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/models/common/badge_type.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/sponsor_block/segment_type.dart';
 import 'package:PiliPlus/models/common/video/source_type.dart';
 import 'package:PiliPlus/models_new/download/bili_download_entry_info.dart';
@@ -103,12 +111,17 @@ class DetailItem extends StatelessWidget {
             context: context,
             builder: (context) => SimpleDialog(
 <<<<<<< HEAD
+<<<<<<< HEAD
               clipBehavior: Clip.hardEdge,
               contentPadding: const EdgeInsets.symmetric(vertical: 12),
 =======
               clipBehavior: .hardEdge,
               contentPadding: const .symmetric(vertical: 12),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              clipBehavior: .hardEdge,
+              contentPadding: const .symmetric(vertical: 12),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               children: [
                 DialogOption(
                   onPressed: () {
@@ -181,9 +194,12 @@ class DetailItem extends StatelessWidget {
         : null;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Material(
       type: MaterialType.transparency,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final coverUri = File(
       path.join(entry.entryDirPath, PathUtils.coverName),
     );
@@ -219,7 +235,10 @@ class DetailItem extends StatelessWidget {
 
     return Material(
       type: .transparency,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: InkWell(
         onTap: () async {
           if (!canDel) {
@@ -241,9 +260,12 @@ class DetailItem extends StatelessWidget {
                 'sourceType': SourceType.file,
                 'entry': entry,
 <<<<<<< HEAD
+<<<<<<< HEAD
                 'dirPath': entry.entryDirPath,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               },
             );
             if (context.mounted) {
@@ -272,6 +294,7 @@ class DetailItem extends StatelessWidget {
         onSecondaryTap: PlatformUtils.isMobile ? null : onLongPress,
         child: Padding(
 <<<<<<< HEAD
+<<<<<<< HEAD
           padding: const EdgeInsets.symmetric(
             horizontal: Style.safeSpace,
             vertical: 5,
@@ -279,10 +302,14 @@ class DetailItem extends StatelessWidget {
 =======
           padding: const .symmetric(horizontal: Style.safeSpace, vertical: 5),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          padding: const .symmetric(horizontal: Style.safeSpace, vertical: 5),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: Row(
             spacing: 10,
             children: [
               Stack(
+<<<<<<< HEAD
 <<<<<<< HEAD
                 clipBehavior: Clip.none,
                 children: [
@@ -333,6 +360,11 @@ class DetailItem extends StatelessWidget {
                 children: [
                   cover,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                clipBehavior: .none,
+                children: [
+                  cover,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   entry.qaBadge,
                   if (progress != null)
                     ListenableBuilder(
@@ -381,10 +413,14 @@ class DetailItem extends StatelessWidget {
                           right: 6.0,
                           bottom: 7.0,
 <<<<<<< HEAD
+<<<<<<< HEAD
                           type: PBadgeType.gray,
 =======
                           type: .gray,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                          type: .gray,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         );
                       },
                     )
@@ -396,10 +432,14 @@ class DetailItem extends StatelessWidget {
                       right: 6,
                       bottom: 7,
 <<<<<<< HEAD
+<<<<<<< HEAD
                       type: PBadgeType.gray,
 =======
                       type: .gray,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                      type: .gray,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     ),
                   Positioned.fill(
                     child: selectMask(
@@ -411,6 +451,7 @@ class DetailItem extends StatelessWidget {
               ),
               Expanded(
                 child: Stack(
+<<<<<<< HEAD
 <<<<<<< HEAD
                   clipBehavior: Clip.none,
                   children: [
@@ -424,6 +465,8 @@ class DetailItem extends StatelessWidget {
                           style: TextStyle(
                             fontSize: theme.textTheme.bodyMedium!.fontSize,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   clipBehavior: .none,
                   children: [
                     Column(
@@ -434,7 +477,10 @@ class DetailItem extends StatelessWidget {
                           showTitle ? entry.title : entry.showTitle,
                           textAlign: .start,
                           style: const TextStyle(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                             height: 1.42,
                             letterSpacing: 0.3,
                           ),
@@ -444,10 +490,14 @@ class DetailItem extends StatelessWidget {
                                     : 2
                               : 2,
 <<<<<<< HEAD
+<<<<<<< HEAD
                           overflow: TextOverflow.ellipsis,
 =======
                           overflow: .ellipsis,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                          overflow: .ellipsis,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         ),
                         if (showTitle) ...[
                           if (entry.pageData?.part case final part?)
@@ -456,10 +506,14 @@ class DetailItem extends StatelessWidget {
                                 part,
                                 maxLines: 1,
 <<<<<<< HEAD
+<<<<<<< HEAD
                                 overflow: TextOverflow.ellipsis,
 =======
                                 overflow: .ellipsis,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                                overflow: .ellipsis,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                                 style: TextStyle(
                                   fontSize: 12,
                                   color: theme.colorScheme.onSurfaceVariant,
@@ -470,10 +524,14 @@ class DetailItem extends StatelessWidget {
                               showTitle,
                               maxLines: 2,
 <<<<<<< HEAD
+<<<<<<< HEAD
                               overflow: TextOverflow.ellipsis,
 =======
                               overflow: .ellipsis,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                              overflow: .ellipsis,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                               style: TextStyle(
                                 fontSize: 12,
                                 color: theme.colorScheme.onSurfaceVariant,
@@ -514,16 +572,21 @@ class DetailItem extends StatelessWidget {
                                     if (curDownload != null) {
                                       final status = curDownload.status;
 <<<<<<< HEAD
+<<<<<<< HEAD
                                       final color =
                                           status != DownloadStatus.pause
 =======
                                       final color = status != .pause
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                                      final color = status != .pause
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                                           ? theme.colorScheme.primary
                                           : theme.colorScheme.outline;
                                       return progressWidget(
                                         statusMsg: status.message,
                                         progressStr:
+<<<<<<< HEAD
 <<<<<<< HEAD
                                             status ==
                                                     DownloadStatus
@@ -533,6 +596,10 @@ class DetailItem extends StatelessWidget {
                                             status == .downloading ||
                                                 status == .pause
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                                            status == .downloading ||
+                                                status == .pause
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                                             ? '${curDownload.downloadedBytes.formatSize}/${curDownload.totalBytes.formatSize}'
                                             : '',
                                         progress: curDownload.totalBytes == 0
@@ -581,18 +648,24 @@ class DetailItem extends StatelessWidget {
     return Column(
       spacing: 6,
 <<<<<<< HEAD
+<<<<<<< HEAD
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       mainAxisSize: .min,
       crossAxisAlignment: .start,
       children: [
         Row(
           mainAxisAlignment: .spaceBetween,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           children: [
             Text(
               statusMsg,

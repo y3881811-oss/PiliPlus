@@ -4,9 +4,13 @@ import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/space/space_shop/item.dart';
 import 'package:PiliPlus/pages/member_shop/controller.dart';
@@ -54,6 +58,7 @@ class _MemberShopState extends State<MemberShop>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
           SliverPadding(
             padding: EdgeInsets.only(
               top: 12,
@@ -62,11 +67,16 @@ class _MemberShopState extends State<MemberShop>
               bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
             ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ViewSliverSafeArea.bottom(
             minTop: Style.safeSpace,
             minLeft: Style.safeSpace,
             minRight: Style.safeSpace,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             sliver: Obx(() => _buildBody(_controller.loadingState.value)),
           ),
         ],

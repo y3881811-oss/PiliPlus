@@ -3,6 +3,7 @@
 // found in the LICENSE file.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 // ignore_for_file: prefer_initializing_formals, uri_does_not_exist_in_doc_import
 
 /// @docImport 'package:flutter/gestures.dart';
@@ -361,6 +362,8 @@ abstract class BaseText extends StatelessWidget {
   /// (semi-transparent grey).
   final Color? selectionColor;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'dart:ui' as ui show TextHeightBehavior, Hyphens;
 
 import 'package:material_ui/material_ui.dart';
@@ -405,7 +408,10 @@ abstract class BaseText extends Text {
     super.hyphens,
     super.selectionColor,
   }) : super.rich();
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget build(BuildContext context) {
@@ -444,10 +450,14 @@ abstract class BaseText extends Text {
       StrutStyle(height: lineHeightScaleFactor),
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
     final TextScaler textScaler = switch ((this.textScaler, textScaleFactor)) {
 =======
     final TextScaler textScaler = switch ((super.textScaler, textScaleFactor)) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final TextScaler textScaler = switch ((super.textScaler, textScaleFactor)) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       (final TextScaler textScaler, _) => textScaler,
       // For unmigrated apps, fall back to textScaleFactor.
       (null, final double textScaleFactor) => TextScaler.linear(
@@ -471,9 +481,13 @@ abstract class BaseText extends Text {
           defaultTextStyle.textHeightBehavior ??
           DefaultTextHeightBehavior.maybeOf(context),
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
       hyphens: hyphens ?? ui.Hyphens.manual,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      hyphens: hyphens ?? ui.Hyphens.manual,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       selectionColor:
           selectionColor ??
           DefaultSelectionStyle.of(context).selectionColor ??
@@ -506,9 +520,13 @@ abstract class BaseText extends Text {
     required TextWidthBasis textWidthBasis,
     ui.TextHeightBehavior? textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     required ui.Hyphens hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required ui.Hyphens hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required Color selectionColor,
     required TextSpan text,
   });

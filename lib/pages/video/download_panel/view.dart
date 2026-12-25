@@ -6,9 +6,13 @@ import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/badge_type.dart';
 import 'package:PiliPlus/models/common/stat_type.dart';
 import 'package:PiliPlus/models/common/video/base_quality.dart';
@@ -398,10 +402,14 @@ class _DownloadPanelState extends State<DownloadPanel> {
 
     String? cover;
 <<<<<<< HEAD
+<<<<<<< HEAD
     bool? cacheWidth;
 =======
     bool? isCacheWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    bool? isCacheWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
     switch (episode) {
       case Part part:
@@ -411,10 +419,14 @@ class _DownloadPanelState extends State<DownloadPanel> {
         duration = part.duration;
         pubdate = part.ctime;
 <<<<<<< HEAD
+<<<<<<< HEAD
         cacheWidth = part.dimension?.cacheWidth;
 =======
         isCacheWidth = part.dimension?.isCacheWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        isCacheWidth = part.dimension?.isCacheWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         break;
       case ugc.EpisodeItem item:
         cid = item.cid;
@@ -428,10 +440,14 @@ class _DownloadPanelState extends State<DownloadPanel> {
             danmaku = stat.danmaku;
           }
 <<<<<<< HEAD
+<<<<<<< HEAD
           cacheWidth = arc.dimension?.cacheWidth;
 =======
           isCacheWidth = arc.dimension?.isCacheWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          isCacheWidth = arc.dimension?.isCacheWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         }
         if (item.attribute == 8) {
           isCharging = true;
@@ -449,10 +465,14 @@ class _DownloadPanelState extends State<DownloadPanel> {
         }
         pubdate = item.pubTime;
 <<<<<<< HEAD
+<<<<<<< HEAD
         cacheWidth = item.dimension?.cacheWidth;
 =======
         isCacheWidth = item.dimension?.isCacheWidth;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        isCacheWidth = item.dimension?.isCacheWidth;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         break;
     }
     late final primary = colorScheme.primary;
@@ -492,10 +512,14 @@ class _DownloadPanelState extends State<DownloadPanel> {
                               width: 160,
                               height: 100,
 <<<<<<< HEAD
+<<<<<<< HEAD
                               cacheWidth: cacheWidth,
 =======
                               isCacheWidth: isCacheWidth ?? true,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                              isCacheWidth: isCacheWidth ?? true,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                             ),
                             if (duration != null && duration > 0)
                               PBadge(
@@ -611,6 +635,7 @@ class _DownloadPanelState extends State<DownloadPanel> {
     return Ink(
       color: colorScheme.surfaceContainer,
 <<<<<<< HEAD
+<<<<<<< HEAD
       padding: EdgeInsets.only(
         bottom: MediaQuery.viewPaddingOf(context).bottom,
       ),
@@ -650,6 +675,8 @@ class _DownloadPanelState extends State<DownloadPanel> {
           ),
         ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: ViewSafeArea.bottom(
         child: Row(
           children: [
@@ -687,7 +714,10 @@ class _DownloadPanelState extends State<DownloadPanel> {
             ),
           ],
         ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }

@@ -3,12 +3,17 @@ import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/badge.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 =======
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
 import 'package:PiliPlus/common/widgets/marquee.dart';
@@ -17,10 +22,15 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/music.dart';
 import 'package:PiliPlus/models/common/image_preview_type.dart';
@@ -28,9 +38,13 @@ import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/music/bgm_detail.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_page.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/music/controller.dart';
 import 'package:PiliPlus/pages/music/video/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
@@ -41,9 +55,12 @@ import 'package:PiliPlus/utils/extension/iterable_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/grid.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/share_utils.dart';
@@ -77,6 +94,7 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
       child: SimpleScaffold(
         appBar: _buildAppBar(),
 <<<<<<< HEAD
+<<<<<<< HEAD
         body: Padding(
           padding: EdgeInsets.only(left: padding.left, right: padding.right),
           child: isPortrait
@@ -89,6 +107,9 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
 =======
         body: ViewSafeArea.horizontal(child: _buildBody()),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        body: ViewSafeArea.horizontal(child: _buildBody()),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
@@ -125,6 +146,7 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
       ),
     ),
 <<<<<<< HEAD
+<<<<<<< HEAD
     actions: isPortrait
         ? null
         : [
@@ -134,11 +156,15 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
 =======
     actions: isPortrait ? null : [ratioWidget(), const SizedBox(width: 16)],
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    actions: isPortrait ? null : [ratioWidget(), const SizedBox(width: 16)],
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   );
 
   Widget _buildBody() => Obx(() {
     switch (controller.infoState.value) {
       case Success(:final response):
+<<<<<<< HEAD
 <<<<<<< HEAD
         double padding = max(maxWidth / 2 - Grid.smallCardWidth, 0);
         final Widget child;
@@ -192,6 +218,8 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
                         child: _buildChart(response, leftWidth),
                       ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         final Widget child;
         if (isPortrait) {
           child = refreshIndicator(
@@ -231,11 +259,15 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
                     buildReplyHeader(),
                     Obx(
                       () => replyList(controller.loadingState.value),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                     ),
                   ],
                 ),
               ),
+<<<<<<< HEAD
 <<<<<<< HEAD
               Expanded(
                 flex: flex1,
@@ -262,6 +294,10 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
             ),
             ratio: controller.ratio,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ),
+            ratio: controller.ratio,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           );
         }
         return ScaffoldLayout(
@@ -330,10 +366,14 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
             child: replyButton,
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
           Container(
 =======
           DecoratedBox(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          DecoratedBox(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             decoration: BoxDecoration(
               color: theme.colorScheme.surface,
               border: Border(
@@ -344,6 +384,7 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
                 ),
               ),
             ),
+<<<<<<< HEAD
 <<<<<<< HEAD
             padding: EdgeInsets.only(bottom: padding.bottom),
             child: Row(
@@ -417,6 +458,8 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
                 ),
               ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             child: ViewSafeArea.bottom(
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
@@ -490,7 +533,10 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
                   ),
                 ],
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ),
         ],
@@ -565,6 +611,7 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
           );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildCard(MusicDetail item, double maxWidth) {
     final textTheme = theme.textTheme;
@@ -726,6 +773,8 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
             ],
           ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildCard(MusicDetail item) {
     final textTheme = theme.textTheme;
     return Card(
@@ -881,17 +930,24 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
               ],
             ),
           ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ),
       ),
     );
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget? _buildChart(MusicDetail item, double maxWidth) {
 =======
   Widget? _buildChart(MusicDetail item) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget? _buildChart(MusicDetail item) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final heat = item.hotSongHeat?.songHeat;
     if (heat == null || heat.isEmpty) return null;
     final colorScheme = theme.colorScheme;
@@ -909,17 +965,23 @@ class _MusicDetailPageState extends CommonDynPageState<MusicDetailPage> {
         children: [
           Text('近${heat.length}日热度趋势', style: theme.textTheme.titleMedium),
 <<<<<<< HEAD
+<<<<<<< HEAD
           SizedBox(
             width: maxWidth,
             height: maxWidth * 0.5,
             child: Padding(
               padding: const EdgeInsetsGeometry.only(top: 4, right: 22),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           Padding(
             padding: const EdgeInsetsGeometry.only(top: 4, right: 22),
             child: AspectRatio(
               aspectRatio: 2.0,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               child: LineChart(
                 LineChartData(
                   lineTouchData: const LineTouchData(enabled: false),

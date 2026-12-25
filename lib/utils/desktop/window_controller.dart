@@ -8,11 +8,15 @@ import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:nativeapi/nativeapi.dart' as nativeapi;
 import 'package:window_manager/window_manager.dart';
 =======
 import 'package:nativeapi/nativeapi.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:nativeapi/nativeapi.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class WindowController {
   WindowController._();
@@ -21,12 +25,17 @@ class WindowController {
 
   int? _windowId;
 <<<<<<< HEAD
+<<<<<<< HEAD
   nativeapi.Window? _window;
   nativeapi.Window? get window => _window;
 =======
   Window? _window;
   Window? get window => _window;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Window? _window;
+  Window? get window => _window;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   double? _opacity;
 
@@ -101,17 +110,23 @@ class WindowController {
       case WindowOcclusionChangedEvent():
         break;
 <<<<<<< HEAD
+<<<<<<< HEAD
       case nativeapi.WindowDockedEvent():
         break;
       case nativeapi.WindowUndockedEvent():
         break;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       case WindowDockedEvent():
         break;
       case WindowUndockedEvent():
         break;
       case WindowScaleFactorChangedEvent():
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     }
   }
 
@@ -180,12 +195,17 @@ class WindowController {
   void show() {
     _window
 <<<<<<< HEAD
+<<<<<<< HEAD
       ?..focus()
       ..show();
 =======
       ?..show()
       ..focus();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      ?..show()
+      ..focus();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _playIfNeeded();
   }
 

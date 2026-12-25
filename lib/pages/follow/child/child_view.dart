@@ -6,10 +6,15 @@ import 'package:PiliPlus/common/widgets/button/more_btn.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/follow/list.dart';
 import 'package:PiliPlus/pages/follow/child/child_controller.dart';
@@ -82,12 +87,16 @@ class _FollowChildPageState extends State<FollowChildPage>
     super.build(context);
     final colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     return Padding(
       padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
     return ViewSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return ViewSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       child: refreshIndicator(
         onRefresh: _followController.onRefresh,
         child: CustomScrollView(
@@ -102,11 +111,15 @@ class _FollowChildPageState extends State<FollowChildPage>
                 ),
               ),
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(bottom: padding.bottom + 100),
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(
                 () => _buildBody(_followController.loadingState.value),
               ),

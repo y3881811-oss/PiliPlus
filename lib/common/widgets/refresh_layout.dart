@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart'
     show displacement, kIndicatorSize;
 import 'package:PiliPlus/common/widgets/slotted_layout_helper.dart';
@@ -14,6 +15,8 @@ class RefreshLayout
     required this.scale,
     required this.position,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /*
  * This file is part of PiliPlus
  *
@@ -51,25 +54,35 @@ class RefreshLayout
     extends SlottedMultiChildRenderObjectWidget<_RefreshType, RenderBox> {
   const RefreshLayout({
     super.key,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.indicator,
     required this.body,
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Animation<double> scale;
   final Animation<double> position;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final Widget? indicator;
   final Widget body;
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
   Iterable<RefreshType> get slots => RefreshType.values;
 =======
   Iterable<_RefreshType> get slots => _RefreshType.values;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Iterable<_RefreshType> get slots => _RefreshType.values;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget? childForSlot(slot) => switch (slot) {
@@ -78,6 +91,7 @@ class RefreshLayout
   };
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
   RenderRefreshLayout createRenderObject(BuildContext context) {
     return RenderRefreshLayout(scale: scale, position: position);
@@ -136,6 +150,8 @@ class RenderRefreshLayout extends RenderBox
   }
 
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   _RenderRefreshLayout createRenderObject(BuildContext context) {
     return _RenderRefreshLayout();
   }
@@ -143,7 +159,10 @@ class RenderRefreshLayout extends RenderBox
 
 class _RenderRefreshLayout extends RenderBox
     with SlottedContainerRenderObjectMixin<_RefreshType, RenderBox> {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   RenderBox? get indicator => childForSlot(.indicator);
   RenderBox get body => childForSlot(.body)!;
 
@@ -155,6 +174,7 @@ class _RenderRefreshLayout extends RenderBox
     final body = this.body..layout(constraints);
     setOffset(body, .zero);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
     _layoutIndicator();
   }
@@ -175,6 +195,8 @@ class _RenderRefreshLayout extends RenderBox
             (kIndicatorSize - scaleSize) / 2,
       ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final indicator = this.indicator;
     if (indicator != null) {
       indicator.layout(_kIndicatorC);
@@ -326,12 +348,16 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
       offset & Size(kIndicatorSize, kIndicatorSize + _dy),
       _onScale,
       oldLayer: _clipRectLayer.layer,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     );
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     void doPaint(RenderBox child) {
       context.paintChild(child, getOffset(child) + offset);
@@ -373,6 +399,8 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
     );
   }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (_dy > 0) {
       _clipRectLayer.layer = null;
       _onScale(context, offset);
@@ -395,5 +423,8 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
 
   @override
   bool get isRepaintBoundary => true;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }

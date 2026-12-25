@@ -5,9 +5,13 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart'
     show m3eLoading;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/fav/fav_topic/topic_item.dart';
 import 'package:PiliPlus/pages/fav/topic/controller.dart';
@@ -42,6 +46,7 @@ class _FavTopicPageState extends State<FavTopicPage>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
           SliverPadding(
             padding: EdgeInsets.only(
               left: Style.safeSpace,
@@ -50,11 +55,16 @@ class _FavTopicPageState extends State<FavTopicPage>
               bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
             ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ViewSliverSafeArea.bottom(
             minLeft: Style.safeSpace,
             minRight: Style.safeSpace,
             minTop: Style.safeSpace,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             sliver: Obx(
               () => _buildBody(theme, _controller.loadingState.value),
             ),

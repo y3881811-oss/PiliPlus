@@ -1,5 +1,6 @@
 diff --git a/packages/flutter/lib/src/rendering/editable.dart b/packages/flutter/lib/src/rendering/editable.dart
 <<<<<<< HEAD
+<<<<<<< HEAD
 index 5d0121e3f37..a42c758b2fb 100644
 --- a/packages/flutter/lib/src/rendering/editable.dart
 +++ b/packages/flutter/lib/src/rendering/editable.dart
@@ -14,6 +15,8 @@ index 5d0121e3f37..a42c758b2fb 100644
      TextRange? promptRectRange,
 @@ -2912,17 +2912,31 @@ class _TextHighlightPainter extends RenderEditablePainter {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 index 56dbb4fc0d9..aa94e5dbb58 100644
 --- a/packages/flutter/lib/src/rendering/editable.dart
 +++ b/packages/flutter/lib/src/rendering/editable.dart
@@ -27,7 +30,10 @@ index 56dbb4fc0d9..aa94e5dbb58 100644
      this._enableInteractiveSelection,
      this.floatingCursorAddedMargin = const EdgeInsets.fromLTRB(4, 4, 4, 5),
 @@ -2903,17 +2903,31 @@ class _TextHighlightPainter extends RenderEditablePainter {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
  
      highlightPaint.color = color;
      final TextPainter textPainter = renderEditable._textPainter;
@@ -69,6 +75,7 @@ index 56dbb4fc0d9..aa94e5dbb58 100644
              .shift(renderEditable._paintOffset)
              .intersect(Rect.fromLTWH(0, 0, textPainter.width, textPainter.height)),
 <<<<<<< HEAD
+<<<<<<< HEAD
 diff --git a/packages/flutter/lib/src/widgets/editable_text.dart b/packages/flutter/lib/src/widgets/editable_text.dart
 index b1ae878f2cc..7b179c7e3b3 100644
 --- a/packages/flutter/lib/src/widgets/editable_text.dart
@@ -95,3 +102,5 @@ index b1ae878f2cc..7b179c7e3b3 100644
      }
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312

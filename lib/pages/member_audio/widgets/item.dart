@@ -39,13 +39,18 @@ class MemberAudioItem extends StatelessWidget {
           ),
           child: Row(
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
             spacing: 10,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            spacing: 10,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               AspectRatio(
                 aspectRatio: 1,
+<<<<<<< HEAD
 <<<<<<< HEAD
                 child: LayoutBuilder(
                   builder:
@@ -63,12 +68,17 @@ class MemberAudioItem extends StatelessWidget {
               ),
               const SizedBox(width: 10),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 child: NetworkImgLayer.adaptive(
                   src: item.cover,
                   borderRadius: const .all(.circular(4)),
                 ),
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               Expanded(
                 child: Column(
                   mainAxisSize: MainAxisSize.min,

@@ -15,9 +15,13 @@ class PagePanel extends StatefulWidget {
     this.cover,
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     this.isCurr,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    this.isCurr,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.cidSet,
     this.onDownload,
 
@@ -33,9 +37,13 @@ class PagePanel extends StatefulWidget {
   final List<Part>? parts;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   final bool? isCurr;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final bool? isCurr;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final Set<int>? cidSet;
   final bool Function(Part part)? onDownload;
 
@@ -87,6 +95,7 @@ class _PagePanelState extends State<PagePanel> {
     _reset();
     _scrollController = ScrollController(keepScrollOffset: false);
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (_isCurr && _index > 0) {
       WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
     }
@@ -94,11 +103,16 @@ class _PagePanelState extends State<PagePanel> {
 
   void _jumpToCurrent([_, bool anim = false]) {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   void _jumpToCurrent([_, bool anim = false]) {
     if (!widget.showList) return;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final position = _scrollController.position;
     final scrollOffset = calcPageItemOffset(
       index: _index,
@@ -125,11 +139,17 @@ class _PagePanelState extends State<PagePanel> {
       _parts = widget.parts!;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     if ((_isCurr || widget.isCurr == true) && _index > 0) {
       WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
     }
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    if ((_isCurr || widget.isCurr == true) && _index > 0) {
+      WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
+    }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   (bool bvidChanged, bool dispose) _initIfNeeded() {
@@ -213,10 +233,14 @@ class _PagePanelState extends State<PagePanel> {
 
   Widget _buildItem(int index) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final isCurr = _isCurr && _index == index;
 =======
     final isCurr = (_isCurr || widget.isCurr == true) && _index == index;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final isCurr = (_isCurr || widget.isCurr == true) && _index == index;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final item = _parts[index];
     return Container(
       width: kPageItemExtent,

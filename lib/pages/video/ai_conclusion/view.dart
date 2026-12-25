@@ -1,8 +1,12 @@
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models_new/video/video_ai_conclusion/model_result.dart';
 import 'package:PiliPlus/pages/common/slide/common_slide_page.dart';
 import 'package:PiliPlus/pages/video/controller.dart';
@@ -57,6 +61,7 @@ class AiConclusionPanel extends CommonSlidePage {
           ],
           if (hasOutline)
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
                 left: 14,
@@ -66,12 +71,17 @@ class AiConclusionPanel extends CommonSlidePage {
                     : MediaQuery.viewPaddingOf(context).bottom + 100,
               ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ViewSliverSafeArea.only(
               minLeft: 14,
               minRight: 14,
               bottom: tap,
               minBottom: tap ? 100 : 0,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: SliverList.builder(
                 itemCount: outline.length,
                 itemBuilder: (context, index) {

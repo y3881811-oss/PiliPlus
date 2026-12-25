@@ -6,9 +6,13 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/init.dart';
 import 'package:PiliPlus/http/loading_state.dart';
@@ -137,6 +141,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
     return switch (_loadingState) {
       Loading() => m3eLoading,
 <<<<<<< HEAD
+<<<<<<< HEAD
       Success(:final response) => ListView(
         padding: EdgeInsets.only(
           bottom: MediaQuery.viewPaddingOf(context).bottom + 25,
@@ -237,6 +242,8 @@ class _EditProfilePageState extends State<EditProfilePage> {
           ),
           divider1,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       Success(:final response) => CustomScrollView(
         slivers: [
           ViewSliverSafeArea.bottom(
@@ -340,7 +347,10 @@ class _EditProfilePageState extends State<EditProfilePage> {
               ],
             ),
           ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ],
       ),
       Error(:final errMsg) => scrollErrorWidget(

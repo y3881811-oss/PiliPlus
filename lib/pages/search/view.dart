@@ -7,10 +7,15 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/sliver_wrap.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/search/search_rcmd/data.dart';
 import 'package:PiliPlus/pages/search/controller.dart';
@@ -36,9 +41,12 @@ class _SearchPageState extends State<SearchPage> {
   late ThemeData theme;
   late bool isPortrait;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -51,9 +59,12 @@ class _SearchPageState extends State<SearchPage> {
     super.didChangeDependencies();
     theme = Theme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     isPortrait = MediaQuery.isPortraitOf(context);
   }
 
@@ -69,11 +80,15 @@ class _SearchPageState extends State<SearchPage> {
     return SimpleScaffold(
       appBar: _buildAppBar,
 <<<<<<< HEAD
+<<<<<<< HEAD
       body: Padding(
         padding: .only(left: padding.left, right: padding.right),
 =======
       body: ViewSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      body: ViewSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: ViewInsetsSafeArea(
           child: CustomScrollView(
             slivers: [
@@ -92,10 +107,14 @@ class _SearchPageState extends State<SearchPage> {
               else
                 _buildHistory,
 <<<<<<< HEAD
+<<<<<<< HEAD
               SliverPadding(padding: .only(bottom: padding.bottom)),
 =======
               const ViewSliverSafeArea.bottom(),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              const ViewSliverSafeArea.bottom(),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ],
           ),
         ),

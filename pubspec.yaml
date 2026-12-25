@@ -21,12 +21,17 @@ version: 2.2.1+1
 
 environment:
 <<<<<<< HEAD
+<<<<<<< HEAD
   sdk: ">=3.13.0"
   flutter: 3.47.9
 =======
   sdk: ">=3.14.0"
   flutter: 3.50.3
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  sdk: ">=3.14.0"
+  flutter: 3.50.4
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -57,10 +62,14 @@ dependencies:
       ref: dev
   battery_plus: ^7.0.0
 <<<<<<< HEAD
+<<<<<<< HEAD
   brotli: ^0.6.0
 =======
   brotli: ^1.1.0
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  brotli: ^1.1.0
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   cached_network_image_ce:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_cached_network_image_ce.git
@@ -116,10 +125,14 @@ dependencies:
       url: https://github.com/bggRGjQaUbCoE/flutter_sortable_wrap.git
       ref: master
 <<<<<<< HEAD
+<<<<<<< HEAD
   flutter_staggered_grid_view: ^0.7.0
 =======
   flutter_staggered_grid_view: ^0.8.0
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  flutter_staggered_grid_view: ^0.8.0
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   flutter_svg: ^2.0.14
   flutter_volume_controller: ^2.0.0
   font_awesome_flutter:
@@ -134,10 +147,14 @@ dependencies:
   html: ^0.15.4
   http2: ^2.3.1
 <<<<<<< HEAD
+<<<<<<< HEAD
   image_cropper: ^13.0.0
 =======
   image_cropper: ^14.0.0
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  image_cropper: ^14.0.0
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   image_picker: ^1.1.2
   intl: ^0.20.2
   jni: ^1.0.0
@@ -150,19 +167,26 @@ dependencies:
       url: https://github.com/bggRGjQaUbCoE/material_design_icons_flutter.git
       ref: const
 <<<<<<< HEAD
+<<<<<<< HEAD
   material_new_shapes: ^1.0.0
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   material_ui: ^1.0.0
   media_kit: 1.1.11
   media_kit_libs_video: 1.0.5
   media_kit_video: 1.2.5
   mime: ^2.0.0
 <<<<<<< HEAD
+<<<<<<< HEAD
   nativeapi: ^0.5.2
 =======
   nativeapi: ^0.6.3
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  nativeapi: ^0.6.3
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   native_device_orientation:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_native_device_orientation.git
@@ -176,22 +200,32 @@ dependencies:
   permission_handler_apple: ^9.4.7
   permission_handler_platform_interface: ^4.4.0
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   piliplus_share:
     git:
       url: https://github.com/bggRGjQaUbCoE/piliplus_share.git
       ref: main
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   pretty_qr_code: ^3.3.0
   protobuf: ^6.0.0
   re_highlight: ^0.0.3
   saver_gallery: ^5.0.2
   screen_brightness_platform_interface: ^2.1.0
 <<<<<<< HEAD
+<<<<<<< HEAD
   screen_retriever: ^0.3.0
 =======
   screen_retriever: ^0.4.2
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  screen_retriever: ^0.4.2
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   share_plus: ^13.1.0
   stream_transform: ^2.1.1
   super_sliver_list:
@@ -200,10 +234,14 @@ dependencies:
       ref: mod
   synchronized: ^3.3.0
 <<<<<<< HEAD
+<<<<<<< HEAD
   tray_manager: ^0.8.0
 =======
   tray_manager: ^0.9.2
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  tray_manager: ^0.9.2
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   url_launcher: ^6.3.1
   uuid: ^4.5.1
   vector_math: ^2.2.0
@@ -217,10 +255,14 @@ dependencies:
   webview_platform_interface: ^1.4.9
   win32: ^6.3.0
 <<<<<<< HEAD
+<<<<<<< HEAD
   window_manager: ^0.6.0
 =======
   window_manager: ^0.7.2
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  window_manager: ^0.7.2
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 dependency_overrides:
   flutter_inappwebview_android:

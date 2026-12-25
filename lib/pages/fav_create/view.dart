@@ -6,13 +6,21 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/fav.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/msg.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/extension/file_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
@@ -36,11 +44,25 @@ class _CreateFavPageState extends State<CreateFavPage> {
   late final TextEditingController _titleController;
   late final TextEditingController _introController;
   String? _cover;
+<<<<<<< HEAD
   bool _isPublic = true;
   late final _imagePicker = ImagePicker();
   String? _errMsg;
   int? _attr;
   late ThemeData theme;
+=======
+  bool _isPublic = false;
+  late final _imagePicker = ImagePicker();
+  String? _errMsg;
+
+  late ColorScheme colorScheme;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    colorScheme = ColorScheme.of(context);
+  }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   void initState() {
@@ -53,12 +75,15 @@ class _CreateFavPageState extends State<CreateFavPage> {
     }
   }
 
+<<<<<<< HEAD
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     theme = Theme.of(context);
   }
 
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void _getFolderInfo() {
     _errMsg = null;
     FavHttp.favFolderInfo(mediaId: _mediaId).then((res) {
@@ -67,7 +92,10 @@ class _CreateFavPageState extends State<CreateFavPage> {
         _introController.text = response.intro ?? '';
         _isPublic = BiliUtils.isPublicFav(response.attr);
         _cover = response.cover;
+<<<<<<< HEAD
         _attr = response.attr;
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       } else {
         _errMsg = res.toString();
       }
@@ -86,7 +114,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
   Widget build(BuildContext context) {
     return SimpleScaffold(
       appBar: AppBar(
+<<<<<<< HEAD
         title: Text(_mediaId != null ? '编辑' : '创建'),
+=======
+        title: _mediaId != null ? const Text('编辑') : const Text('创建'),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         actions: [
           TextButton(
             onPressed: () {
@@ -142,9 +174,15 @@ class _CreateFavPageState extends State<CreateFavPage> {
             uiSettings: [
               AndroidUiSettings(
                 toolbarTitle: '裁剪',
+<<<<<<< HEAD
                 toolbarColor: theme.colorScheme.secondaryContainer,
                 toolbarWidgetColor: theme.colorScheme.onSecondaryContainer,
                 statusBarLight: theme.isLight,
+=======
+                toolbarColor: colorScheme.secondaryContainer,
+                toolbarWidgetColor: colorScheme.onSecondaryContainer,
+                statusBarLight: colorScheme.isLight,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 aspectRatioPresets: [CropAspectRatioPreset.ratio16x9],
                 lockAspectRatio: true,
                 hideBottomControls: true,
@@ -172,7 +210,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
           if (context.mounted) {
             if (res case Success(:final response)) {
               _cover = response['location'];
+<<<<<<< HEAD
               (context as Element).markNeedsBuild();
+=======
+              context.refresh();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             } else {
               res.toast();
             }
@@ -194,7 +236,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
       showDialog(
         context: context,
         builder: (_) => SimpleDialog(
+<<<<<<< HEAD
           clipBehavior: Clip.hardEdge,
+=======
+          clipBehavior: .hardEdge,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           contentPadding: const .symmetric(vertical: 12),
           children: [
             DialogOption(
@@ -202,21 +248,31 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 Get.back();
                 _pickImg(context);
               },
+<<<<<<< HEAD
               child: const Text(
                 '替换封面',
                 style: TextStyle(fontSize: 14),
               ),
+=======
+              child: const Text('替换封面'),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
             DialogOption(
               onPressed: () {
                 Get.back();
                 _cover = null;
+<<<<<<< HEAD
                 (context as Element).markNeedsBuild();
               },
               child: const Text(
                 '移除封面',
                 style: TextStyle(fontSize: 14),
               ),
+=======
+                context.refresh();
+              },
+              child: const Text('移除封面'),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ],
         ),
@@ -226,6 +282,7 @@ class _CreateFavPageState extends State<CreateFavPage> {
     }
   }
 
+<<<<<<< HEAD
   Widget _buildBody() => ViewInsetsSafeArea(
     child: SingleChildScrollView(
 <<<<<<< HEAD
@@ -254,17 +311,49 @@ class _CreateFavPageState extends State<CreateFavPage> {
                       if (_cover?.isNotEmpty == true)
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 5),
+=======
+  Widget _buildBody() {
+    return ViewInsetsSafeArea(
+      child: SingleChildScrollView(
+        child: ViewSafeArea.bottom(
+          minBottom: 25,
+          child: Column(
+            spacing: 12,
+            children: [
+              Builder(
+                builder: (context) => ListTile(
+                  visualDensity: .standard,
+                  tileColor: colorScheme.onInverseSurface,
+                  onTap: () => EasyThrottle.throttle(
+                    'imagePicker',
+                    const Duration(milliseconds: 500),
+                    () => _onEditCover(context),
+                  ),
+                  leading: Text('封面', style: leadingStyle),
+                  trailing: Row(
+                    spacing: 10,
+                    mainAxisSize: .min,
+                    children: [
+                      if (_cover?.isNotEmpty == true)
+                        Padding(
+                          padding: const .symmetric(vertical: 5),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                           child: NetworkImgLayer(
                             src: _cover,
                             height: 55,
                             width: 88,
+<<<<<<< HEAD
                             borderRadius: const BorderRadius.all(
                               Radius.circular(6),
                             ),
+=======
+                            borderRadius: const .all(.circular(6)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                           ),
                         ),
                       Icon(
                         Icons.keyboard_arrow_right,
+<<<<<<< HEAD
                         color: theme.colorScheme.outline,
                       ),
                     ],
@@ -489,6 +578,68 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 tileColor: theme.colorScheme.onInverseSurface,
                 title: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
+=======
+                        color: colorScheme.outline,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              ListTile(
+                tileColor: colorScheme.onInverseSurface,
+                title: Row(
+                  children: [
+                    SizedBox(
+                      width: 55,
+                      child: Text.rich(
+                        TextSpan(
+                          children: [
+                            TextSpan(
+                              text: '*',
+                              style: TextStyle(
+                                fontSize: 14,
+                                color: colorScheme.error,
+                              ),
+                            ),
+                            const TextSpan(
+                              text: '名称',
+                              style: TextStyle(fontSize: 14),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    Expanded(
+                      child: TextField(
+                        autofocus: true,
+                        controller: _titleController,
+                        style: const TextStyle(fontSize: 14),
+                        inputFormatters: [
+                          LengthLimitingTextInputFormatter(20),
+                        ],
+                        decoration: InputDecoration(
+                          isDense: true,
+                          hintText: '名称',
+                          hintStyle: TextStyle(
+                            fontSize: 14,
+                            color: colorScheme.outline,
+                          ),
+                          border: const OutlineInputBorder(
+                            borderSide: .none,
+                            gapPadding: 0,
+                          ),
+                          contentPadding: .zero,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              ListTile(
+                tileColor: colorScheme.onInverseSurface,
+                title: Row(
+                  crossAxisAlignment: .start,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   children: [
                     SizedBox(
                       width: 55,
@@ -496,7 +647,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
                         '简介',
                         style: TextStyle(
                           fontSize: 14,
+<<<<<<< HEAD
                           color: theme.colorScheme.onSurfaceVariant,
+=======
+                          color: colorScheme.onSurfaceVariant,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         ),
                       ),
                     ),
@@ -514,19 +669,28 @@ class _CreateFavPageState extends State<CreateFavPage> {
                           hintText: '可填写简介',
                           hintStyle: TextStyle(
                             fontSize: 14,
+<<<<<<< HEAD
                             color: theme.colorScheme.outline,
+=======
+                            color: colorScheme.outline,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                           ),
                           border: const OutlineInputBorder(
                             borderSide: BorderSide.none,
                             gapPadding: 0,
                           ),
+<<<<<<< HEAD
                           contentPadding: EdgeInsets.zero,
+=======
+                          contentPadding: .zero,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         ),
                       ),
                     ),
                   ],
                 ),
               ),
+<<<<<<< HEAD
             Builder(
               builder: (context) {
                 void onTap() {
@@ -558,4 +722,37 @@ class _CreateFavPageState extends State<CreateFavPage> {
       ),
     ),
   );
+=======
+              Builder(
+                builder: (context) {
+                  void onTap([_]) {
+                    _isPublic = !_isPublic;
+                    context.refresh();
+                  }
+
+                  return ListTile(
+                    onTap: onTap,
+                    tileColor: colorScheme.onInverseSurface,
+                    leading: Text(
+                      '公开',
+                      style: leadingStyle,
+                    ),
+                    trailing: Transform.scale(
+                      alignment: .centerRight,
+                      scale: 0.8,
+                      child: Switch(
+                        value: _isPublic,
+                        onChanged: onTap,
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }

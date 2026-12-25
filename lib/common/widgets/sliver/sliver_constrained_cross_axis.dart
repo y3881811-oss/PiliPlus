@@ -6,26 +6,39 @@ class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
   const CenteredSliverConstrainedCrossAxis({
     super.key,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     this.callback,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    this.callback,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required super.maxExtent,
     required super.sliver,
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   final ValueChanged<bool>? callback;
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final ValueChanged<bool>? callback;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   Widget build(BuildContext context) {
     return SliverZeroFlexParentDataWidget(
       sliver: _CenteredSliverConstrainedCrossAxis(
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
         callback: callback,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        callback: callback,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         maxExtent: maxExtent,
         sliver: sliver,
       ),
@@ -36,25 +49,37 @@ class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
 class _CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis_ {
   const _CenteredSliverConstrainedCrossAxis({
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     this.callback,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    this.callback,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required super.maxExtent,
     required super.sliver,
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   final ValueChanged<bool>? callback;
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final ValueChanged<bool>? callback;
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   CenteredRenderSliverConstrainedCrossAxis createRenderObject(
     BuildContext context,
   ) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return CenteredRenderSliverConstrainedCrossAxis(maxExtent: maxExtent);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return CenteredRenderSliverConstrainedCrossAxis(
       callback: callback,
       maxExtent: maxExtent,
@@ -68,12 +93,16 @@ class _CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis_ {
   ) {
     super.updateRenderObject(context, renderObject);
     renderObject.callback = callback;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 }
 
 class CenteredRenderSliverConstrainedCrossAxis
     extends RenderSliverConstrainedCrossAxis {
+<<<<<<< HEAD
 <<<<<<< HEAD
   CenteredRenderSliverConstrainedCrossAxis({required super.maxExtent});
 
@@ -87,6 +116,8 @@ class CenteredRenderSliverConstrainedCrossAxis
       0.0,
     );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   CenteredRenderSliverConstrainedCrossAxis({
     this.callback,
     required super.maxExtent,
@@ -106,7 +137,10 @@ class CenteredRenderSliverConstrainedCrossAxis
       _offset = .zero;
       callback?.call(false);
     }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   @override

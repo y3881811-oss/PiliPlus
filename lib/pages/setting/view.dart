@@ -1,24 +1,34 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/login.dart';
 import 'package:PiliPlus/models/common/setting_type.dart';
 import 'package:PiliPlus/pages/about/view.dart';
 import 'package:PiliPlus/pages/login/controller.dart';
 import 'package:PiliPlus/pages/setting/common_setting.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/setting/setting_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/setting/setting_layout.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/setting/widgets/multi_select_dialog.dart';
 import 'package:PiliPlus/pages/webdav/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
@@ -121,6 +131,7 @@ class _SettingPageState extends State<SettingPage> {
   Widget build(BuildContext context) {
     return SimpleScaffold(
 <<<<<<< HEAD
+<<<<<<< HEAD
       appBar: AppBar(
         title: _isPortrait ? const Text('设置') : Text(_type.title),
       ),
@@ -151,6 +162,8 @@ class _SettingPageState extends State<SettingPage> {
                 ],
               ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       appBar: AppBar(title: _isPortrait ? const Text('设置') : Text(_type.title)),
       body: ViewSafeArea.horizontal(
         child: SettingLayout(
@@ -164,7 +177,10 @@ class _SettingPageState extends State<SettingPage> {
                   _ => CommonSetting(settingType: _type, showAppBar: false),
                 },
         ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
@@ -191,10 +207,14 @@ class _SettingPageState extends State<SettingPage> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Color? _getTileColor(ThemeData theme, SettingType type) {
 =======
   Color? _getTileColor(SettingType type) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Color? _getTileColor(SettingType type) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (_isPortrait) {
       return null;
     } else {
@@ -202,6 +222,7 @@ class _SettingPageState extends State<SettingPage> {
     }
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildList(ThemeData theme) {
     final padding = MediaQuery.viewPaddingOf(context);
@@ -247,6 +268,8 @@ class _SettingPageState extends State<SettingPage> {
           title: Text(_items.last.type.title, style: titleStyle),
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget _buildList() {
     final titleStyle = theme.textTheme.titleMedium!;
     final subTitleStyle = theme.textTheme.labelMedium!.copyWith(
@@ -293,7 +316,10 @@ class _SettingPageState extends State<SettingPage> {
           ],
         ),
         const ViewSliverSafeArea.bottom(),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ],
     );
   }

@@ -3,10 +3,15 @@ import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/fav/fav_note/list.dart';
 import 'package:PiliPlus/pages/fav/note/controller.dart';
@@ -43,9 +48,12 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
     super.build(context);
     final theme = Theme.of(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return PgcLayout(
       body: refreshIndicator(
         onRefresh: _favNoteController.onRefresh,
@@ -54,11 +62,15 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(bottom: padding.bottom + 100),
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(
                 () => _buildBody(_favNoteController.loadingState.value),
               ),
@@ -73,11 +85,15 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
               : Offset.zero,
           duration: const Duration(milliseconds: 150),
 <<<<<<< HEAD
+<<<<<<< HEAD
           child: Container(
             padding: .only(bottom: padding.bottom),
 =======
           child: DecoratedBox(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          child: DecoratedBox(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             decoration: BoxDecoration(
               color: theme.colorScheme.onInverseSurface,
               border: Border(
@@ -87,6 +103,7 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
                 ),
               ),
             ),
+<<<<<<< HEAD
 <<<<<<< HEAD
             child: Row(
               children: [
@@ -145,6 +162,8 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
                 const SizedBox(width: 16),
               ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             child: ViewSafeArea.bottom(
               child: Row(
                 children: [
@@ -203,7 +222,10 @@ class _FavNoteChildPageState extends State<FavNoteChildPage>
                   const SizedBox(width: 16),
                 ],
               ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ),
           ),
         ),

@@ -14,17 +14,23 @@ class AppDelegate: FlutterAppDelegate {
   override func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
     if !flag {
 <<<<<<< HEAD
+<<<<<<< HEAD
       for window in NSApp.windows {
         if !window.isVisible {
           window.setIsVisible(true)
         }
         window.makeKeyAndOrderFront(self)
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       let mainWindow = NSApp.windows.first(where: { $0 is MainFlutterWindow })
       if let mainWindow {
         mainWindow.setIsVisible(true)
         mainWindow.makeKeyAndOrderFront(self)
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         NSApp.activate(ignoringOtherApps: true)
       }
     }

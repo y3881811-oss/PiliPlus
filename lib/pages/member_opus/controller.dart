@@ -79,9 +79,13 @@ class MemberOpusController
   void onCollapseCollection() {
     try {
       final outerController = Get.find<MemberController>(tag: heroTag)
+<<<<<<< HEAD
           .scrollKey
           .currentState!
           .outerController;
+=======
+          .scrollController;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       outerController.jumpTo(outerController.offset);
     } catch (_) {
       if (kDebugMode) rethrow;

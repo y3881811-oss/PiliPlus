@@ -80,6 +80,7 @@ class VideoCardHMemberVideo extends StatelessWidget {
               ),
               child: Row(
 <<<<<<< HEAD
+<<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   AspectRatio(
@@ -177,6 +178,8 @@ class VideoCardHMemberVideo extends StatelessWidget {
                             ] else if (videoItem.duration > 0)
                               PBadge(
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 spacing: 10,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -255,13 +258,17 @@ class VideoCardHMemberVideo extends StatelessWidget {
                               );
                             } catch (_) {
                               return PBadge(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                                 text: DurationUtils.formatDuration(
                                   videoItem.duration,
                                 ),
                                 right: 6.0,
                                 bottom: 6.0,
                                 type: PBadgeType.gray,
+<<<<<<< HEAD
 <<<<<<< HEAD
                               ),
                           ],
@@ -271,6 +278,8 @@ class VideoCardHMemberVideo extends StatelessWidget {
                   ),
                   const SizedBox(width: 10),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                               );
                             }
                           },
@@ -286,7 +295,10 @@ class VideoCardHMemberVideo extends StatelessWidget {
                         ),
                     ],
                   ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   content(context, theme),
                 ],
               ),

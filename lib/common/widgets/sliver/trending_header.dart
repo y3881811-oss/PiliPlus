@@ -45,14 +45,20 @@ class RenderTrendingHeader extends RenderSliverToBoxAdapter {
     super.performLayout();
     final scrollOffset = constraints.scrollOffset;
 <<<<<<< HEAD
+<<<<<<< HEAD
     final scrollRatio = clampDouble(scrollOffset / offset, 0.0, 1.0);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final scrollRatio = clampDouble(
       scrollOffset / (geometry!.scrollExtent - offset),
       0.0,
       1.0,
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     if (_scrollRatio != scrollRatio) {
       _scrollRatio = scrollRatio;
       WidgetsBinding.instance.addPostFrameCallback((_) {

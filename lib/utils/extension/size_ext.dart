@@ -1,6 +1,7 @@
 import 'dart:ui' show Size;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/widgets.dart' show Orientation;
 
 extension SizeExt on Size {
@@ -9,6 +10,8 @@ extension SizeExt on Size {
   Orientation get orientation => width > height ? .landscape : .portrait;
 }
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:flutter/rendering.dart' show BoxConstraints, SliverConstraints;
 import 'package:flutter/widgets.dart' show Orientation;
 
@@ -28,4 +31,7 @@ extension SliverConstraintsExt on SliverConstraints {
   bool get isPortrait =>
       crossAxisExtent < _kWidth || viewportMainAxisExtent >= crossAxisExtent;
 }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312

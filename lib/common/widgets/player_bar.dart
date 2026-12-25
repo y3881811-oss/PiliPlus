@@ -23,10 +23,14 @@ import 'package:flutter/rendering.dart'
 import 'package:flutter/widgets.dart';
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 enum PlayerBarType { left, right, title }
 =======
 enum PlayerBarType { left, right }
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+enum PlayerBarType { left, right }
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 class PlayerBar
     extends SlottedMultiChildRenderObjectWidget<PlayerBarType, RenderBox> {
@@ -35,17 +39,23 @@ class PlayerBar
     required this.left,
     required this.right,
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.title,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   });
 
   final Widget left;
   final Widget right;
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Widget? title;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   RenderPlayerBar createRenderObject(BuildContext context) {
@@ -57,9 +67,12 @@ class PlayerBar
     .left => left,
     .right => right,
 <<<<<<< HEAD
+<<<<<<< HEAD
     .title => title,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   };
 
   @override
@@ -73,9 +86,12 @@ class RenderPlayerBar extends RenderBox
   RenderBox get left => childForSlot(.left)!;
   RenderBox get right => childForSlot(.right)!;
 <<<<<<< HEAD
+<<<<<<< HEAD
   RenderBox? get title => childForSlot(.title);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Iterable<PlayerBarType> get slots => PlayerBarType.values;
@@ -87,6 +103,7 @@ class RenderPlayerBar extends RenderBox
     _transform = null;
     final maxWidth = constraints.maxWidth;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
     final title = this.title;
     if (title != null) {
@@ -122,6 +139,8 @@ class RenderPlayerBar extends RenderBox
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final c = constraints.copyWith(maxWidth: .infinity);
     final left = this.left..layout(c, parentUsesSize: true);
     final right = this.right..layout(c, parentUsesSize: true);

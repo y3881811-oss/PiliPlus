@@ -7,9 +7,13 @@ import 'package:PiliPlus/models_new/sponsor_block/segment_item.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/subtitle.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/view_point.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/audio/view.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/audio/view.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/common/multi_select/base.dart'
     show MultiSelectData;
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -102,7 +106,10 @@ class BiliDownloadEntryInfo with MultiSelectData {
       );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void _toVideoPage() {
     if (ep case final ep?) {
       if (ep.from == VideoType.pugv.name) {
@@ -133,7 +140,10 @@ class BiliDownloadEntryInfo with MultiSelectData {
     AudioPage.toAudioPage(offline: true, cid: cid);
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget moreBtn(ColorScheme colorScheme) => SizedBox(
     width: 29,
     height: 29,
@@ -148,6 +158,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
       itemBuilder: (_) => [
         PopupMenuItem(
           height: 38,
+<<<<<<< HEAD
 <<<<<<< HEAD
           child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
           onTap: () {
@@ -176,6 +187,8 @@ class BiliDownloadEntryInfo with MultiSelectData {
             );
           },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           onTap: _toAudioPage,
           child: const Text('听音频', style: TextStyle(fontSize: 13)),
         ),
@@ -183,7 +196,10 @@ class BiliDownloadEntryInfo with MultiSelectData {
           height: 38,
           onTap: _toVideoPage,
           child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ),
         if (PlatformUtils.isDesktop)
           PopupMenuItem(
@@ -411,10 +427,14 @@ class PageInfo {
   final String? downloadSubtitle;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   bool get cacheWidth => width <= height;
 =======
   bool get isCacheWidth => width <= height;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  bool get isCacheWidth => width <= height;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   bool get isVertical => rotate == 1 ? width > height : height > width;
 

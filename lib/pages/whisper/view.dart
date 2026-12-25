@@ -4,9 +4,13 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/grpc/bilibili/app/im/v1.pb.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/pages/whisper/controller.dart';
@@ -28,12 +32,15 @@ class WhisperPage extends StatefulWidget {
 class _WhisperPageState extends State<WhisperPage> {
   final _controller = Get.put(WhisperController());
 <<<<<<< HEAD
+<<<<<<< HEAD
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final padding = MediaQuery.viewPaddingOf(context);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late ThemeData theme;
 
   @override
@@ -44,7 +51,10 @@ class _WhisperPageState extends State<WhisperPage> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SimpleScaffold(
       appBar: AppBar(
         title: const Text('消息'),
@@ -116,6 +126,7 @@ class _WhisperPageState extends State<WhisperPage> {
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
             _buildTopItems(theme, padding),
             SliverPadding(
               padding: EdgeInsets.only(bottom: padding.bottom + 100),
@@ -123,6 +134,10 @@ class _WhisperPageState extends State<WhisperPage> {
             _buildTopItems(),
             ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            _buildTopItems(),
+            ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],
@@ -178,6 +193,7 @@ class _WhisperPageState extends State<WhisperPage> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildTopItems(ThemeData theme, EdgeInsets padding) {
     return SliverPadding(
       padding: EdgeInsets.only(left: padding.left, right: padding.right),
@@ -185,6 +201,10 @@ class _WhisperPageState extends State<WhisperPage> {
   Widget _buildTopItems() {
     return ViewSliverSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildTopItems() {
+    return ViewSliverSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       sliver: SliverToBoxAdapter(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,

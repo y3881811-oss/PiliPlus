@@ -10,10 +10,13 @@ class RichTextMore extends RichText {
     super.softWrap,
     super.overflow,
 <<<<<<< HEAD
+<<<<<<< HEAD
     // ignore: deprecated_member_use
     super.textScaleFactor,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.textScaler,
     super.maxLines,
     super.locale,
@@ -21,9 +24,13 @@ class RichTextMore extends RichText {
     super.textWidthBasis,
     super.textHeightBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     super.hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    super.hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     super.selectionRegistrar,
     super.selectionColor,
     required this.primary,
@@ -47,9 +54,13 @@ class RichTextMore extends RichText {
       strutStyle: strutStyle,
       textWidthBasis: textWidthBasis,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
       hyphens: hyphens,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      hyphens: hyphens,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       textHeightBehavior: textHeightBehavior,
       locale: locale ?? Localizations.maybeLocaleOf(context),
       registrar: selectionRegistrar,
@@ -76,9 +87,13 @@ class RichTextMore extends RichText {
       ..textWidthBasis = textWidthBasis
       ..textHeightBehavior = textHeightBehavior
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
       ..hyphens = hyphens
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      ..hyphens = hyphens
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ..locale = locale ?? Localizations.maybeLocaleOf(context)
       ..registrar = selectionRegistrar
       ..selectionColor = selectionColor

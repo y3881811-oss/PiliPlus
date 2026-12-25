@@ -3,10 +3,15 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/live/live_area_list/area_item.dart';
@@ -38,7 +43,10 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
   late final LiveAreaDetailController _controller;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late ThemeData theme;
 
   @override
@@ -47,7 +55,10 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
     theme = Theme.of(context);
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   void initState() {
     super.initState();
@@ -59,10 +70,13 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final ThemeData theme = Theme.of(context);
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SimpleScaffold(
       appBar: AppBar(
         title: Text(widget.parentName),
@@ -75,6 +89,7 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
         ],
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
       body: Padding(
         padding: EdgeInsets.only(left: padding.left, right: padding.right),
         child: Obx(
@@ -85,10 +100,15 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
       body: ViewSafeArea.horizontal(
         child: Obx(() => _buildBody(_controller.loadingState.value)),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      body: ViewSafeArea.horizontal(
+        child: Obx(() => _buildBody(_controller.loadingState.value)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBody(
     ThemeData theme,
@@ -98,6 +118,9 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
 =======
   Widget _buildBody(LoadingState<List<AreaItem>?> loadingState) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  Widget _buildBody(LoadingState<List<AreaItem>?> loadingState) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return switch (loadingState) {
       Loading() => const SizedBox.shrink(),
       Success(:final response) =>
@@ -147,11 +170,15 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                         tooltip: '显示菜单',
                         icon: const Icon(Icons.menu),
 <<<<<<< HEAD
+<<<<<<< HEAD
                         onPressed: () =>
                             _showTags(context, theme, bottom, response),
 =======
                         onPressed: () => _showTags(response),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                        onPressed: () => _showTags(response),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                       ),
                     ],
                   ),
@@ -215,6 +242,7 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   void _showTags(
     BuildContext context,
     ThemeData theme,
@@ -224,6 +252,9 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
 =======
   void _showTags(List<AreaItem> list) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  void _showTags(List<AreaItem> list) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     showModalBottomSheet(
       context: context,
       useSafeArea: true,
@@ -254,6 +285,7 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                 ),
                 Expanded(
 <<<<<<< HEAD
+<<<<<<< HEAD
                   child: GridView.builder(
                     controller: scrollController,
                     padding: EdgeInsets.only(
@@ -279,6 +311,8 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                       );
                     },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   child: CustomScrollView(
                     controller: scrollController,
                     slivers: [
@@ -306,7 +340,10 @@ class _LiveAreaDetailPageState extends State<LiveAreaDetailPage> {
                         ),
                       ),
                     ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   ),
                 ),
               ],

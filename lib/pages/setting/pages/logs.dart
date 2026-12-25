@@ -6,10 +6,15 @@ import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/services/logger.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -111,9 +116,12 @@ class _LogsPageState extends State<LogsPage> {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return Scaffold(
       appBar: AppBar(
         title: const Text('日志'),
@@ -167,6 +175,7 @@ class _LogsPageState extends State<LogsPage> {
       ),
       body: logsContent.isNotEmpty || _deviceInfo != null
 <<<<<<< HEAD
+<<<<<<< HEAD
           ? Padding(
               padding: EdgeInsets.only(
                 left: padding.left + 12,
@@ -177,6 +186,11 @@ class _LogsPageState extends State<LogsPage> {
               minLeft: 12,
               minRight: 12,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          ? ViewSafeArea.horizontal(
+              minLeft: 12,
+              minRight: 12,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               child: CustomScrollView(
                 slivers: [
                   if (_deviceInfo != null)
@@ -186,6 +200,7 @@ class _LogsPageState extends State<LogsPage> {
                         child: _InfoCard(info: _deviceInfo!),
                       ),
                     ),
+<<<<<<< HEAD
 <<<<<<< HEAD
                   SliverPadding(
                     padding: EdgeInsets.only(bottom: padding.bottom + 100),
@@ -197,6 +212,8 @@ class _LogsPageState extends State<LogsPage> {
                     ),
                   ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   SliverList.separated(
                     itemCount: logsContent.length,
                     itemBuilder: (context, index) =>
@@ -204,7 +221,10 @@ class _LogsPageState extends State<LogsPage> {
                     separatorBuilder: (_, _) => const SizedBox(height: 12),
                   ),
                   const ViewSliverSafeArea.bottom(),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 ],
               ),
             )

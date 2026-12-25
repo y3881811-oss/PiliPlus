@@ -7,10 +7,15 @@ import 'package:PiliPlus/common/widgets/animated_height.dart';
 import 'package:PiliPlus/common/widgets/color_palette.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/main.dart' show MyApp;
 import 'package:PiliPlus/models/common/home_tab_type.dart';
 import 'package:PiliPlus/models/common/nav_bar_config.dart';
@@ -83,6 +88,7 @@ class _ColorSelectPageState extends State<ColorSelectPage> {
     final subTitleStyle = theme.textTheme.labelMedium!.copyWith(
       color: theme.colorScheme.outline,
     );
+<<<<<<< HEAD
 <<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(
       context,
@@ -166,6 +172,8 @@ class _ColorSelectPageState extends State<ColorSelectPage> {
             child: const _Preview(),
           ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return SimpleScaffold(
       appBar: AppBar(title: const Text('选择应用主题')),
       body: CustomScrollView(
@@ -261,7 +269,10 @@ class _ColorSelectPageState extends State<ColorSelectPage> {
             ],
           ),
           const ViewSliverSafeArea.bottom(),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ],
       ),
     );
@@ -483,10 +494,14 @@ class _Preview extends StatelessWidget {
         child: Center(
           child: ConstrainedBox(
 <<<<<<< HEAD
+<<<<<<< HEAD
             constraints: const .new(maxWidth: 380),
 =======
             constraints: const .new(maxWidth: 420),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+            constraints: const .new(maxWidth: 420),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             child: child,
           ),
         ),

@@ -2,10 +2,15 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/dynamics/result.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/dynamic_panel.dart';
@@ -49,6 +54,7 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   Widget build(BuildContext context) {
     super.build(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     return widget.mid == null
         ? SimpleScaffold(
@@ -66,6 +72,8 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
 
   Widget _buildBody(EdgeInsets padding) => refreshIndicator(
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return widget.mid == null
         ? SimpleScaffold(
             appBar: AppBar(title: const Text('我的动态')),
@@ -75,18 +83,25 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   }
 
   Widget _buildBody() => refreshIndicator(
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     isClampingScrollPhysics: widget.mid != null,
     onRefresh: _memberDynamicController.onRefresh,
     child: CustomScrollView(
       physics: const AlwaysScrollableScrollPhysics(),
       slivers: [
 <<<<<<< HEAD
+<<<<<<< HEAD
         SliverPadding(
           padding: EdgeInsets.only(bottom: padding.bottom + 100),
 =======
         ViewSliverSafeArea.bottom(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        ViewSliverSafeArea.bottom(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           sliver: buildPage(
             Obx(
               () => _buildContent(_memberDynamicController.loadingState.value),

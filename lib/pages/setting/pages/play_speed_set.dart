@@ -1,16 +1,22 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/pages/setting/widgets/switch_item.dart';
 import 'package:PiliPlus/utils/filtering_text.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -127,6 +133,7 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
       isScrollControlled: true,
       clipBehavior: Clip.hardEdge,
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -137,6 +144,11 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
       builder: (context) {
         final child = Column(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      constraints: const BoxConstraints(),
+      builder: (context) {
+        final child = Column(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           mainAxisSize: MainAxisSize.min,
           children: [
             const SizedBox(height: 10),
@@ -159,15 +171,21 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
               ),
             ),
 <<<<<<< HEAD
+<<<<<<< HEAD
             SizedBox(height: 25 + MediaQuery.viewPaddingOf(context).bottom),
           ],
         );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             const ViewSafeArea.bottom(minBottom: 25),
           ],
         );
         return ModalBottomSheetLayout.width(child: child);
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       },
     );
   }
@@ -217,6 +235,7 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
           const SizedBox(width: 16),
         ],
       ),
+<<<<<<< HEAD
 <<<<<<< HEAD
       body: ViewSafeArea(
         child: ListView(
@@ -297,6 +316,8 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
           ],
         ),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       body: CustomScrollView(
         slivers: [
           ViewSliverSafeArea.all(
@@ -376,7 +397,10 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
             ),
           ),
         ],
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
     );
   }

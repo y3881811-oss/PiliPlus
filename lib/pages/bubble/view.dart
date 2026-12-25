@@ -6,10 +6,15 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/bubble/dyn_list.dart';
 import 'package:PiliPlus/pages/article/view.dart';
@@ -59,15 +64,19 @@ class _BubblePageState extends State<BubblePage>
   Widget build(BuildContext context) {
     super.build(context);
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     Widget child = refreshIndicator(
       onRefresh: _controller.onRefresh,
       child: CustomScrollView(
         physics: const AlwaysScrollableScrollPhysics(),
         controller: _controller.scrollController,
         slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
           SliverPadding(
             padding: EdgeInsets.only(bottom: padding.bottom + 100),
@@ -78,6 +87,10 @@ class _BubblePageState extends State<BubblePage>
           ViewSliverSafeArea.bottom(
             sliver: Obx(() => _buildBody(_controller.loadingState.value)),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          ViewSliverSafeArea.bottom(
+            sliver: Obx(() => _buildBody(_controller.loadingState.value)),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ),
         ],
       ),
@@ -87,6 +100,7 @@ class _BubblePageState extends State<BubblePage>
     } else {
       child = ScaffoldLayout(
         body: child,
+<<<<<<< HEAD
 <<<<<<< HEAD
         fab: Padding(
           padding: .only(
@@ -98,6 +112,11 @@ class _BubblePageState extends State<BubblePage>
           minRight: kFloatingActionButtonMargin,
           minBottom: kFloatingActionButtonMargin,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+        fab: ViewSafeArea.bottom(
+          minRight: kFloatingActionButtonMargin,
+          minBottom: kFloatingActionButtonMargin,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           child: Obx(
             () {
               final sortInfo = _controller.sortInfo.value;
@@ -160,11 +179,15 @@ class _BubblePageState extends State<BubblePage>
         }),
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
       body: Padding(
         padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
       body: ViewSafeArea.horizontal(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      body: ViewSafeArea.horizontal(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: Obx(() {
           final tabs = _controller.tabs.value;
           if (tabs == null || tabs.isEmpty) {

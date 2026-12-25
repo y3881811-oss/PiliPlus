@@ -5,9 +5,13 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/time_picker.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/dynamics/vote_model.dart';
 import 'package:PiliPlus/pages/dynamics_create_vote/controller.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
@@ -53,9 +57,12 @@ class _CreateVotePageState extends State<CreateVotePage> {
       color: theme.colorScheme.onSurfaceVariant.withValues(alpha: 0.9),
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final divider = Divider(
       height: 20,
       thickness: 1,
@@ -65,6 +72,7 @@ class _CreateVotePageState extends State<CreateVotePage> {
       appBar: AppBar(
         title: Text('${_controller.voteId != null ? '' : '发起'}投票'),
       ),
+<<<<<<< HEAD
 <<<<<<< HEAD
       body: ListView(
         padding: EdgeInsets.only(
@@ -284,6 +292,8 @@ class _CreateVotePageState extends State<CreateVotePage> {
             );
           }),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       body: CustomScrollView(
         slivers: [
           ViewSliverSafeArea.all(
@@ -508,7 +518,10 @@ class _CreateVotePageState extends State<CreateVotePage> {
               ],
             ),
           ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ],
       ),
     );

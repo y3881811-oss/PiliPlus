@@ -5,10 +5,14 @@ import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/emote_tooltip.dart';
 =======
 import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
@@ -23,9 +27,12 @@ import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/id_utils.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -413,14 +420,20 @@ class ChatItem extends StatelessWidget {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget msgTypeVideoCard_11(ThemeData theme, content, Color textColor) {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   Widget msgTypeVideoCard_11(
     ThemeData theme,
     content,
     Color textColor,
   ) {
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     String? attachMsg;
     try {
       attachMsg = content['attach_msg']?['content'];
@@ -433,6 +446,7 @@ class ChatItem extends StatelessWidget {
           borderRadius: Style.mdRadius,
           color: theme.colorScheme.onInverseSurface,
         ),
+<<<<<<< HEAD
 <<<<<<< HEAD
         child: LayoutBuilder(
           builder: (_, constrains) {
@@ -515,6 +529,8 @@ class ChatItem extends StatelessWidget {
             );
           },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         child: GestureDetector(
           behavior: .opaque,
           onTap: () async {
@@ -594,7 +610,10 @@ class ChatItem extends StatelessWidget {
                 ),
             ],
           ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         ),
       ),
     );
@@ -895,6 +914,7 @@ class ChatItem extends StatelessWidget {
   Widget msgTypePictureCard_13(dynamic content) {
     final String? url = content['jump_url'];
 <<<<<<< HEAD
+<<<<<<< HEAD
     return LayoutBuilder(
       builder: (context, constraints) {
         final maxWidth = math.max(400.0, constraints.maxWidth);
@@ -924,6 +944,8 @@ class ChatItem extends StatelessWidget {
       },
     );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     Widget child = ClipRRect(
       borderRadius: Style.mdRadius,
       child: CachedNetworkImage(
@@ -938,7 +960,10 @@ class ChatItem extends StatelessWidget {
       );
     }
     return SizedBox(width: 400.0, child: child);
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   Widget def(Color textColor, {err}) {

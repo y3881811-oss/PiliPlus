@@ -11,9 +11,12 @@ mixin _LiveDMStreamMixin
   LiveMessageStream? get msgStream => _msgStream;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   late final headerKey = GlobalKey<TimeBatteryMixin>();
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late final RxString title = ''.obs;
   late final RxnString onlineCount = RxnString();
   late final RxnString watchedShow = RxnString();

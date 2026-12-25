@@ -14,11 +14,14 @@ import 'package:PiliPlus/common/widgets/flutter/text_field/controller.dart';
 import 'package:PiliPlus/common/widgets/flutter/text_field/editable.dart';
 import 'package:PiliPlus/common/widgets/flutter/text_field/editable_text.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:flutter/foundation.dart'
     show
         defaultTargetPlatform,
@@ -61,7 +64,10 @@ import 'package:flutter/services.dart'
         ParagraphBoundary,
         LogicalKeyboardKey,
         RawFloatingCursorPoint;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:material_ui/material_ui.dart'
     hide
         EditableText,
@@ -69,6 +75,7 @@ import 'package:material_ui/material_ui.dart'
         TextSelectionOverlay,
         TextSelectionGestureDetectorBuilder;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 /// Delegate interface for the [TextSelectionGestureDetectorBuilder].
 ///
@@ -1807,6 +1814,8 @@ class _TextSelectionGestureDetectorState
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /// An object that manages a pair of text selection handles for a
 /// [RenderEditable].
 ///
@@ -1819,10 +1828,14 @@ class TextSelectionOverlay {
   /// The [context] must have an [Overlay] as an ancestor.
   TextSelectionOverlay({
 <<<<<<< HEAD
+<<<<<<< HEAD
     required TextEditingValue value,
 =======
     required this._value,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required this._value,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.context,
     Widget? debugRequiredFor,
     required LayerLink toolbarLayerLink,
@@ -1831,10 +1844,14 @@ class TextSelectionOverlay {
     required this.renderObject,
     this.selectionControls,
 <<<<<<< HEAD
+<<<<<<< HEAD
     bool handlesVisible = false,
 =======
     this._handlesVisible = false,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    this._handlesVisible = false,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.selectionDelegate,
     DragStartBehavior dragStartBehavior = DragStartBehavior.start,
     VoidCallback? onSelectionHandleTapped,
@@ -1843,11 +1860,15 @@ class TextSelectionOverlay {
     required TextMagnifierConfiguration magnifierConfiguration,
     required this.controller,
 <<<<<<< HEAD
+<<<<<<< HEAD
   }) : _handlesVisible = handlesVisible,
        _value = value {
 =======
   }) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  }) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     assert(debugMaybeDispatchCreated('widgets', 'TextSelectionOverlay', this));
     renderObject.selectionStartInViewport.addListener(
       _updateTextSelectionOverlayVisibilities,
@@ -1969,8 +1990,11 @@ class TextSelectionOverlay {
 
   /// {@macro flutter.widgets.SelectionOverlay.showToolbar}
 <<<<<<< HEAD
+<<<<<<< HEAD
   void showToolbar() {
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   ///
   /// This method requires a fully laid-out render tree (as it calls
   /// [RenderBox.localToGlobal]), so it should not be called during the build or
@@ -1980,7 +2004,10 @@ class TextSelectionOverlay {
       SchedulerBinding.instance.schedulerPhase != .persistentCallbacks,
       'showToolbar must not be called during the build or layout phase.',
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _updateSelectionOverlay();
 
     if (selectionControls != null &&
@@ -2074,6 +2101,7 @@ class TextSelectionOverlay {
 
   void _updateSelectionOverlay() {
 <<<<<<< HEAD
+<<<<<<< HEAD
     _selectionOverlay
       // Update selection handle metrics.
       ..startHandleType = _chooseType(
@@ -2091,6 +2119,8 @@ class TextSelectionOverlay {
       // Update selection toolbar metrics.
       ..selectionEndpoints = renderObject.getEndpointsForSelection(_selection)
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final List<TextSelectionPoint> endpoints = renderObject
         .getEndpointsForSelection(_selection);
     assert(endpoints.isNotEmpty);
@@ -2145,7 +2175,10 @@ class TextSelectionOverlay {
       ..lineHeightAtEnd = _getEndGlyphHeight()
       // Update selection toolbar metrics.
       ..selectionEndpoints = endpoints
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ..toolbarLocation = renderObject.lastSecondaryTapDownPosition;
   }
 
@@ -2564,9 +2597,13 @@ class TextSelectionOverlay {
       details.globalPosition,
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     final double? nextStartHandleDragPositionLocal = _getHandleDy(
       localPosition.dy,
       renderObject.globalToLocal(Offset(0.0, _startHandleDragPosition)).dy,
@@ -2693,6 +2730,7 @@ class TextSelectionOverlay {
     );
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 
   TextSelectionHandleType _chooseType(
     TextDirection textDirection,
@@ -2710,6 +2748,8 @@ class TextSelectionOverlay {
   }
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 }
 
 /// An object that manages a pair of selection handles and a toolbar.
@@ -2724,16 +2764,22 @@ class SelectionOverlay {
     required this.context,
     this.debugRequiredFor,
 <<<<<<< HEAD
+<<<<<<< HEAD
     required TextSelectionHandleType startHandleType,
     required double lineHeightAtStart,
 =======
     required this._startHandleType,
     required this._lineHeightAtStart,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required this._startHandleType,
+    required this._lineHeightAtStart,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.startHandlesVisible,
     this.onStartHandleDragStart,
     this.onStartHandleDragUpdate,
     this.onStartHandleDragEnd,
+<<<<<<< HEAD
 <<<<<<< HEAD
     required TextSelectionHandleType endHandleType,
     required double lineHeightAtEnd,
@@ -2741,16 +2787,24 @@ class SelectionOverlay {
     required this._endHandleType,
     required this._lineHeightAtEnd,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required this._endHandleType,
+    required this._lineHeightAtEnd,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     this.endHandlesVisible,
     this.onEndHandleDragStart,
     this.onEndHandleDragUpdate,
     this.onEndHandleDragEnd,
     this.toolbarVisible,
 <<<<<<< HEAD
+<<<<<<< HEAD
     required List<TextSelectionPoint> selectionEndpoints,
 =======
     required this._selectionEndpoints,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    required this._selectionEndpoints,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     required this.selectionControls,
     @Deprecated(
       'Use `contextMenuBuilder` in `showToolbar` instead. '
@@ -2768,6 +2822,7 @@ class SelectionOverlay {
       'This feature was deprecated after v3.3.0-0.5.pre.',
     )
 <<<<<<< HEAD
+<<<<<<< HEAD
     Offset? toolbarLocation,
     this.magnifierConfiguration = TextMagnifierConfiguration.disabled,
   }) : _startHandleType = startHandleType,
@@ -2782,6 +2837,11 @@ class SelectionOverlay {
     this.magnifierConfiguration = TextMagnifierConfiguration.disabled,
   }) : assert(debugCheckHasOverlay(context)) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    this._toolbarLocation,
+    this.magnifierConfiguration = TextMagnifierConfiguration.disabled,
+  }) : assert(debugCheckHasOverlay(context)) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     assert(debugMaybeDispatchCreated('widgets', 'SelectionOverlay', this));
   }
 
@@ -2963,10 +3023,14 @@ class SelectionOverlay {
       return;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     _isDraggingStartHandle = details.kind == PointerDeviceKind.touch;
 =======
     _isDraggingStartHandle = details.kind == .touch;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _isDraggingStartHandle = details.kind == .touch;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     onStartHandleDragStart?.call(details);
   }
 
@@ -2985,12 +3049,17 @@ class SelectionOverlay {
     // meant to be run in onStartHandleDragStart is still run.
     if (!_isDraggingStartHandle) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       _isDraggingStartHandle = details.kind == PointerDeviceKind.touch;
       final DragStartDetails startDetails = DragStartDetails(
 =======
       _isDraggingStartHandle = details.kind == .touch;
       final startDetails = DragStartDetails(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      _isDraggingStartHandle = details.kind == .touch;
+      final startDetails = DragStartDetails(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         globalPosition: details.globalPosition,
         localPosition: details.localPosition,
         sourceTimeStamp: details.sourceTimeStamp,
@@ -3094,10 +3163,14 @@ class SelectionOverlay {
       return;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     _isDraggingEndHandle = details.kind == PointerDeviceKind.touch;
 =======
     _isDraggingEndHandle = details.kind == .touch;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    _isDraggingEndHandle = details.kind == .touch;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     onEndHandleDragStart?.call(details);
   }
 
@@ -3116,12 +3189,17 @@ class SelectionOverlay {
     // meant to be run in onStartHandleDragStart is still run.
     if (!_isDraggingEndHandle) {
 <<<<<<< HEAD
+<<<<<<< HEAD
       _isDraggingEndHandle = details.kind == PointerDeviceKind.touch;
       final DragStartDetails startDetails = DragStartDetails(
 =======
       _isDraggingEndHandle = details.kind == .touch;
       final startDetails = DragStartDetails(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+      _isDraggingEndHandle = details.kind == .touch;
+      final startDetails = DragStartDetails(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         globalPosition: details.globalPosition,
         localPosition: details.localPosition,
         sourceTimeStamp: details.sourceTimeStamp,
@@ -3361,10 +3439,14 @@ class SelectionOverlay {
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     final RenderBox renderBox = context.findRenderObject()! as RenderBox;
 =======
     final renderBox = context.findRenderObject()! as RenderBox;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final renderBox = context.findRenderObject()! as RenderBox;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _contextMenuController.show(
       context: context,
       contextMenuBuilder: (BuildContext context) {
@@ -3389,10 +3471,14 @@ class SelectionOverlay {
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     final RenderBox renderBox = context.findRenderObject()! as RenderBox;
 =======
     final renderBox = context.findRenderObject()! as RenderBox;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final renderBox = context.findRenderObject()! as RenderBox;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     _spellCheckToolbarController.show(
       context: context,
       contextMenuBuilder: (BuildContext context) {
@@ -3415,11 +3501,15 @@ class SelectionOverlay {
     // If we are in build state, it will be too late to update visibility.
     // We will need to schedule the build in next frame.
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (SchedulerBinding.instance.schedulerPhase ==
         SchedulerPhase.persistentCallbacks) {
 =======
     if (SchedulerBinding.instance.schedulerPhase == .persistentCallbacks) {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    if (SchedulerBinding.instance.schedulerPhase == .persistentCallbacks) {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       if (_buildScheduled) {
         return;
       }
@@ -3511,13 +3601,19 @@ class SelectionOverlay {
       );
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return TextFieldTapRegion(child: ExcludeSemantics(child: handle));
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return TapRegion(
       groupId: SelectableRegion,
       child: TextFieldTapRegion(child: ExcludeSemantics(child: handle)),
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   Widget _buildEndHandle(BuildContext context) {
@@ -3547,13 +3643,19 @@ class SelectionOverlay {
       );
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     return TextFieldTapRegion(child: ExcludeSemantics(child: handle));
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return TapRegion(
       groupId: SelectableRegion,
       child: TextFieldTapRegion(child: ExcludeSemantics(child: handle)),
     );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   // Build the toolbar via TextSelectionControls.
@@ -3567,6 +3669,7 @@ class SelectionOverlay {
     );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     final RenderBox renderBox = this.context.findRenderObject()! as RenderBox;
 
     final Rect editingRegion = Rect.fromPoints(
@@ -3575,6 +3678,11 @@ class SelectionOverlay {
 
     final editingRegion = Rect.fromPoints(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final renderBox = this.context.findRenderObject()! as RenderBox;
+
+    final editingRegion = Rect.fromPoints(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       renderBox.localToGlobal(Offset.zero),
       renderBox.localToGlobal(renderBox.size.bottomRight(Offset.zero)),
     );
@@ -3592,10 +3700,14 @@ class SelectionOverlay {
               2;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     final Offset midpoint = Offset(
 =======
     final midpoint = Offset(
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    final midpoint = Offset(
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       midX,
       // The y-coordinate won't be made use of most likely.
       selectionEndpoints.first.point.dy - lineHeightAtStart,
@@ -3712,6 +3824,7 @@ class _SelectionToolbarWrapperState extends State<_SelectionToolbarWrapper>
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return TextFieldTapRegion(
       child: Directionality(
         textDirection: Directionality.of(this.context),
@@ -3723,6 +3836,8 @@ class _SelectionToolbarWrapperState extends State<_SelectionToolbarWrapper>
             offset: widget.offset,
             child: widget.child,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return TapRegion(
       groupId: SelectableRegion,
       child: TextFieldTapRegion(
@@ -3736,7 +3851,10 @@ class _SelectionToolbarWrapperState extends State<_SelectionToolbarWrapper>
               offset: widget.offset,
               child: widget.child,
             ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           ),
         ),
       ),
@@ -3841,6 +3959,7 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
     );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     // Make sure the GestureDetector is big enough to be easily interactive.
     final Rect interactiveRect = handleRect.expandToInclude(
       Rect.fromCircle(
@@ -3855,6 +3974,8 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
       math.max((interactiveRect.height - handleRect.height) / 2, 0),
     );
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     // Make sure the GestureDetector is big enough to be easily interactive if
     // the handleRect is not empty.
     final Rect interactiveRect = handleRect.isEmpty
@@ -3873,7 +3994,10 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
             math.max((interactiveRect.width - handleRect.width) / 2, 0),
             math.max((interactiveRect.height - handleRect.height) / 2, 0),
           );
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
     final Offset handleAnchor = widget.selectionControls.getHandleAnchor(
       widget.type,
@@ -3909,6 +4033,7 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
                         // Mouse events select the text and do not drag the cursor.
                         supportedDevices: <PointerDeviceKind>{
 <<<<<<< HEAD
+<<<<<<< HEAD
                           PointerDeviceKind.touch,
                           PointerDeviceKind.stylus,
                           PointerDeviceKind.unknown,
@@ -3917,6 +4042,11 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
                           .stylus,
                           .unknown,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+                          .touch,
+                          .stylus,
+                          .unknown,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                         },
                       ),
                       (PanGestureRecognizer instance) {
@@ -3953,7 +4083,10 @@ class _SelectionHandleOverlayState extends State<_SelectionHandleOverlay>
   }
 }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
 /// Delegate interface for the [TextSelectionGestureDetectorBuilder].
 ///
@@ -5686,4 +5819,7 @@ class _TextSelectionGestureDetectorState
     );
   }
 }
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312

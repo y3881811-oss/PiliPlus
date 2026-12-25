@@ -16,19 +16,26 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   static const double offset = 30.0;
   double? _downDx;
 <<<<<<< HEAD
+<<<<<<< HEAD
   late double _maxWidth;
   double get maxWidth => _maxWidth;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   double get width => (context.findRenderObject() as RenderBox).size.width;
 
   late double _maxWidth;
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late bool _isRTL = false;
   late final bool enableSlide;
   late final AnimationController _animController;
   SlideDragGestureRecognizer? _slideDragGestureRecognizer;
+<<<<<<< HEAD
 <<<<<<< HEAD
   static bool slideDismissReplyPage = Pref.slideDismissReplyPage;
 
@@ -42,6 +49,8 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   TabBarDragGestureRecognizer horizontalDragGestureRecognizer() {
     return TabBarDragGestureRecognizer(isDxAllowed: isDxAllowed);
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   static bool slideDismissReplyPage = Pref.slideDismissReplyPage;
 
@@ -66,12 +75,16 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
 
   TabBarDragGestureRecognizer horizontalDragGestureRecognizer() {
     return TabBarDragGestureRecognizer(isDxAllowed: isTabBarDxAllowed);
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   late ThemeData theme;
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
   void didChangeDependencies() {
     super.didChangeDependencies();
@@ -81,6 +94,8 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   @override
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void initState() {
     super.initState();
     enableSlide = widget.enableSlide && slideDismissReplyPage;
@@ -90,6 +105,7 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
         reverseDuration: const Duration(milliseconds: 500),
       );
       _slideDragGestureRecognizer =
+<<<<<<< HEAD
 <<<<<<< HEAD
           SlideDragGestureRecognizer(
               isDxAllowed: (double dx) {
@@ -105,6 +121,9 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
 =======
           SlideDragGestureRecognizer(isDxAllowed: _isSlideDxAllowed)
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+          SlideDragGestureRecognizer(isDxAllowed: _isSlideDxAllowed)
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             ..onStart = _onDragStart
             ..onUpdate = _onDragUpdate
             ..onEnd = _onDragEnd
@@ -114,14 +133,20 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
 
   @override
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void didChangeDependencies() {
     super.didChangeDependencies();
     theme = Theme.of(context);
   }
 
   @override
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   void dispose() {
     if (enableSlide) {
       _animController.dispose();
@@ -134,6 +159,7 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   @override
   Widget build(BuildContext context) {
     if (enableSlide) {
+<<<<<<< HEAD
 <<<<<<< HEAD
       return LayoutBuilder(
         builder: (context, constraints) {
@@ -151,6 +177,8 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
           );
         },
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       return AnimatedBuilder(
         animation: _animController,
         builder: (context, child) => Align(
@@ -159,7 +187,10 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
           child: child,
         ),
         child: buildPage(),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       );
     }
     return buildPage();

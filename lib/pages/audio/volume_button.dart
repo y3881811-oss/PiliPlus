@@ -1,5 +1,8 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 /*
  * This file is part of PiliPlus
  *
@@ -17,16 +20,23 @@
  * along with PiliPlus.  If not, see <https://www.gnu.org/licenses/>.
  */
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'dart:async' show Timer;
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/widgets/flutter/vertical_slider.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/audio/controller.dart';
 =======
 import 'package:PiliPlus/pages/audio/base_controller.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/pages/audio/base_controller.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 import 'package:get/get.dart';
@@ -39,10 +49,14 @@ class VolumeButton extends StatefulWidget {
   });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   final AudioController controller;
 =======
   final BaseAudioController controller;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+  final BaseAudioController controller;
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   State<VolumeButton> createState() => _VolumeButtonState();

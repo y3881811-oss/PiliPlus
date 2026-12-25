@@ -1,9 +1,13 @@
 diff --git a/packages/flutter/lib/src/cupertino/route.dart b/packages/flutter/lib/src/cupertino/route.dart
 <<<<<<< HEAD
+<<<<<<< HEAD
 index b6786d2611f..c36901a40bf 100644
 =======
 index 3f8cfa7496f..9d7f3a45310 100644
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+index 3f8cfa7496f..9d7f3a45310 100644
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 --- a/packages/flutter/lib/src/cupertino/route.dart
 +++ b/packages/flutter/lib/src/cupertino/route.dart
 @@ -201,7 +201,7 @@ mixin CupertinoRouteTransitionMixin<T> on PageRoute<T> {
@@ -24,6 +28,7 @@ index 3f8cfa7496f..9d7f3a45310 100644
            child: child,
          ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -698,6 +699,7 @@ class _CupertinoBackGestureDetector<T> extends StatefulWidget {
    const _CupertinoBackGestureDetector({
      super.key,
@@ -32,16 +37,25 @@ index 3f8cfa7496f..9d7f3a45310 100644
  class _CupertinoBackGestureDetector<T> extends StatefulWidget {
    const _CupertinoBackGestureDetector({
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -697,6 +698,7 @@ class _CupertinoFullscreenDialogTransitionState extends State<CupertinoFullscree
+ class _CupertinoBackGestureDetector<T> extends StatefulWidget {
+   const _CupertinoBackGestureDetector({
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
      required this.enabledCallback,
 +    required this.popGestureEnabled_,
      required this.onStartPopGesture,
      required this.child,
    });
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -706,6 +708,8 @@ class _CupertinoBackGestureDetector<T> extends StatefulWidget {
 =======
 @@ -705,6 +707,8 @@ class _CupertinoBackGestureDetector<T> extends StatefulWidget {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -705,6 +707,8 @@ class _CupertinoBackGestureDetector<T> extends StatefulWidget {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
  
    final ValueGetter<bool> enabledCallback;
  
@@ -51,10 +65,14 @@ index 3f8cfa7496f..9d7f3a45310 100644
  
    @override
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -720,7 +724,7 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
 =======
 @@ -719,7 +723,7 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -719,7 +723,7 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
    @override
    void initState() {
      super.initState();
@@ -64,10 +82,14 @@ index 3f8cfa7496f..9d7f3a45310 100644
        ..onUpdate = _handleDragUpdate
        ..onEnd = _handleDragEnd
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -776,7 +780,13 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
 =======
 @@ -775,7 +779,13 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -775,7 +779,13 @@ class _CupertinoBackGestureDetectorState<T> extends State<_CupertinoBackGestureD
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
  
    void _handlePointerDown(PointerDownEvent event) {
      if (widget.enabledCallback()) {
@@ -83,10 +105,14 @@ index 3f8cfa7496f..9d7f3a45310 100644
    }
  
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -883,7 +893,7 @@ class _CupertinoBackGestureController<T> {
 =======
 @@ -882,7 +892,7 @@ class _CupertinoBackGestureController<T> {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -882,7 +892,7 @@ class _CupertinoBackGestureController<T> {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
      } else {
        if (isCurrent) {
          // This route is destined to pop at this point. Reuse navigator's pop.
@@ -96,10 +122,14 @@ index 3f8cfa7496f..9d7f3a45310 100644
  
        // The popping may have finished inline if already at the target destination.
 <<<<<<< HEAD
+<<<<<<< HEAD
 @@ -1549,6 +1559,20 @@ class CupertinoDialogRoute<T> extends RawDialogRoute<T> {
 =======
 @@ -1547,6 +1557,20 @@ class CupertinoDialogRoute<T> extends RawDialogRoute<T> {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+@@ -1547,6 +1557,20 @@ class CupertinoDialogRoute<T> extends RawDialogRoute<T> {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
    static final Tween<double> _dialogScaleTween = Tween<double>(begin: 1.3, end: 1.0);
  }
  
@@ -122,16 +152,22 @@ index 3f8cfa7496f..9d7f3a45310 100644
  ///
 diff --git a/packages/flutter/lib/src/material/scaffold.dart b/packages/flutter/lib/src/material/scaffold.dart
 <<<<<<< HEAD
+<<<<<<< HEAD
 index 0233bd1da39..a1ce131c786 100644
 --- a/packages/flutter/lib/src/material/scaffold.dart
 +++ b/packages/flutter/lib/src/material/scaffold.dart
 @@ -2519,6 +2519,7 @@ class ScaffoldState extends State<Scaffold>
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 index 77fe00ecebe..f5776b27c44 100644
 --- a/packages/flutter/lib/src/material/scaffold.dart
 +++ b/packages/flutter/lib/src/material/scaffold.dart
 @@ -2516,6 +2516,7 @@ class ScaffoldState extends State<Scaffold>
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
      final LocalHistoryEntry? entry = isPersistent
          ? null
          : LocalHistoryEntry(
@@ -141,10 +177,14 @@ index 77fe00ecebe..f5776b27c44 100644
                  removeCurrentBottomSheet();
 diff --git a/packages/flutter/lib/src/widgets/routes.dart b/packages/flutter/lib/src/widgets/routes.dart
 <<<<<<< HEAD
+<<<<<<< HEAD
 index 6d42beb65c0..44c3da72895 100644
 =======
 index 424d498a00c..11d0e8a198c 100644
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+index 424d498a00c..11d0e8a198c 100644
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 --- a/packages/flutter/lib/src/widgets/routes.dart
 +++ b/packages/flutter/lib/src/widgets/routes.dart
 @@ -709,7 +709,11 @@ class LocalHistoryEntry {

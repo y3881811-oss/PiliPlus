@@ -68,10 +68,14 @@ class RcmdController extends CommonListController with RefreshImplMixin {
     page = 0;
     isEnd = false;
 <<<<<<< HEAD
+<<<<<<< HEAD
     return refreshQueryData();
 =======
     return queryData();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    return queryData();
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   }
 
   void toTopAndRefresh() {

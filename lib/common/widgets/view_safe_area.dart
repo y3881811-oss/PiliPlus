@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 class ViewSafeArea extends StatelessWidget {
 <<<<<<< HEAD
+<<<<<<< HEAD
   const ViewSafeArea({
     super.key,
     this.top = false,
@@ -9,6 +10,8 @@ class ViewSafeArea extends StatelessWidget {
     this.right = true,
     required this.child,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   const ViewSafeArea.only({
     super.key,
     this.minTop = 0,
@@ -69,22 +72,31 @@ class ViewSafeArea extends StatelessWidget {
     this.right = true,
     this.bottom = true,
     this.child,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   });
 
   final bool top;
   final bool left;
   final bool right;
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Widget child;
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final bool bottom;
   final double minTop;
   final double minLeft;
   final double minRight;
   final double minBottom;
   final Widget? child;
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 
   @override
   Widget build(BuildContext context) {
@@ -92,15 +104,21 @@ class ViewSafeArea extends StatelessWidget {
     return Padding(
       padding: .only(
 <<<<<<< HEAD
+<<<<<<< HEAD
         top: top ? padding.top : 0.0,
         left: left ? padding.left : 0.0,
         right: right ? padding.right : 0.0,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
         top: top ? padding.top + minTop : minTop,
         left: left ? padding.left + minLeft : minLeft,
         right: right ? padding.right + minRight : minRight,
         bottom: bottom ? padding.bottom + minBottom : minBottom,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ),
       child: child,
     );

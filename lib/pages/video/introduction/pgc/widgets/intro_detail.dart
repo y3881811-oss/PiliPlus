@@ -4,9 +4,13 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/models/common/stat_type.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_info_model/result.dart';
 import 'package:PiliPlus/models_new/video/video_tag/data.dart';
@@ -121,6 +125,7 @@ class _IntroDetailState extends State<PgcIntroPanel>
       color: theme.colorScheme.onSurfaceVariant,
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
     return ListView(
       controller: _controller,
       physics: const AlwaysScrollableScrollPhysics(),
@@ -213,6 +218,8 @@ class _IntroDetailState extends State<PgcIntroPanel>
           ),
         ],
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     return CustomScrollView(
       controller: _controller,
       physics: const AlwaysScrollableScrollPhysics(),
@@ -307,7 +314,10 @@ class _IntroDetailState extends State<PgcIntroPanel>
             ],
           ),
         ),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
       ],
     );
   }

@@ -2,9 +2,13 @@ import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/animated_height.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+import 'package:PiliPlus/common/widgets/animated_height.dart';
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
@@ -67,11 +71,16 @@ class SavePanel extends StatefulWidget {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 class _SavePanelState extends State<SavePanel> {
 =======
 class _SavePanelState extends State<SavePanel>
     with SingleTickerProviderStateMixin {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+class _SavePanelState extends State<SavePanel>
+    with SingleTickerProviderStateMixin {
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   final boundaryKey = GlobalKey();
 
   bool showBottom = true;
@@ -92,7 +101,10 @@ class _SavePanelState extends State<SavePanel>
   String uri = '';
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   late EdgeInsets padding;
   late ColorScheme colorScheme;
 
@@ -103,7 +115,10 @@ class _SavePanelState extends State<SavePanel>
     padding = MediaQuery.viewPaddingOf(context);
   }
 
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   @override
   void initState() {
     super.initState();
@@ -366,14 +381,19 @@ class _SavePanelState extends State<SavePanel>
     replyLevel: 0,
     upMid: widget.upMid,
 <<<<<<< HEAD
+<<<<<<< HEAD
     needDivider: divider,
 =======
     needsDivider: divider,
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+    needsDivider: divider,
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
   );
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
@@ -381,6 +401,8 @@ class _SavePanelState extends State<SavePanel>
     final maxWidth = MediaQuery.sizeOf(context).shortestSide;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
     late final coverSize = MediaQuery.textScalerOf(context).scale(65);
 
     final Widget child;
@@ -403,10 +425,14 @@ class _SavePanelState extends State<SavePanel>
             Divider(
               height: 20,
 <<<<<<< HEAD
+<<<<<<< HEAD
               color: theme.dividerColor.withValues(alpha: 0.1),
 =======
               color: colorScheme.outline.withValues(alpha: 0.1),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+              color: colorScheme.outline.withValues(alpha: 0.1),
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
               thickness: 3.5,
             ),
             ...chain.skip(1).map(_handleReply),
@@ -426,6 +452,7 @@ class _SavePanelState extends State<SavePanel>
         SingleChildScrollView(
           hitTestBehavior: .deferToChild,
 <<<<<<< HEAD
+<<<<<<< HEAD
           padding: .only(
             top: 12 + padding.top,
             bottom: 80 + padding.bottom,
@@ -434,11 +461,16 @@ class _SavePanelState extends State<SavePanel>
             width: maxWidth,
             padding: const .symmetric(horizontal: 12),
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
           padding: .only(top: 12 + padding.top, bottom: 80 + padding.bottom),
           child: Container(
             padding: const .symmetric(horizontal: 12),
             constraints: const BoxConstraints(maxWidth: 525),
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
             child: RepaintBoundary(
               key: boundaryKey,
               child: DecoratedBox(
@@ -447,15 +479,21 @@ class _SavePanelState extends State<SavePanel>
                   borderRadius: const .all(.circular(12)),
                 ),
 <<<<<<< HEAD
+<<<<<<< HEAD
                 child: AnimatedSize(
                   curve: Curves.easeInOut,
                   alignment: .topCenter,
 =======
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                 child: AnimatedHeight(
                   vsync: this,
                   expand: showBottom,
                   curve: Curves.easeInOut,
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
+=======
+>>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
                   duration: const Duration(milliseconds: 255),
                   child: Column(
                     mainAxisSize: .min,

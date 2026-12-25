@@ -64,6 +64,7 @@ class _VoteDecorationPainter extends BoxPainter {
   Paint? _cachedBackgroundPaint;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Paint _getBackgroundPaint(Rect rect, TextDirection? textDirection) {
 =======
   Paint _getBackgroundPaint() {
@@ -71,6 +72,9 @@ class _VoteDecorationPainter extends BoxPainter {
 =======
   Paint _getBackgroundPaint() {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Paint _getBackgroundPaint() {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (_cachedBackgroundPaint == null) {
       final paint = Paint()..color = _decoration.color;
       _cachedBackgroundPaint = paint;
@@ -79,6 +83,7 @@ class _VoteDecorationPainter extends BoxPainter {
     return _cachedBackgroundPaint!;
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   void _paintBox(
@@ -121,6 +126,8 @@ class _VoteDecorationPainter extends BoxPainter {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void _paintBackgroundColor(
     Canvas canvas,
     Rect rect,
@@ -165,9 +172,12 @@ class _VoteDecorationPainter extends BoxPainter {
       canvas.drawRRect(borderRadius.toRRect(rect), paint);
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   double _calculateAdjustedSide(BorderSide side) {
@@ -179,6 +189,7 @@ class _VoteDecorationPainter extends BoxPainter {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Rect _adjustedRectOnOutlinedBorder(Rect rect, TextDirection? textDirection) {
 =======
   Rect _adjustedRectOnOutlinedBorder(Rect rect) {
@@ -186,6 +197,9 @@ class _VoteDecorationPainter extends BoxPainter {
 =======
   Rect _adjustedRectOnOutlinedBorder(Rect rect) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Rect _adjustedRectOnOutlinedBorder(Rect rect) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final border = _decoration.border as Border;
 
     final EdgeInsets insets =
@@ -208,6 +222,7 @@ class _VoteDecorationPainter extends BoxPainter {
   @override
   void paint(Canvas canvas, Offset offset, ImageConfiguration configuration) {
     assert(configuration.size != null);
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final Rect rect = offset & configuration.size!;
@@ -236,11 +251,17 @@ class _VoteDecorationPainter extends BoxPainter {
     final textDirection = configuration.textDirection;
     _paintBackgroundColor(canvas, rect, configuration, offset);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final rect = offset & configuration.size!;
+    final textDirection = configuration.textDirection;
+    _paintBackgroundColor(canvas, rect, configuration, offset);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _decoration.border.paint(
       canvas,
       rect,
       shape: .rectangle,
       borderRadius: _decoration.borderRadius.resolve(textDirection),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       textDirection: configuration.textDirection,
@@ -250,6 +271,9 @@ class _VoteDecorationPainter extends BoxPainter {
 =======
       textDirection: textDirection,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      textDirection: textDirection,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 

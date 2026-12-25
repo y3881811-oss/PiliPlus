@@ -223,6 +223,7 @@ mixin BlockMixin on GetxController {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Future<void>? seekTo(Duration duration);
 =======
   Future<void>? onSeek(Duration duration);
@@ -230,6 +231,9 @@ mixin BlockMixin on GetxController {
 =======
   Future<void>? onSeek(Duration duration);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Future<void>? onSeek(Duration duration);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   void _skipToast(SegmentModel item) {
     if (autoPlay && Pref.blockToast) {
@@ -244,6 +248,7 @@ mixin BlockMixin on GetxController {
     try {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       await seekTo(Duration(milliseconds: item.segment.$2));
 =======
       await onSeek(Duration(milliseconds: item.segment.$2));
@@ -251,6 +256,9 @@ mixin BlockMixin on GetxController {
 =======
       await onSeek(Duration(milliseconds: item.segment.$2));
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      await onSeek(Duration(milliseconds: item.segment.$2));
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       if (isSkip) {
         _skipToast(item);
       } else {

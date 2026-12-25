@@ -5,6 +5,7 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/self_sized_horizontal_list.dart';
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
@@ -14,6 +15,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_index_condition/data.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_index_condition/sort.dart';
@@ -41,9 +46,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late double tagHeight;
   late ColorScheme colorScheme;
 
@@ -55,9 +63,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   void initState() {
     super.initState();
@@ -73,6 +84,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   @override
   Widget build(BuildContext context) {
     super.build(context);
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final theme = Theme.of(context);
@@ -92,6 +104,8 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return widget.indexType == null
         ? SimpleScaffold(
             appBar: AppBar(title: const Text('索引')),
@@ -102,9 +116,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 
   Widget _buildBody(LoadingState<PgcIndexConditionData> loadingState) {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return switch (loadingState) {
       Loading() => m3eLoading,
       Success(:final response) => Builder(
@@ -115,6 +132,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
           if (count == 0) return const SizedBox.shrink();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           return Padding(
             padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
@@ -123,6 +141,9 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
           return ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          return ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             child: CustomScrollView(
               controller: _ctr.scrollController,
               slivers: [
@@ -135,6 +156,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                             curve: Curves.easeInOut,
                             expand: _ctr.isExpand.value,
                             duration: const Duration(milliseconds: 200),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                             child: _buildSortsWidget(theme, count, response),
@@ -152,6 +174,8 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             child: _buildSortsWidget(count, response),
                           ),
                         )
@@ -162,9 +186,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                   minTop: Style.safeSpace,
                   minRight: Style.safeSpace,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   sliver: Obx(() => _buildList(_ctr.loadingState.value)),
                 ),
               ],
@@ -184,11 +211,14 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   Widget _buildSortWidget(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     ThemeData theme,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     int index,
     PgcIndexConditionData data,
     Object item,
@@ -217,6 +247,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
     return SearchText(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       bgColor: isCurr
           ? theme.colorScheme.secondaryContainer
           : Colors.transparent,
@@ -228,6 +259,8 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       height: 1,
       bgColor: isCurr ? colorScheme.secondaryContainer : Colors.transparent,
       textColor: isCurr
@@ -236,9 +269,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
       text: text,
       padding: const .all(6),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       onTap: (_) => _ctr
         ..indexParams[key] = value
         ..onReload(),
@@ -246,6 +282,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
   }
 
   Widget _buildSortsWidget(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     ThemeData theme,
@@ -257,15 +294,20 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     int count,
     PgcIndexConditionData data,
   ) => Column(
     mainAxisSize: .min,
     crossAxisAlignment: .start,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     children: [
       ...List.generate(
         count > 5
@@ -281,6 +323,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                     : data.filter![index - 1].values
               : data.filter![index].values;
           if (item != null && item.isNotEmpty) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             return Obx(() {
@@ -304,6 +347,8 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             return SizedBox(
               height: isFirst ? tagHeight : tagHeight + 10,
               child: Obx(() {
@@ -326,9 +371,12 @@ class _PgcIndexPageState extends State<PgcIndexPage>
               }),
             );
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           }
           return const SizedBox.shrink();
         },
@@ -346,6 +394,7 @@ class _PgcIndexPageState extends State<PgcIndexPage>
                   _ctr.isExpand.value ? '收起' : '展开',
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   style: TextStyle(color: theme.colorScheme.outline),
 =======
                   style: TextStyle(color: colorScheme.outline),
@@ -353,11 +402,15 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
                   style: TextStyle(color: colorScheme.outline),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  style: TextStyle(color: colorScheme.outline),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 ),
                 Icon(
                   _ctr.isExpand.value
                       ? Icons.keyboard_arrow_up
                       : Icons.keyboard_arrow_down,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   color: theme.colorScheme.outline,
@@ -367,6 +420,9 @@ class _PgcIndexPageState extends State<PgcIndexPage>
 =======
                   color: colorScheme.outline,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  color: colorScheme.outline,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 ),
               ],
             ),

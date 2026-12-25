@@ -40,17 +40,23 @@ abstract final class DeviceUtils {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   static const desktopMinSize = nativeapi.Size(width: 400, height: 720);
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   // Linux 的 workArea 不含顶栏、窗口间隙与标题栏，固定 400×720 的最小
   // 尺寸会把窗口顶出屏幕（Wayland 平铺合成器尤其明显）。其余平台维持原行为。
   static nativeapi.Size get desktopMinSize => Platform.isLinux
       ? const nativeapi.Size(width: 0, height: 0)
       : const nativeapi.Size(width: 400, height: 720);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

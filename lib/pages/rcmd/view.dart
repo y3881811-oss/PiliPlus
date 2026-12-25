@@ -102,6 +102,7 @@ class _RcmdPageState extends State<RcmdPage>
                           ..animateToTop()
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                           ..onRefresh(),
 =======
                           ..showRefresh(),
@@ -109,6 +110,9 @@ class _RcmdPageState extends State<RcmdPage>
 =======
                           ..showRefresh(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          ..showRefresh(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         child: Card(
                           child: Container(
                             alignment: Alignment.center,

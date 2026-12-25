@@ -1,15 +1,19 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
@@ -28,6 +32,8 @@ import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 import 'package:PiliPlus/common/widgets/dialog/report.dart';
 import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
@@ -50,9 +56,12 @@ import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
         Emote,
         MemberV2_Medal;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/reply.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/reply.dart';
@@ -64,6 +73,7 @@ import 'package:PiliPlus/pages/save_panel/view.dart';
 import 'package:PiliPlus/pages/video/controller.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/video/reply/widgets/reply_header_layout.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/reply_layout.dart';
@@ -72,6 +82,10 @@ import 'package:PiliPlus/pages/video/reply/widgets/reply_layout.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/reply_header_layout.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/reply_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/video/reply/widgets/reply_header_layout.dart';
+import 'package:PiliPlus/pages/video/reply/widgets/reply_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/video/reply/widgets/reply_threaded_indent_box.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/zan_grpc.dart';
 import 'package:PiliPlus/pages/video/reply_reply/tree.dart';
@@ -85,11 +99,14 @@ import 'package:PiliPlus/utils/duration_utils.dart';
 import 'package:PiliPlus/utils/extension/iterable_ext.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/selectable_region_ext.dart';
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
@@ -141,6 +158,7 @@ final _colorsDark = [
   Colors.deepPurple.shade900,
 ];
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 Widget _replyItemLayout({
@@ -323,12 +341,15 @@ Widget _replyUserNameRow({
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 Widget _replyTextButton({
   required String label,
   required TextStyle textStyle,
   required VoidCallback? onPressed,
   Widget? icon,
 }) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   return SizedBox(
@@ -350,6 +371,8 @@ Widget _replyTextButton({
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   return TextButton(
     style: _replyTextButtonStyle,
     onPressed: onPressed,
@@ -364,9 +387,12 @@ Widget _replyTextButton({
             ],
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 }
 
@@ -376,6 +402,7 @@ Widget _replyTranslateButton({
   required TextStyle textStyle,
   required VoidCallback onPressed,
 }) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   return SizedBox(
@@ -432,6 +459,8 @@ Widget _replySubReplyListLayout({
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   return TextButton(
     style: _replyTextButtonStyle,
     onPressed: onPressed,
@@ -443,9 +472,12 @@ Widget _replySubReplyListLayout({
         Text(label, style: textStyle.copyWith(color: color)),
       ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     ),
   );
 }
@@ -470,6 +502,7 @@ Widget _morePanelLayout({
   final colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   return Padding(
     padding: EdgeInsets.only(
       bottom: MediaQuery.viewPaddingOf(context).bottom + 20,
@@ -482,6 +515,10 @@ Widget _morePanelLayout({
   return ViewSafeArea.bottom(
     minBottom: 20,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  return ViewSafeArea.bottom(
+    minBottom: 20,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     child: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -516,6 +553,7 @@ class ReplyItemGrpc extends StatelessWidget {
     this.replyReply,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     this.needDivider = true,
 =======
     this.needsDivider = true,
@@ -523,6 +561,9 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
     this.needsDivider = true,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    this.needsDivider = true,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.onReply,
     this.onDelete,
     this.upMid,
@@ -544,6 +585,7 @@ class ReplyItemGrpc extends StatelessWidget {
   final void Function(ReplyInfo replyItem, int? rpid)? replyReply;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final bool needDivider;
 =======
   final bool needsDivider;
@@ -551,6 +593,9 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
   final bool needsDivider;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  final bool needsDivider;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final ValueChanged<ReplyInfo>? onReply;
   final void Function(ReplyInfo replyItem, int? subIndex)? onDelete;
   final Int64? upMid;
@@ -578,6 +623,7 @@ class ReplyItemGrpc extends StatelessWidget {
     isScrollControlled: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     constraints: BoxConstraints(
       maxWidth: min(640, MediaQuery.shortestSideOf(context)),
     ),
@@ -589,6 +635,8 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     constraints: const BoxConstraints(),
     builder: (context) => ModalBottomSheetLayout.width(
       child: _morePanel(
@@ -598,9 +646,12 @@ class ReplyItemGrpc extends StatelessWidget {
         isSubReply: false,
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     ),
   );
 
@@ -608,6 +659,7 @@ class ReplyItemGrpc extends StatelessWidget {
   Widget build(BuildContext context) {
     final colorScheme = ColorScheme.of(context);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return reason != null
@@ -761,6 +813,8 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     VoidCallback? onTap, onLongpress;
     final Widget header = _buildHeader(context, colorScheme);
     Widget? vote;
@@ -974,9 +1028,12 @@ class ReplyItemGrpc extends StatelessWidget {
       ),
       ctime: Text.rich(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         maxLines: 1,
         overflow: .ellipsis,
         style: TextStyle(fontSize: 11, color: colorScheme.outline),
@@ -990,6 +1047,7 @@ class ReplyItemGrpc extends StatelessWidget {
           children: replyItem.replyControl.hasLocation()
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               ? [
                   TextSpan(
                     text: ' • ${replyItem.replyControl.location}',
@@ -1001,6 +1059,8 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ? [TextSpan(text: ' • ${replyItem.replyControl.location}')]
               : null,
         ),
@@ -1019,9 +1079,12 @@ class ReplyItemGrpc extends StatelessWidget {
       nameColor: DmUtils.decimalToColor(medal.colorName.toInt()),
       backgroundColor: DmUtils.decimalToColor(medal.colorStart.toInt()),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
@@ -1057,6 +1120,7 @@ class ReplyItemGrpc extends StatelessWidget {
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildMessageWidget(
@@ -1118,6 +1182,8 @@ class ReplyItemGrpc extends StatelessWidget {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildTranslateBtn(
     BuildContext context,
     ColorScheme colorScheme,
@@ -1182,15 +1248,19 @@ class ReplyItemGrpc extends StatelessWidget {
     ReplyControl replyControl,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     bool noPad,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ) {
     final textStyle = _getActionStyle(colorScheme);
 
     Widget? dialogBtn;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     if (replyLevel == 2 && needDivider && replyItem.id != replyItem.dialog) {
@@ -1200,6 +1270,9 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
     if (replyLevel == 2 && needsDivider && replyItem.id != replyItem.dialog) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    if (replyLevel == 2 && needsDivider && replyItem.id != replyItem.dialog) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       dialogBtn = _replyTextButton(
         label: '查看对话',
         textStyle: textStyle,
@@ -1221,6 +1294,7 @@ class ReplyItemGrpc extends StatelessWidget {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     return _replyActionBarLayout(
       noPad: noPad,
       leftButtons: [
@@ -1234,6 +1308,11 @@ class ReplyItemGrpc extends StatelessWidget {
       spacing: 2,
       children: [
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    return Row(
+      spacing: 2,
+      children: [
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         if (onReply != null)
           _replyTextButton(
             label: '回复',
@@ -1266,6 +1345,7 @@ class ReplyItemGrpc extends StatelessWidget {
         ?dialogBtn,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       ],
       rightButton: ZanButtonGrpc(replyItem: replyItem),
 =======
@@ -1278,6 +1358,11 @@ class ReplyItemGrpc extends StatelessWidget {
         ZanButtonGrpc(replyItem: replyItem),
       ],
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        const Spacer(),
+        ZanButtonGrpc(replyItem: replyItem),
+      ],
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
@@ -1289,6 +1374,7 @@ class ReplyItemGrpc extends StatelessWidget {
     final extraRow = replies.length < replyItem.count.toInt();
     final length = replies.length + (extraRow ? 1 : 0);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return _replySubReplyListLayout(
@@ -1308,6 +1394,8 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Material(
       animationDuration: Duration.zero,
       color: colorScheme.onInverseSurface,
@@ -1328,9 +1416,12 @@ class ReplyItemGrpc extends StatelessWidget {
         ],
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
@@ -1349,6 +1440,7 @@ class ReplyItemGrpc extends StatelessWidget {
       isScrollControlled: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -1360,6 +1452,8 @@ class ReplyItemGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       constraints: const BoxConstraints(),
       builder: (context) => ModalBottomSheetLayout.width(
         child: _morePanel(
@@ -1369,9 +1463,12 @@ class ReplyItemGrpc extends StatelessWidget {
           isSubReply: true,
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
 
@@ -1519,6 +1616,7 @@ class ReplyItemGrpc extends StatelessWidget {
               height: 19,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               memCacheHeight: 19.cacheSize(context),
               color: colorScheme.primary,
               imageUrl: ImageUtils.thumbnailUrl(url.prefixIcon),
@@ -1533,6 +1631,11 @@ class ReplyItemGrpc extends StatelessWidget {
               color: colorScheme.primary,
               imageUrl: ImageUtils.thumbnailUrl(url.prefixIcon),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              isCacheWidth: false,
+              color: colorScheme.primary,
+              imageUrl: ImageUtils.thumbnailUrl(url.prefixIcon),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ),
         TextSpan(

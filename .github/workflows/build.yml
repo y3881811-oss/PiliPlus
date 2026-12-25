@@ -66,6 +66,7 @@ jobs:
                   distribution: "zulu"
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   java-version: "17"
 =======
                   java-version: "21"
@@ -73,6 +74,9 @@ jobs:
 =======
                   java-version: "21"
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  java-version: "21"
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   cache: "gradle"
                   cache-dependency-path: |
                       android/*.gradle*

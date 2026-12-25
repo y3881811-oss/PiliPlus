@@ -18,6 +18,7 @@
 import 'dart:math' as math;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_height_widget.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/rendering/sliver_persistent_header.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/sliver_persistent_header.dart';
@@ -221,6 +222,8 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.automaticallyImplyActions = true,
     required this.flexibleSpace,
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/custom_offset.dart';
 import 'package:flutter/foundation.dart' show clampDouble;
 import 'package:flutter/rendering.dart'
@@ -249,7 +252,10 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.actions,
     this.automaticallyImplyActions = true,
     this.flexibleSpace,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.bottom,
     this.elevation,
     this.scrolledUnderElevation,
@@ -266,9 +272,13 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.titleSpacing,
     this.shape,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     this.toolbarHeight = kToolbarHeight,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    this.toolbarHeight = kToolbarHeight,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.leadingWidth,
     this.toolbarTextStyle,
     this.titleTextStyle,
@@ -277,6 +287,7 @@ class DynamicSliverAppBar extends StatelessWidget {
     this.useDefaultSemanticsOrder = true,
     this.clipBehavior,
     this.actionsPadding,
+<<<<<<< HEAD
 <<<<<<< HEAD
     this.onPerformLayout,
   });
@@ -341,6 +352,8 @@ class DynamicSliverAppBar extends StatelessWidget {
 
   final EdgeInsetsGeometry? actionsPadding;
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.layoutCallback,
     double? maxExtent,
   }) : _variant = SliverAppVariant.small,
@@ -416,7 +429,10 @@ class DynamicSliverAppBar extends StatelessWidget {
   final EdgeInsetsGeometry? actionsPadding;
   final double maxExtent;
   final SliverAppVariant _variant;
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Widget build(BuildContext context) {
@@ -425,6 +441,7 @@ class DynamicSliverAppBar extends StatelessWidget {
         ? MediaQuery.viewPaddingOf(context).top
         : 0.0;
     final double effectiveCollapsedHeight =
+<<<<<<< HEAD
 <<<<<<< HEAD
         topPadding + kToolbarHeight + bottomHeight + 1;
 
@@ -437,13 +454,18 @@ class DynamicSliverAppBar extends StatelessWidget {
           : (size) => onPerformLayout!(size, topPadding),
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         topPadding + toolbarHeight + bottomHeight;
 
     return _SliverPinnedHeader(
       layoutCallback: layoutCallback == null
           ? null
           : (height) => layoutCallback!(height, topPadding),
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       delegate: _SliverAppBarDelegate(
         leading: leading,
         automaticallyImplyLeading: automaticallyImplyLeading,
@@ -469,10 +491,14 @@ class DynamicSliverAppBar extends StatelessWidget {
         topPadding: topPadding,
         shape: shape,
 <<<<<<< HEAD
+<<<<<<< HEAD
         toolbarHeight: kToolbarHeight,
 =======
         toolbarHeight: toolbarHeight,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        toolbarHeight: toolbarHeight,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         leadingWidth: leadingWidth,
         toolbarTextStyle: toolbarTextStyle,
         titleTextStyle: titleTextStyle,
@@ -481,7 +507,10 @@ class DynamicSliverAppBar extends StatelessWidget {
         useDefaultSemanticsOrder: useDefaultSemanticsOrder,
         clipBehavior: clipBehavior,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         variant: _variant,
         actionsPadding: actionsPadding,
         maxExtent: maxExtent,
@@ -604,7 +633,10 @@ class _SliverAppBarDelegate extends SliverAppBarDelegate {
         systemOverlayStyle: systemOverlayStyle,
         forceMaterialTransparency: forceMaterialTransparency,
         useDefaultSemanticsOrder: useDefaultSemanticsOrder,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         actionsPadding: actionsPadding,
       ),
     );
@@ -642,6 +674,7 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final FlexibleSpaceBarSettings settings = context
         .dependOnInheritedWidgetOfExactType<FlexibleSpaceBarSettings>()!;
 
@@ -649,22 +682,30 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
     final double opacity;
     final double topPadding;
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final settings = context
         .dependOnInheritedWidgetOfExactType<FlexibleSpaceBarSettings>()!;
 
     final double opacity;
     final double topPadding;
 
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (settings.maxExtent == .infinity) {
       opacity = 1.0;
       topPadding = 0.0;
     } else {
 <<<<<<< HEAD
+<<<<<<< HEAD
       height = settings.maxExtent;
 
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       final double deltaExtent = settings.maxExtent - settings.minExtent;
 
       // 0.0 -> Expanded
@@ -691,6 +732,7 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     return ClipRect(
       child: CustomHeightWidget(
         height: height,
@@ -703,6 +745,8 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
           child: background,
         ),
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return CustomOffset(
       offset: Offset(0.0, topPadding),
       child: FlexibleSpaceHeaderOpacity(
@@ -711,11 +755,15 @@ class DynamicFlexibleSpaceBar extends StatelessWidget {
         alwaysIncludeSemantics: true,
         opacity: opacity,
         child: background,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }
 }
+<<<<<<< HEAD
 <<<<<<< HEAD
 
 /// [_FlexibleSpaceHeaderOpacity]
@@ -781,3 +829,5 @@ class _RenderFlexibleSpaceHeaderOpacity extends RenderOpacity {
 }
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062

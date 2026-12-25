@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 =======
 // ignore_for_file: library_private_types_in_public_api
@@ -11,6 +12,11 @@ import 'dart:async' show FutureOr;
 
 import 'dart:async' show FutureOr;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+// ignore_for_file: library_private_types_in_public_api
+
+import 'dart:async' show FutureOr;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/widgets/avatars.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
@@ -20,23 +26,30 @@ import 'package:PiliPlus/http/dynamics.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/models/common/badge_type.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/models/dynamics/vote_model.dart';
 import 'package:PiliPlus/models_new/followee_votes/vote.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/vote_decoration.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/dynamics/widgets/vote_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/pages/dynamics/widgets/vote_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/dynamics/widgets/vote_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/grid.dart';
@@ -49,6 +62,7 @@ import 'package:material_ui/material_ui.dart';
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 class VotePanel extends StatefulWidget {
   final VoteInfo voteInfo;
   final FutureOr<LoadingState<VoteInfo>> Function(Set<int>, bool) onVote;
@@ -58,18 +72,24 @@ class VotePanel extends StatefulWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 typedef OnVote = FutureOr<LoadingState<VoteInfo>> Function(Set<int>, bool);
 
 class _VotePanel extends StatefulWidget {
   const _VotePanel({
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.voteInfo,
     required this.onVote,
   });
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   @override
@@ -80,6 +100,8 @@ class _VotePanelState extends State<VotePanel> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final VoteInfo voteInfo;
   final OnVote onVote;
 
@@ -89,9 +111,12 @@ class _VotePanelState extends State<VotePanel> {
 
 class _VotePanelState extends State<_VotePanel> {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late bool anonymous = false;
 
   late VoteInfo _voteInfo;
@@ -108,9 +133,12 @@ class _VotePanelState extends State<_VotePanel> {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ColorScheme colorScheme;
 
   @override
@@ -120,9 +148,12 @@ class _VotePanelState extends State<_VotePanel> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   void initState() {
     super.initState();
@@ -139,6 +170,7 @@ class _VotePanelState extends State<_VotePanel> {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final theme = Theme.of(context);
@@ -235,6 +267,8 @@ class _VotePanelState extends State<_VotePanel> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final title = Row(
       children: [
         if (_voteInfo.face != null && _voteInfo.uid != null)
@@ -266,9 +300,12 @@ class _VotePanelState extends State<_VotePanel> {
                   behavior: .opaque,
                   onTap: () => showDialog(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     context: context,
                     builder: (context) {
                       final colorScheme = ColorScheme.of(context);
@@ -276,6 +313,7 @@ class _VotePanelState extends State<_VotePanel> {
                         clipBehavior: .hardEdge,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                         title: const Text('关注的人的投票'),
                         contentPadding: const .only(bottom: 12),
                         titlePadding: const .fromLTRB(20, 20, 20, 10),
@@ -289,6 +327,11 @@ class _VotePanelState extends State<_VotePanel> {
                         titlePadding: const .fromLTRB(20, 20, 20, 10),
                         title: const Text('关注的人的投票'),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                        contentPadding: const .only(bottom: 12),
+                        titlePadding: const .fromLTRB(20, 20, 20, 10),
+                        title: const Text('关注的人的投票'),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         children: list
                             .map(
                               (e) => ListTile(
@@ -333,6 +376,7 @@ class _VotePanelState extends State<_VotePanel> {
                             .toList(),
                       );
                     },
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   );
@@ -416,6 +460,8 @@ class _VotePanelState extends State<_VotePanel> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                   child: Row(
                     mainAxisSize: .min,
@@ -554,9 +600,12 @@ class _VotePanelState extends State<_VotePanel> {
       ),
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   Widget get _checkBoxes => Row(
@@ -606,6 +655,7 @@ class _VotePanelState extends State<_VotePanel> {
                 Stack(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   clipBehavior: Clip.none,
                   children: [
                     AspectRatio(
@@ -620,6 +670,8 @@ class _VotePanelState extends State<_VotePanel> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   clipBehavior: .none,
                   children: [
                     AspectRatio(
@@ -628,9 +680,12 @@ class _VotePanelState extends State<_VotePanel> {
                         src: opt.imgUrl,
                         borderRadius: const .vertical(top: .circular(6)),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       ),
                     ),
                     if (_enabled || selected)
@@ -643,6 +698,7 @@ class _VotePanelState extends State<_VotePanel> {
                           decoration: BoxDecoration(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                             shape: BoxShape.circle,
 =======
                             shape: .circle,
@@ -650,6 +706,9 @@ class _VotePanelState extends State<_VotePanel> {
 =======
                             shape: .circle,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                            shape: .circle,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             color: selected
                                 ? colorScheme.primaryContainer
                                 : null,
@@ -684,6 +743,7 @@ class _VotePanelState extends State<_VotePanel> {
                         bottom: 8,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                         type: PBadgeType.primary,
                         padding: const EdgeInsets.symmetric(
 =======
@@ -694,6 +754,10 @@ class _VotePanelState extends State<_VotePanel> {
                         type: .primary,
                         padding: const .symmetric(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                        type: .primary,
+                        padding: const .symmetric(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                           horizontal: 3,
                           vertical: 1,
                         ),
@@ -706,6 +770,7 @@ class _VotePanelState extends State<_VotePanel> {
                 Padding(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   padding: const EdgeInsets.symmetric(horizontal: 5),
                   child: Text(
                     opt.optDesc!,
@@ -714,15 +779,20 @@ class _VotePanelState extends State<_VotePanel> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   padding: const .symmetric(horizontal: 5),
                   child: Text(
                     opt.optDesc!,
                     maxLines: 2,
                     overflow: .ellipsis,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     style: const TextStyle(fontSize: 13),
                   ),
                 ),
@@ -741,6 +811,7 @@ class _VotePanelState extends State<_VotePanel> {
         final selected = groupValue.contains(opt.optIdx);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         return PercentageChip(
 =======
         return _PercentageChip(
@@ -748,6 +819,9 @@ class _VotePanelState extends State<_VotePanel> {
 =======
         return _PercentageChip(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        return _PercentageChip(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           label: opt.optDesc!,
           percentage: _showPercentage ? _percentage[index] : null,
           selected: selected,
@@ -787,6 +861,7 @@ class _VotePanelState extends State<_VotePanel> {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 class PercentageChip extends StatelessWidget {
 =======
 class _PercentageChip extends StatelessWidget {
@@ -794,11 +869,15 @@ class _PercentageChip extends StatelessWidget {
 =======
 class _PercentageChip extends StatelessWidget {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+class _PercentageChip extends StatelessWidget {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final String label;
   final double? percentage;
   final bool selected;
   final VoidCallback? onSelected;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   const PercentageChip({
@@ -809,6 +888,9 @@ class _PercentageChip extends StatelessWidget {
 =======
   const _PercentageChip({
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  const _PercentageChip({
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.label,
     required this.selected,
     required this.onSelected,
@@ -884,6 +966,7 @@ Future<void> showVoteDialog(
         builder: (context) => Dialog(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           constraints: const BoxConstraints(minWidth: 280, maxWidth: 625),
           child: Padding(
             padding: const .all(24),
@@ -891,14 +974,19 @@ Future<void> showVoteDialog(
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           constraints: const BoxConstraints(),
           child: Padding(
             padding: const .all(24),
             child: _VotePanel(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               voteInfo: response,
               onVote: (votes, anonymous) => DynamicsHttp.doVote(
                 voteId: voteId,

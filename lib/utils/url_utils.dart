@@ -15,6 +15,7 @@ abstract final class UrlUtils {
       final response = await Request.dio.head(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         url.endsWith('/') ? url : '$url/',
 =======
         url,
@@ -22,6 +23,9 @@ abstract final class UrlUtils {
 =======
         url,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        url,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         options: Options(
           followRedirects: false,
           validateStatus: (status) => 200 <= status! && status < 400,

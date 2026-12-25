@@ -4,12 +4,16 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/member/contribute_type.dart';
 import 'package:PiliPlus/models_new/space/space_season_series/season.dart'
@@ -59,6 +63,7 @@ class _SeasonSeriesPageState extends State<SeasonSeriesPage>
       slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         SliverPadding(
           padding: EdgeInsets.only(
             bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -69,6 +74,9 @@ class _SeasonSeriesPageState extends State<SeasonSeriesPage>
 =======
         ViewSliverSafeArea.bottom(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        ViewSliverSafeArea.bottom(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           sliver: Obx(
             () => _buildBody(_controller.loadingState.value),
           ),
@@ -101,6 +109,7 @@ class _SeasonSeriesPageState extends State<SeasonSeriesPage>
                           appBar: AppBar(title: Text(item.meta!.name!)),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                           body: ViewSafeArea(
 =======
                           body: ViewSafeArea.horizontal(
@@ -108,6 +117,9 @@ class _SeasonSeriesPageState extends State<SeasonSeriesPage>
 =======
                           body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             child: MemberVideo(
                               type: isSeason
                                   ? ContributeType.season

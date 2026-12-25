@@ -31,12 +31,16 @@ import 'package:PiliPlus/plugin/pl_player/utils/danmaku_options.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/plugin/pl_player/widgets/screenshot_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/plugin/pl_player/widgets/screenshot_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/plugin/pl_player/widgets/screenshot_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/services/service_locator.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/android/android_helper.dart';
@@ -51,12 +55,16 @@ import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/feed_back.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/ios/pip_helper.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -295,12 +303,16 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
     isDesktopPip = false;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     isFullScreen.value = false;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
     isFullScreen.value = false;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    isFullScreen.value = false;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (showWindowTitleBar) window.titleBarStyle = .normal;
     window
       ..minimumSize = DeviceUtils.desktopMinSize
@@ -318,12 +330,16 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
     isDesktopPip = true;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     isFullScreen.value = true;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
     isFullScreen.value = true;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    isFullScreen.value = true;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
     _lastWindowBounds = window.bounds;
 
@@ -441,6 +457,11 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
 
   // 弹幕相关配置
   late final enableTapDm = PlatformUtils.isMobile && Pref.enableTapDm;
+<<<<<<< HEAD
+=======
+  late final enableTwoFingerDoubleTapDm =
+      PlatformUtils.isMobile && Pref.enableTwoFingerDoubleTapDm;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late RuleFilter filters = Pref.danmakuFilterRule;
   // 关联弹幕控制器
   DanmakuController<DanmakuExtra>? danmakuController;
@@ -1401,6 +1422,22 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
       videoPlayerController!.state.completed ||
       durationInMilliseconds - positionInMilliseconds <= 50;
 
+<<<<<<< HEAD
+=======
+  void toggleDanmaku() {
+    final newVal = !enableShowDanmakuAdaptive.value;
+    enableShowDanmakuAdaptive.value = newVal;
+    if (!tempPlayerConf) {
+      setting.put(
+        isLive
+            ? SettingBoxKey.enableShowLiveDanmaku
+            : SettingBoxKey.enableShowDanmaku,
+        newVal,
+      );
+    }
+  }
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   // 双击播放、暂停
   Future<void> onDoubleTapCenter() async {
     if (!isLive && isCompleted) {
@@ -1492,6 +1529,7 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
   late final FullScreenMode mode = Pref.fullScreenMode;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late final horizontalScreen = Pref.horizontalScreen;
 =======
   late final horizontalScreen = GlobalData().horizontalScreen;
@@ -1499,6 +1537,9 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
 =======
   late final horizontalScreen = GlobalData().horizontalScreen;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  late final horizontalScreen = GlobalData().horizontalScreen;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late final removeSafeArea = Pref.removeSafeArea;
 
   Future<void>? changeOrientation({
@@ -1857,6 +1898,7 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
               onTap: save,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               child: Align(
                 alignment: Alignment.centerRight,
                 child: Padding(
@@ -1889,6 +1931,11 @@ class PlPlayerController with BlockConfigMixin, AudioNormalizationMixin {
                 color: ColorScheme.of(context).onInverseSurface,
                 child: RawImage(image: image),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              child: ScreenshotLayout(
+                color: ColorScheme.of(context).onInverseSurface,
+                child: RawImage(image: image),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
           );

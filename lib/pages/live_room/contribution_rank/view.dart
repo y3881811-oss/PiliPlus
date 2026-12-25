@@ -138,6 +138,7 @@ class _ContributionRankTypeState extends State<_ContributionRankType>
           slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
@@ -145,6 +146,9 @@ class _ContributionRankTypeState extends State<_ContributionRankType>
 =======
             ViewSliverSafeArea.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(showScore, _controller.loadingState.value),
               ),

@@ -1,17 +1,21 @@
 import 'dart:io' show Platform;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math' as math;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/draggable_sheet/dyn.dart';
 import 'package:PiliPlus/common/widgets/marquee.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -20,12 +24,17 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/live_room/controller.dart';
 import 'package:PiliPlus/pages/setting/models/play_settings.dart'
     show showPlayerVolumeDialog;
 import 'package:PiliPlus/pages/video/widgets/header_control.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
@@ -34,6 +43,10 @@ import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
 import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
+import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/widgets/common_btn.dart';
 import 'package:PiliPlus/services/shutdown_timer_service.dart'
@@ -51,6 +64,7 @@ import 'package:material_design_icons_flutter/material_design_icons_flutter.dart
 import 'package:material_ui/material_ui.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:media_kit/media_kit.dart' show NativePlayer;
 
@@ -61,6 +75,11 @@ import 'package:media_kit/media_kit.dart' show NativePlayer;
 
 const _kBtnHeight = 30.0;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:media_kit/media_kit.dart' show NativePlayer;
+
+const _kBtnHeight = 30.0;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 class LiveHeaderControl extends StatefulWidget {
   const LiveHeaderControl({
@@ -69,6 +88,7 @@ class LiveHeaderControl extends StatefulWidget {
     required this.upName,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.plPlayerController,
     required this.onSendDanmaku,
     required this.onPlayAudio,
@@ -78,6 +98,8 @@ class LiveHeaderControl extends StatefulWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.isPortrait,
     required this.onPlayAudio,
     required this.onlineWidget,
@@ -86,13 +108,17 @@ class LiveHeaderControl extends StatefulWidget {
     required this.toolbarAnimCtr,
     required this.plPlayerController,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   });
 
   final String? title;
   final String? upName;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   final PlPlayerController plPlayerController;
@@ -104,6 +130,8 @@ class LiveHeaderControl extends StatefulWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool isPortrait;
   final Widget onlineWidget;
   final VoidCallback onPlayAudio;
@@ -112,15 +140,19 @@ class LiveHeaderControl extends StatefulWidget {
   final AnimationController toolbarAnimCtr;
   final PlPlayerController plPlayerController;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   State<LiveHeaderControl> createState() => _LiveHeaderControlState();
 }
 
 class _LiveHeaderControlState extends State<LiveHeaderControl>
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     with TimeBatteryMixin {
@@ -130,10 +162,14 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
     with TimeBatteryMixin, ToolbarAnimMixin {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    with TimeBatteryMixin, ToolbarAnimMixin {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   late final plPlayerController = widget.plPlayerController;
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   bool get horizontalScreen => true;
@@ -143,10 +179,14 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
   bool get horizontalScreen => plPlayerController.horizontalScreen;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  bool get horizontalScreen => plPlayerController.horizontalScreen;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   bool get isFullScreen => plPlayerController.isFullScreen.value;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   @override
@@ -154,6 +194,8 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late bool _isPortrait;
   @override
   bool get isPortrait => horizontalScreen ? widget.isPortrait : _isPortrait;
@@ -378,13 +420,17 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
     );
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Widget build(BuildContext context) {
     final isFullScreen = this.isFullScreen;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     showCurrTimeIfNeeded(isFullScreen);
@@ -615,6 +661,8 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final isFSOrPip = isFullScreen || plPlayerController.isDesktopPip;
 
     showCurrTimeIfNeeded(isFullScreen);
@@ -645,9 +693,12 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
           ],
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }
@@ -660,6 +711,7 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
       isScrollControlled: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: math.min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -669,11 +721,15 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
       constraints: const BoxConstraints(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      constraints: const BoxConstraints(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       builder: (context) {
         final maxChildSize =
             PlatformUtils.isMobile && !MediaQuery.isPortraitOf(context)
             ? 1.0
             : 0.7;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         return DynDraggableScrollableSheet(
@@ -683,6 +739,9 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
         final child = DynDraggableScrollableSheet(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        final child = DynDraggableScrollableSheet(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           minChildSize: 0,
           maxChildSize: maxChildSize,
           snap: true,
@@ -714,6 +773,7 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
                   ),
                 ),
                 Expanded(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   child: ListView(
@@ -814,6 +874,8 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   child: CustomScrollView(
                     controller: scrollController,
                     slivers: [
@@ -921,9 +983,12 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
                       ),
                     ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                 ),
               ],
@@ -932,12 +997,16 @@ class _LiveHeaderControlState extends State<LiveHeaderControl>
         );
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
         return ModalBottomSheetLayout.width(child: child);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
         return ModalBottomSheetLayout.width(child: child);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       },
     );
   }

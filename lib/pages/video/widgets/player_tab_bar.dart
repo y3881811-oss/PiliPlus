@@ -135,10 +135,14 @@ class _RenderPlayerTabBarLayout extends RenderBox
 
     final tabbar = this.tabbar;
 <<<<<<< HEAD
+<<<<<<< HEAD
     final tabbarWidth = math.min(dx, 96.0 * _tabsLength);
 =======
     final tabbarWidth = math.max(0.0, math.min(dx, 96.0 * _tabsLength));
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final tabbarWidth = math.max(0.0, math.min(dx, 96.0 * _tabsLength));
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     tabbar.layout(
       BoxConstraints.tightFor(width: tabbarWidth, height: _kTabBarHeight),
     );
@@ -177,9 +181,15 @@ class _RenderPlayerTabBarLayout extends RenderBox
     return false;
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
   @override
   bool hitTestSelf(Offset position) => true;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+
+  @override
+  bool hitTestSelf(Offset position) => true;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

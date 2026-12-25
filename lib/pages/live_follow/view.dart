@@ -6,12 +6,16 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/live/live_follow/item.dart';
 import 'package:PiliPlus/pages/live_follow/controller.dart';
@@ -34,11 +38,14 @@ class _LiveFollowPageState extends State<LiveFollowPage> {
   Widget build(BuildContext context) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return SimpleScaffold(
       appBar: AppBar(
         title: Obx(
@@ -53,6 +60,7 @@ class _LiveFollowPageState extends State<LiveFollowPage> {
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             SliverPadding(
@@ -71,6 +79,11 @@ class _LiveFollowPageState extends State<LiveFollowPage> {
               minLeft: Style.safeSpace,
               minRight: Style.safeSpace,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.all(
+              minLeft: Style.safeSpace,
+              minRight: Style.safeSpace,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],

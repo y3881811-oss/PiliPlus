@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 =======
@@ -10,6 +11,10 @@ import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/search/video_search_type.dart';
 import 'package:PiliPlus/models/search/result.dart';
@@ -101,6 +106,7 @@ class SearchVideoController
       isScrollControlled: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -110,6 +116,9 @@ class SearchVideoController
 =======
       constraints: const BoxConstraints(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      constraints: const BoxConstraints(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       builder: (context) => StatefulBuilder(
         builder: (context, setState) {
           final theme = Theme.of(context);
@@ -173,6 +182,7 @@ class SearchVideoController
             );
           }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
           return SingleChildScrollView(
@@ -307,6 +317,8 @@ class SearchVideoController
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           final child = SingleChildScrollView(
             child: ViewSafeArea.bottom(
               minTop: 20,
@@ -438,9 +450,12 @@ class SearchVideoController
           );
           return ModalBottomSheetLayout.width(child: child);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         },
       ),
     );

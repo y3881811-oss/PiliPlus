@@ -6,12 +6,16 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/msg/msg_like_detail/card.dart';
@@ -48,6 +52,7 @@ class _LikeDetailPageState extends State<LikeDetailPage> {
           slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(
                 bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -58,6 +63,9 @@ class _LikeDetailPageState extends State<LikeDetailPage> {
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(theme, _controller.loadingState.value),
               ),

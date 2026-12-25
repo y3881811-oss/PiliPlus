@@ -63,6 +63,7 @@ abstract class CommonIntroController extends GetxController
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   bool get hasEpisodes;
 
@@ -71,6 +72,10 @@ abstract class CommonIntroController extends GetxController
   bool get hasEpisodes;
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  bool get hasEpisodes;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool prevPlay();
   bool nextPlay();
 

@@ -144,6 +144,7 @@ class PageInfoItem<T extends MultiSelectData> extends StatelessWidget {
                 children: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   AspectRatio(
                     aspectRatio: Style.aspectRatio,
                     child: LayoutBuilder(
@@ -156,14 +157,19 @@ class PageInfoItem<T extends MultiSelectData> extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   NetworkImgLayer(
                     width: 160,
                     height: 100,
                     src: pageInfo.cover,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                   PBadge(
                     text: '${pageInfo.entries.length}个视频',

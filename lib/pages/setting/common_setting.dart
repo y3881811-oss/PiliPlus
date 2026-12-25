@@ -1,12 +1,16 @@
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/setting_type.dart';
 import 'package:PiliPlus/pages/setting/models/model.dart';
 import 'package:material_ui/material_ui.dart';
@@ -28,6 +32,7 @@ class CommonSetting extends StatefulWidget {
 class _CommonSettingState extends State<CommonSetting> {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
   late List<SettingsModel> settings;
 
@@ -42,12 +47,18 @@ class _CommonSettingState extends State<CommonSetting> {
 
   void _initSettings() {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  late List<SettingsModel> settings;
+
+  void _initSettings() {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     settings = widget.settingType.settings;
   }
 
   @override
   void initState() {
     super.initState();
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     _initSetting();
@@ -57,12 +68,16 @@ class _CommonSettingState extends State<CommonSetting> {
 =======
     _initSettings();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    _initSettings();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
   void didUpdateWidget(CommonSetting oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.settingType != oldWidget.settingType) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       _initSetting();
@@ -72,10 +87,14 @@ class _CommonSettingState extends State<CommonSetting> {
 =======
       _initSettings();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      _initSettings();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
   }
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   void didChangeDependencies() {
@@ -88,10 +107,13 @@ class _CommonSettingState extends State<CommonSetting> {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget build(BuildContext context) {
     final showAppBar = widget.showAppBar;
     return SimpleScaffold(
       appBar: showAppBar ? AppBar(title: Text(widget.settingType.title)) : null,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       body: ListView.builder(
@@ -106,6 +128,8 @@ class _CommonSettingState extends State<CommonSetting> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       body: CustomScrollView(
         key: ValueKey(widget.settingType),
         slivers: [
@@ -119,9 +143,12 @@ class _CommonSettingState extends State<CommonSetting> {
           ),
         ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }

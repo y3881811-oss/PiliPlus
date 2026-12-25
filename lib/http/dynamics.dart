@@ -412,6 +412,7 @@ abstract final class DynamicsHttp {
   }) async {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final csrf = Accounts.main.csrf;
     final data = {
       'vote_id': voteId,
@@ -420,6 +421,8 @@ abstract final class DynamicsHttp {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final main = Accounts.main;
     if (!main.isLogin) return const Error('账号未登录');
     final csrf = main.csrf;
@@ -428,9 +431,12 @@ abstract final class DynamicsHttp {
       'votes': votes,
       'voter_uid': main.mid,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       'status': anonymous ? 1 : 0,
       'op_bit': 0,
       'dynamic_id': dynamicId ?? 0,

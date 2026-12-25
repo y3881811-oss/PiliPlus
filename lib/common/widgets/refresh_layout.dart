@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart'
     show displacement, kIndicatorSize;
 import 'package:PiliPlus/common/widgets/slotted_layout_helper.dart';
@@ -17,6 +18,8 @@ class RefreshLayout
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 /*
  * This file is part of PiliPlus
  *
@@ -55,13 +58,17 @@ class RefreshLayout
   const RefreshLayout({
     super.key,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.indicator,
     required this.body,
   });
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   final Animation<double> scale;
@@ -70,10 +77,13 @@ class RefreshLayout
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final Widget? indicator;
   final Widget body;
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Iterable<RefreshType> get slots => RefreshType.values;
@@ -83,6 +93,9 @@ class RefreshLayout
 =======
   Iterable<_RefreshType> get slots => _RefreshType.values;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Iterable<_RefreshType> get slots => _RefreshType.values;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Widget? childForSlot(slot) => switch (slot) {
@@ -91,6 +104,7 @@ class RefreshLayout
   };
 
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   RenderRefreshLayout createRenderObject(BuildContext context) {
@@ -152,6 +166,8 @@ class RenderRefreshLayout extends RenderBox
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   _RenderRefreshLayout createRenderObject(BuildContext context) {
     return _RenderRefreshLayout();
   }
@@ -160,9 +176,12 @@ class RenderRefreshLayout extends RenderBox
 class _RenderRefreshLayout extends RenderBox
     with SlottedContainerRenderObjectMixin<_RefreshType, RenderBox> {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   RenderBox? get indicator => childForSlot(.indicator);
   RenderBox get body => childForSlot(.body)!;
 
@@ -174,6 +193,7 @@ class _RenderRefreshLayout extends RenderBox
     final body = this.body..layout(constraints);
     setOffset(body, .zero);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     _layoutIndicator();
@@ -197,6 +217,8 @@ class _RenderRefreshLayout extends RenderBox
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final indicator = this.indicator;
     if (indicator != null) {
       indicator.layout(_kIndicatorC);
@@ -349,14 +371,18 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
       _onScale,
       oldLayer: _clipRectLayer.layer,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     void doPaint(RenderBox child) {
@@ -401,6 +427,8 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (_dy > 0) {
       _clipRectLayer.layer = null;
       _onScale(context, offset);
@@ -424,7 +452,10 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
   @override
   bool get isRepaintBoundary => true;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

@@ -25,6 +25,7 @@ android {
     compileOptions {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
 =======
@@ -35,6 +36,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
 
     defaultConfig {
@@ -105,6 +110,7 @@ kotlin {
     compilerOptions {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
 =======
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
@@ -112,6 +118,9 @@ kotlin {
 =======
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
 }
 

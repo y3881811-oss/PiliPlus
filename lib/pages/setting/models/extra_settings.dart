@@ -2,11 +2,14 @@ import 'dart:io' show Platform, Directory;
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart'
     show RefreshIndicator, displacement, refreshDragExtent;
@@ -14,12 +17,16 @@ import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recogniz
     show deviceTouchSlop, touchSlopH;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart'
     show ImageGridView, ImageModel;
 import 'package:PiliPlus/http/fav.dart';
@@ -331,6 +338,7 @@ void _showDownPathDialog(BuildContext context, VoidCallback setState) {
             Get.back();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             final path = await FilePicker.getDirectoryPath(
 =======
             final uri = await FilePicker.pickDirectory(
@@ -338,10 +346,14 @@ void _showDownPathDialog(BuildContext context, VoidCallback setState) {
 =======
             final uri = await FilePicker.pickDirectory(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            final uri = await FilePicker.pickDirectory(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               initialDirectory: Directory(downloadPath).existsSync()
                   ? downloadPath
                   : null,
             );
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             if (path == null || path == downloadPath) return;
@@ -355,6 +367,11 @@ void _showDownPathDialog(BuildContext context, VoidCallback setState) {
             final path = uri.toFilePath();
             if (path == downloadPath) return;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            if (uri == null) return;
+            final path = uri.toFilePath();
+            if (path == downloadPath) return;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             downloadPath = path;
             setState();
             Get.find<DownloadService>().initDownloadList();

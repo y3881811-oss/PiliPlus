@@ -3,6 +3,7 @@ import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 =======
@@ -13,6 +14,10 @@ import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+import 'package:PiliPlus/http/loading_state.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/music/bgm_recommend_list.dart';
 import 'package:PiliPlus/pages/music/video/controller.dart';
 import 'package:PiliPlus/pages/music/widget/music_video_card_h.dart';
@@ -37,6 +42,7 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -46,6 +52,8 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ColorScheme colorScheme;
 
   @override
@@ -58,14 +66,18 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
   Widget build(BuildContext context) {
     return Material(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: refreshIndicator(
         onRefresh: _controller.onRefresh,
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             _buildAppBar(theme, padding),
@@ -86,6 +98,11 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
             ViewSliverSafeArea.all(
               minTop: 7,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            _buildAppBar(),
+            ViewSliverSafeArea.all(
+              minTop: 7,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(_controller.loadingState.value),
               ),
@@ -117,6 +134,7 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildAppBar(ThemeData theme, EdgeInsets padding) {
 =======
   Widget _buildAppBar() {
@@ -124,6 +142,9 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 =======
   Widget _buildAppBar() {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Widget _buildAppBar() {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final info = _controller.musicDetail;
     return SliverAppBar(
       pinned: true,
@@ -136,6 +157,7 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
             src: info.mvCover,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             type: ImageType.avatar,
           ),
           Column(
@@ -144,19 +166,25 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             type: .avatar,
           ),
           Column(
             mainAxisAlignment: .center,
             crossAxisAlignment: .start,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             children: [
               Text(
                 info.musicTitle!,
                 maxLines: 1,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 overflow: TextOverflow.ellipsis,
@@ -174,14 +202,19 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 overflow: .ellipsis,
                 style: const TextStyle(fontSize: 16),
               ),
               Obx(_countBuilder),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ],
           ),
         ],
@@ -190,9 +223,12 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
   }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   Widget _countBuilder() {
     final count = _controller.loadingState.value.dataOrNull?.length;
@@ -201,7 +237,10 @@ class _MusicRecommendPageState extends State<MusicRecommendPage>
         : Text('共$count条视频', style: const TextStyle(fontSize: 12));
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

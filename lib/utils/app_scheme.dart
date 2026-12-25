@@ -392,6 +392,7 @@ abstract final class PiliScheme {
                 appBar: AppBar(title: const Text('直播')),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 body: const ViewSafeArea(child: LivePage()),
 =======
                 body: const ViewSafeArea.horizontal(child: LivePage()),
@@ -399,6 +400,9 @@ abstract final class PiliScheme {
 =======
                 body: const ViewSafeArea.horizontal(child: LivePage()),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                body: const ViewSafeArea.horizontal(child: LivePage()),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             );
             return true;
@@ -408,6 +412,7 @@ abstract final class PiliScheme {
                 appBar: AppBar(title: const Text('排行榜')),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 body: const ViewSafeArea(child: RankPage()),
 =======
                 body: const ViewSafeArea.horizontal(child: RankPage()),
@@ -415,6 +420,9 @@ abstract final class PiliScheme {
 =======
                 body: const ViewSafeArea.horizontal(child: RankPage()),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                body: const ViewSafeArea.horizontal(child: RankPage()),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             );
             return true;
@@ -475,12 +483,16 @@ abstract final class PiliScheme {
   static const b23_tv = 'b23.tv';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   static const bili2233_cn = 'bili2233.cn';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
   static const bili2233_cn = 'bili2233.cn';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  static const bili2233_cn = 'bili2233.cn';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   static const bilibili = 'bilibili.com';
   static const bilibili_m = 'm.$bilibili';
   static const bilibili_t = 't.$bilibili';
@@ -508,6 +520,7 @@ abstract final class PiliScheme {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (!host.contains(bilibili) && !host.contains(b23_tv)) {
 =======
     late final redirect = host.contains(b23_tv) || host.contains(bili2233_cn);
@@ -519,11 +532,17 @@ abstract final class PiliScheme {
 
     if (!host.contains(bilibili) && !redirect) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    late final redirect = host.contains(b23_tv) || host.contains(bili2233_cn);
+
+    if (!host.contains(bilibili) && !redirect) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       launchURL();
       return false;
     }
 
     // redirect
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     if (host.contains(b23_tv)) {
@@ -533,6 +552,9 @@ abstract final class PiliScheme {
 =======
     if (redirect) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    if (redirect) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       String? redirectUrl = await UrlUtils.parseRedirectUrl(uri.toString());
       if (redirectUrl != null) {
         uri = Uri.parse(redirectUrl);

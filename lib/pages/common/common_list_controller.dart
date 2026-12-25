@@ -22,6 +22,7 @@ abstract class CommonListController<R, T> extends CommonController<R, T> {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   /// 递增的请求编号：强制刷新时，旧请求返回的结果必须被丢弃，
   /// 否则用户刷新后旧响应会覆盖新数据（表现为刷新没反应/内容回退）。
   int _queryId = 0;
@@ -49,15 +50,20 @@ abstract class CommonListController<R, T> extends CommonController<R, T> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Future<void> queryData([bool isRefresh = true]) async {
     if (isLoading || (!isRefresh && isEnd)) return;
     isLoading = true;
     final LoadingState<R> res = await customGetData();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (res case Success(:final response)) {
       if (!customHandleResponse(isRefresh, res)) {
         final dataList = getDataList(response);

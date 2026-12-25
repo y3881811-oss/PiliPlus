@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
@@ -14,6 +15,11 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
+import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/space_setting/privacy.dart';
 import 'package:PiliPlus/pages/space_setting/controller.dart';
@@ -55,6 +61,7 @@ class _SpaceSettingPageState extends State<SpaceSettingPage> {
                 builder: (context) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                   final padding = MediaQuery.viewPaddingOf(context);
                   final divider = Divider(
                     height: 1,
@@ -67,6 +74,10 @@ class _SpaceSettingPageState extends State<SpaceSettingPage> {
                   final divider = Divider(
                     height: 1,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  final divider = Divider(
+                    height: 1,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     color: theme.colorScheme.outline.withValues(alpha: 0.1),
                   );
                   final dividerL = SliverToBoxAdapter(
@@ -105,6 +116,7 @@ class _SpaceSettingPageState extends State<SpaceSettingPage> {
                       dividerL,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                       SliverToBoxAdapter(
                         child: SizedBox(height: padding.bottom + 100),
                       ),
@@ -114,6 +126,9 @@ class _SpaceSettingPageState extends State<SpaceSettingPage> {
 =======
                       const ViewSliverSafeArea.bottom(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                      const ViewSliverSafeArea.bottom(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     ],
                   );
                 },

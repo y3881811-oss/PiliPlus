@@ -101,6 +101,7 @@ class FavVideoCardH extends StatelessWidget {
             children: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               AspectRatio(
                 aspectRatio: Style.aspectRatio,
                 child: LayoutBuilder(
@@ -150,6 +151,8 @@ class FavVideoCardH extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Stack(
                 clipBehavior: Clip.none,
                 children: [
@@ -188,9 +191,12 @@ class FavVideoCardH extends StatelessWidget {
                     ),
                 ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
               const SizedBox(width: 10),
               content(context, colorScheme, isOwner),

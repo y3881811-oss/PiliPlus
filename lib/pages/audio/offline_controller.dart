@@ -75,12 +75,16 @@ class OfflineAudioController extends GetxController
     if (index == this.index) return;
     this.index = index;
     final entry = playlist![index];
+<<<<<<< HEAD
     final fileSource = FileSource(
       dir: entry.entryDirPath,
       typeTag: entry.typeTag!,
       isMp4: entry.mediaType == 1,
       hasDashAudio: entry.hasDashAudio,
     );
+=======
+    final fileSource = FileSource.fromEntry(entry);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     updateCurrItem(entry);
     onOpenMedia(fileSource.audioSource ?? fileSource.videoSource)
         .whenComplete(() => _initLocalSkipIfNeeded(entry));

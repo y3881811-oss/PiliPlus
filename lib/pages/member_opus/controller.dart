@@ -80,12 +80,16 @@ class MemberOpusController
     try {
       final outerController = Get.find<MemberController>(tag: heroTag)
 <<<<<<< HEAD
+<<<<<<< HEAD
           .scrollKey
           .currentState!
           .outerController;
 =======
           .scrollController;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          .scrollController;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       outerController.jumpTo(outerController.offset);
     } catch (_) {
       if (kDebugMode) rethrow;

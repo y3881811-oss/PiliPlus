@@ -2,24 +2,31 @@ import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/sponsor_block.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/sponsor_block.dart';
 import 'package:PiliPlus/http/sponsor_block_api.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/sponsor_block/segment_type.dart';
 import 'package:PiliPlus/models/common/sponsor_block/skip_type.dart';
 import 'package:PiliPlus/models_new/sponsor_block/user_info.dart';
 import 'package:PiliPlus/pages/setting/slide_color_picker.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/utils/accounts/account_manager/account_mgr.dart';
@@ -27,6 +34,8 @@ import 'package:PiliPlus/utils/accounts/account_manager/account_mgr.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/filtering_text.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -51,11 +60,14 @@ class SponsorBlockPage extends StatefulWidget {
 class _SponsorBlockPageState extends State<SponsorBlockPage> {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final _url = 'https://github.com/hanydd/BilibiliSponsorBlock';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final _textController = TextEditingController();
   double _blockLimit = Pref.blockLimit;
   final _blockSettings = Pref.blockSettings;
@@ -85,6 +97,7 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
   Future<void> _checkServerStatus() async {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     _serverStatus.value = (await SponsorBlock.uptimeStatus()).isSuccess;
 =======
     _serverStatus.value = null;
@@ -94,6 +107,10 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
     _serverStatus.value = null;
     _serverStatus.value = (await SponsorBlock.ready()).isSuccess;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    _serverStatus.value = null;
+    _serverStatus.value = (await SponsorBlock.ready()).isSuccess;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   Future<void> _getUserInfo() async {
@@ -168,6 +185,7 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
     title: Text('关于空降助手', style: titleStyle),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     subtitle: Text(_url, style: subTitleStyle),
     onTap: () => PageUtils.launchURL(_url),
 =======
@@ -178,6 +196,10 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
     subtitle: Text(SponsorBlockApi.bsbUrl, style: subTitleStyle),
     onTap: () => PageUtils.launchURL(SponsorBlockApi.bsbUrl),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    subtitle: Text(SponsorBlockApi.bsbUrl, style: subTitleStyle),
+    onTap: () => PageUtils.launchURL(SponsorBlockApi.bsbUrl),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 
   Widget _userIdItem(
@@ -374,20 +396,26 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
                     Get.back();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                     _blockServer = HttpString.sponsorBlockBaseUrl;
                     setting.put(SettingBoxKey.blockServer, _blockServer);
                     AccountManager.blockServer = _blockServer;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     _blockServer = SponsorBlockApi.server;
                     setting.delete(SettingBoxKey.blockServer);
                     _checkServerStatus();
                     _getUserInfo();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     (context as Element).markNeedsBuild();
                   },
                   child: const Text('重置'),
@@ -396,6 +424,7 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
                   onPressed: Get.back,
                   child: Text(
                     '取消',
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                     style: TextStyle(
@@ -407,6 +436,9 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
 =======
                     style: TextStyle(color: theme.colorScheme.outline),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                    style: TextStyle(color: theme.colorScheme.outline),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                 ),
                 TextButton(
@@ -416,11 +448,14 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
                     setting.put(SettingBoxKey.blockServer, _blockServer);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                     AccountManager.blockServer = _blockServer;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     _checkServerStatus();
                     _getUserInfo();
                     (context as Element).markNeedsBuild();
@@ -461,6 +496,7 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
         dense: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         onTap: () {
           _serverStatus.value = null;
           _checkServerStatus();
@@ -471,6 +507,9 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
 =======
         onTap: _checkServerStatus,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        onTap: _checkServerStatus,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         title: Text('服务器状态', style: titleStyle),
         trailing: Text(
           status,
@@ -598,6 +637,7 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
           dividerL,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           SliverToBoxAdapter(
             child: SizedBox(
               height: 55 + MediaQuery.viewPaddingOf(context).bottom,
@@ -609,6 +649,9 @@ class _SponsorBlockPageState extends State<SponsorBlockPage> {
 =======
           const ViewSliverSafeArea.bottom(minBottom: 55),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          const ViewSliverSafeArea.bottom(minBottom: 55),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ],
       ),
     );

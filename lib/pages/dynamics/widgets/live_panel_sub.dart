@@ -41,6 +41,7 @@ Widget livePanelSub(
           children: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             LayoutBuilder(
               builder: (context, constraints) => NetworkImgLayer(
                 width: constraints.maxWidth,
@@ -55,6 +56,11 @@ Widget livePanelSub(
               aspectRatio: Style.aspectRatio,
               child: NetworkImgLayer.adaptive(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            AspectRatio(
+              aspectRatio: Style.aspectRatio,
+              child: NetworkImgLayer.adaptive(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 src: live.cover,
                 quality: 40,
               ),

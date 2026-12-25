@@ -7,6 +7,7 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -15,6 +16,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/follow/list.dart';
 import 'package:PiliPlus/pages/follow/child/child_controller.dart';
@@ -88,6 +93,7 @@ class _FollowChildPageState extends State<FollowChildPage>
     final colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     return Padding(
       padding: EdgeInsets.only(left: padding.left, right: padding.right),
@@ -97,6 +103,9 @@ class _FollowChildPageState extends State<FollowChildPage>
 =======
     return ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    return ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: refreshIndicator(
         onRefresh: _followController.onRefresh,
         child: CustomScrollView(
@@ -112,6 +121,7 @@ class _FollowChildPageState extends State<FollowChildPage>
               ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             SliverPadding(
               padding: EdgeInsets.only(bottom: padding.bottom + 100),
 =======
@@ -120,6 +130,9 @@ class _FollowChildPageState extends State<FollowChildPage>
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(_followController.loadingState.value),
               ),

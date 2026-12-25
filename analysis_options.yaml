@@ -12,6 +12,7 @@ include: package:flutter_lints/flutter.yaml
 analyzer:
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   errors:
     package_names: ignore
@@ -20,6 +21,10 @@ analyzer:
   errors:
     package_names: ignore
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  errors:
+    package_names: ignore
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   exclude:
     - lib/grpc/bilibili/**
     - lib/**/*.g.dart

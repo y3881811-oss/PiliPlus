@@ -16,6 +16,7 @@
  */
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/sliver_persistent_header.dart';
@@ -143,6 +144,8 @@ class SliverPinnedHeader extends RenderObjectWidget {
   RenderSliverPinnedHeader createRenderObject(BuildContext context) {
     return RenderSliverPinnedHeader(onPerformLayout: onPerformLayout);
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 part of '../dynamic_sliver_app_bar.dart';
 
 typedef _LayoutCallback = void Function(double height);
@@ -158,12 +161,16 @@ class _SliverPinnedHeader extends SliverPersistentHeaderRenderObjectWidget {
   @override
   _RenderSliverPinnedHeader createRenderObject(BuildContext context) {
     return _RenderSliverPinnedHeader(layoutCallback: layoutCallback);
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
   void updateRenderObject(
     BuildContext context,
+<<<<<<< HEAD
 <<<<<<< HEAD
     RenderSliverPinnedHeader renderObject,
   ) {
@@ -203,6 +210,8 @@ class RenderSliverPinnedHeader extends RenderSliverPersistentHeader {
       parentUsesSize: true,
     );
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _RenderSliverPinnedHeader renderObject,
   ) {
     renderObject.layoutCallback = layoutCallback;
@@ -253,7 +262,10 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
     if (lastChildSize?.height != _childSize!.height) {
       layoutCallback?.call(_childSize!.height);
     }
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
@@ -261,6 +273,7 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
     final constraints = this.constraints;
     final bool overlapsContent = constraints.overlap > 0.0;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
     if (_maxExtent == null) {
       updateChildIfNeeded(
@@ -299,6 +312,8 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
     final childExtent = child!.size.height;
     final maxExtent = _maxExtent!.maxExtent;
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (_childSize == null) {
       updateChildIfNeeded(
         constraints.scrollOffset,
@@ -326,12 +341,16 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
       }
     }
     final childExtent = child!.size.height;
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final double effectiveRemainingPaintExtent = math.max(
       0,
       constraints.remainingPaintExtent - constraints.overlap,
     );
     final double layoutExtent = clampDouble(
+<<<<<<< HEAD
 <<<<<<< HEAD
       maxExtent - constraints.scrollOffset,
       0.0,
@@ -344,6 +363,8 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
       layoutExtent: layoutExtent,
       maxPaintExtent: maxExtent,
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       childExtent - constraints.scrollOffset,
       0.0,
       effectiveRemainingPaintExtent,
@@ -362,7 +383,10 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
       paintExtent: paintExtent,
       layoutExtent: layoutExtent,
       maxPaintExtent: childExtent,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       maxScrollObstructionExtent: minExtent,
       cacheExtent: layoutExtent > 0.0
           ? -constraints.cacheOrigin + layoutExtent
@@ -372,12 +396,15 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   @override
   void paint(PaintingContext context, Offset offset) {
     if (child != null && geometry!.visible) {
       context.paintChild(child!, offset);
     }
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void _onPaint(PaintingContext context, Offset offset) {
     context.paintChild(child!, offset);
   }
@@ -391,11 +418,15 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
       _onPaint,
       oldLayer: layer as ClipRectLayer?,
     );
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
   double childMainAxisPosition(RenderBox child) => 0.0;
+<<<<<<< HEAD
 <<<<<<< HEAD
 
   @override
@@ -423,4 +454,6 @@ class _RenderSliverPinnedHeader extends RenderSliverPersistentHeader
   }
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

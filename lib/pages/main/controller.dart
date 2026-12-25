@@ -38,6 +38,7 @@ class MainController extends GetxController
   late final barHideType = Pref.barHideType;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   bool useBottomNav = true;
 =======
   bool isPortrait = true;
@@ -47,6 +48,10 @@ class MainController extends GetxController
   bool isPortrait = true;
   bool get useBottomNav => !useSideBar && isPortrait;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  bool isPortrait = true;
+  bool get useBottomNav => !useSideBar && isPortrait;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late dynamic controller;
   final RxInt selectedIndex = 0.obs;
 
@@ -291,6 +296,7 @@ class MainController extends GetxController
         const Material(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           child: ViewSafeArea(
 =======
           child: ViewSafeArea.horizontal(
@@ -298,6 +304,9 @@ class MainController extends GetxController
 =======
           child: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          child: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             top: true,
             child: MinePage(showBackBtn: true),
           ),

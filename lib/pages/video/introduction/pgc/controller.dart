@@ -54,6 +54,7 @@ class PgcIntroController extends CommonIntroController {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   @override
   bool get hasEpisodes => episodes.length > 1;
@@ -64,6 +65,11 @@ class PgcIntroController extends CommonIntroController {
   bool get hasEpisodes => episodes.length > 1;
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  @override
+  bool get hasEpisodes => episodes.length > 1;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ScrollController? seasonController;
 
   @override

@@ -1,14 +1,33 @@
+<<<<<<< HEAD
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/http/init.dart';
 import 'package:PiliPlus/models/common/account_type.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/accounts/grpc_headers.dart';
 import 'package:PiliPlus/utils/id_utils.dart';
+=======
+// ignore_for_file: non_constant_identifier_names
+
+import 'package:PiliPlus/common/constants.dart';
+import 'package:PiliPlus/http/init.dart';
+import 'package:PiliPlus/http/loading_state.dart';
+import 'package:PiliPlus/http/refresh.dart';
+import 'package:PiliPlus/models/common/account_type.dart';
+import 'package:PiliPlus/services/logger.dart' show logger;
+import 'package:PiliPlus/utils/accounts.dart';
+import 'package:PiliPlus/utils/accounts/grpc_headers.dart';
+import 'package:PiliPlus/utils/id_utils.dart';
+import 'package:PiliPlus/utils/login_utils.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:cookie_jar/cookie_jar.dart';
 import 'package:dio/dio.dart' show Options;
+<<<<<<< HEAD
+=======
+import 'package:flutter/foundation.dart' show kDebugMode;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:hive_ce/hive.dart';
 
 sealed class Account {
@@ -43,6 +62,12 @@ sealed class Account {
   set buvid(String value) => throw UnimplementedError();
   String get buvid => throw UnimplementedError();
 
+<<<<<<< HEAD
+=======
+  int? get _expiresIn => null;
+  int? get expiresIn => _expiresIn;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   const Account();
 }
 
@@ -53,12 +78,23 @@ class LoginAccount extends Account {
   @override
   @HiveField(0)
   final DefaultCookieJar cookieJar;
+<<<<<<< HEAD
   @override
   @HiveField(1)
   final String? accessKey;
   @override
   @HiveField(2)
   final String? refresh;
+=======
+  String? _accessKey;
+  @override
+  @HiveField(1)
+  String? get accessKey => _accessKey;
+  String? _refresh;
+  @override
+  @HiveField(2)
+  String? get refresh => _refresh;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   @HiveField(3)
   final Set<AccountType> type;
@@ -76,6 +112,13 @@ class LoginAccount extends Account {
   }
 
   @override
+<<<<<<< HEAD
+=======
+  @HiveField(5)
+  int? _expiresIn;
+
+  @override
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool activated = false;
 
   @override
@@ -110,12 +153,20 @@ class LoginAccount extends Account {
   }
 
   @override
+<<<<<<< HEAD
   Map<String, dynamic>? toJson() => {
+=======
+  Map<String, dynamic> toJson() => {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     'cookies': cookieJar.toJson(),
     'accessKey': accessKey,
     'refresh': refresh,
     'buvid': buvid,
     'type': type.map((i) => i.index).toList(),
+<<<<<<< HEAD
+=======
+    'expires_in': ?expiresIn,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   };
 
   late final String _midStr = cookieJar
@@ -125,6 +176,7 @@ class LoginAccount extends Account {
 
   late final Box<LoginAccount> _box = Accounts.account;
 
+<<<<<<< HEAD
   LoginAccount(
     this.cookieJar,
     this.accessKey,
@@ -144,6 +196,120 @@ class LoginAccount extends Account {
     json['buvid'],
   );
 
+=======
+  LoginAccount({
+    required this.cookieJar,
+    this._accessKey,
+    this._refresh,
+    Set<AccountType>? type,
+    String? buvid,
+    this._expiresIn,
+  }) : type = type ?? {} {
+    if (buvid != null) _buvid = buvid;
+  }
+
+  factory LoginAccount.fromJson(Map json) => LoginAccount(
+    cookieJar: BiliCookieJar.fromJson(json['cookies']),
+    accessKey: json['accessKey'],
+    refresh: json['refresh'],
+    type: (json['type'] as Iterable?)
+        ?.map((i) => AccountType.values[i])
+        .toSet(),
+    buvid: json['buvid'],
+    expiresIn: json['expires_in'],
+  );
+
+  static int get _nowInSeconds => DateTime.now().millisecondsSinceEpoch ~/ 1000;
+
+  Future<void> refreshTokenIfNeeded([_]) async {
+    try {
+      var expiresIn = _expiresIn;
+      if (kDebugMode) {
+        logger.i('$mid expiresIn: $expiresIn');
+      }
+      if (expiresIn == null) {
+        final oauthInfo = await RefreshHttp.oauthInfo(this);
+        if (oauthInfo case Success(:final response)) {
+          _expiresIn = expiresIn =
+              _nowInSeconds + (response['expires_in'] as int);
+          await onChange();
+        }
+      }
+      if (expiresIn == null) return;
+
+      final expiresInDays =
+          (expiresIn - _nowInSeconds) / Duration.secondsPerDay;
+      if (kDebugMode) {
+        logger.i('$mid expiresInDays: $expiresInDays');
+      }
+      if (expiresInDays < 5) {
+        final refreshToken = await RefreshHttp.refreshToken(this);
+
+        if (refreshToken case Success(:final response)) {
+          if (response['status'] != 0) return;
+
+          final cookie_info = response['cookie_info'] as Map;
+          final cookies = cookie_info['cookies'] as List;
+          final SESSDATA =
+              cookies.firstWhere((e) => e['name'] == 'SESSDATA')['value']
+                  as String;
+
+          final confirm = await RefreshHttp.confirmRefresh(
+            this,
+            session: SESSDATA,
+          );
+          if (confirm.isSuccess) {
+            final nowInSeconds = _nowInSeconds;
+
+            final token_info = response['token_info'] as Map;
+            final accessKey = token_info['access_token'] as String;
+            final refresh = token_info['refresh_token'] as String;
+            final expires_in = token_info['expires_in'] as int;
+
+            _accessKey = accessKey;
+            _refresh = refresh;
+            _expiresIn = nowInSeconds + expires_in;
+
+            final domainCookies = (cookieJar.domainCookies['bilibili.com'] ??= {
+              '/': {},
+            })['/']!;
+
+            void onSaveCookie({required String key, required String value}) {
+              domainCookies[key] = SerializableCookie(
+                Cookie(key, value)..setBiliDomain(),
+              );
+            }
+
+            onSaveCookie(key: 'SESSDATA', value: SESSDATA);
+            for (final cookie in cookies) {
+              final value = cookie['value'];
+              switch (cookie['name']) {
+                case 'bili_jct':
+                  onSaveCookie(key: 'bili_jct', value: value);
+                case 'DedeUserID':
+                  onSaveCookie(key: 'DedeUserID', value: value);
+                case 'DedeUserID__ckMd5':
+                  onSaveCookie(key: 'DedeUserID__ckMd5', value: value);
+                case 'sid':
+                  onSaveCookie(key: 'sid', value: value);
+              }
+            }
+            onSaveCookie(key: 'b_nut', value: nowInSeconds.toString());
+
+            await onChange();
+
+            if (type.contains(AccountType.main)) {
+              await LoginUtils.setWebCookie(this);
+            }
+          }
+        }
+      }
+    } catch (_) {
+      if (kDebugMode) rethrow;
+    }
+  }
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   int get hashCode => mid.hashCode;
 

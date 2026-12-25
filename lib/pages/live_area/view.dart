@@ -6,6 +6,7 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -14,6 +15,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/live/live_area_list/area_item.dart';
@@ -39,6 +44,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
@@ -46,6 +52,8 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ThemeData theme;
 
   @override
@@ -57,9 +65,12 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
   @override
   Widget build(BuildContext context) {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return SimpleScaffold(
       appBar: AppBar(
         title: const Text('全部标签'),
@@ -80,6 +91,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
       ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       body: Padding(
         padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
@@ -88,10 +100,14 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
       body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             if (_controller.isLogin)
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
               Obx(() => _buildFavWidget(theme, _controller.favState.value)),
@@ -105,14 +121,19 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Obx(() => _buildFavWidget(_controller.favState.value)),
             Expanded(
               child: Obx(
                 () => _buildBody(_controller.loadingState.value),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
           ],
@@ -121,6 +142,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBody(
@@ -134,6 +156,9 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
   Widget _buildBody(LoadingState<List<AreaList>?> loadingState) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Widget _buildBody(LoadingState<List<AreaList>?> loadingState) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return switch (loadingState) {
       Loading() => const SizedBox.shrink(),
       Success(:final response) =>
@@ -155,6 +180,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
                             (e) => KeepAliveWrapper(
                               child: e.areaList.isNullOrEmpty
                                   ? const SizedBox.shrink()
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                                   : GridView.builder(
@@ -208,6 +234,8 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                   : CustomScrollView(
                                       slivers: [
                                         ViewSliverSafeArea.bottom(
@@ -262,9 +290,12 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
                                         ),
                                       ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                     ),
                             ),
                           )
@@ -283,6 +314,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildFavWidget(
     ThemeData theme,
     LoadingState<List<AreaItem>?> loadingState,
@@ -293,6 +325,9 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 =======
   Widget _buildFavWidget(LoadingState<List<AreaItem>?> loadingState) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  Widget _buildFavWidget(LoadingState<List<AreaItem>?> loadingState) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (loadingState case Success(:final response)) {
       return Padding(
         padding: const EdgeInsets.symmetric(horizontal: 12),

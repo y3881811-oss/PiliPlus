@@ -5,6 +5,10 @@ import 'package:PiliPlus/models/model_owner.dart';
 import 'package:PiliPlus/models/user/danmaku_rule_adapter.dart';
 import 'package:PiliPlus/models/user/info.dart';
 import 'package:PiliPlus/utils/accounts.dart';
+<<<<<<< HEAD
+=======
+import 'package:PiliPlus/utils/accounts/account.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/accounts/account_adapter.dart';
 import 'package:PiliPlus/utils/accounts/account_type_adapter.dart';
 import 'package:PiliPlus/utils/accounts/cookie_jar_adapter.dart';
@@ -64,6 +68,15 @@ abstract final class GStorage {
       ).then((res) => watchProgress = res),
     ]);
 
+<<<<<<< HEAD
+=======
+    for (final account in Accounts.account.values) {
+      account
+        ..cookieJar.setBuvid3()
+        ..refreshTokenIfNeeded();
+    }
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (Pref.saveReply) {
       reply = await Hive.openBox<Uint8List>(
         'reply',
@@ -91,16 +104,22 @@ abstract final class GStorage {
     Map<String, dynamic> map,
   ) {
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Future.wait([
       setting.clear().then((_) => setting.putAll(map[setting.name])),
       video.clear().then((_) => video.putAll(map[video.name])),
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final settingJson = map[setting.name];
     final videoJson = map[video.name];
     return Future.wait([
       setting.clear().whenComplete(() => setting.putAll(settingJson)),
       video.clear().whenComplete(() => video.putAll(videoJson)),
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     ]);
   }
 

@@ -1,15 +1,19 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async' show Timer;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'dart:convert' show utf8;
 import 'dart:io' show Platform;
 import 'dart:typed_data' show Uint8List;
 
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
@@ -20,14 +24,19 @@ import 'package:PiliPlus/common/widgets/player_bar.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/dialog/report.dart';
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 import 'package:PiliPlus/common/widgets/marquee.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/danmaku.dart';
 import 'package:PiliPlus/http/danmaku_block.dart';
 import 'package:PiliPlus/http/live.dart';
@@ -53,6 +62,7 @@ import 'package:PiliPlus/pages/video/introduction/ugc/widgets/action_item.dart';
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/menu_row.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/video/widgets/header_mixin.dart';
 =======
 import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
@@ -64,6 +74,11 @@ import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/header_mixin.dart';
 import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/video/widgets/header_layout.dart';
+import 'package:PiliPlus/pages/video/widgets/header_mixin.dart';
+import 'package:PiliPlus/pages/video/widgets/time_battery_mixin.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/models/data_source.dart';
 import 'package:PiliPlus/plugin/pl_player/models/play_repeat.dart';
@@ -86,6 +101,7 @@ import 'package:PiliPlus/utils/utils.dart';
 import 'package:PiliPlus/utils/video_utils.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:battery_plus/battery_plus.dart';
 import 'package:canvas_danmaku/canvas_danmaku.dart';
 import 'package:collection/collection.dart';
@@ -98,11 +114,16 @@ import 'package:collection/collection.dart';
 import 'package:canvas_danmaku/canvas_danmaku.dart';
 import 'package:collection/collection.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:canvas_danmaku/canvas_danmaku.dart';
+import 'package:collection/collection.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:hive_ce/hive.dart';
@@ -111,10 +132,13 @@ import 'package:intl/intl.dart' show DateFormat;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import 'package:material_ui/material_ui.dart' hide showBottomSheet;
 import 'package:media_kit/media_kit.dart' show NativePlayer;
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 mixin TimeBatteryMixin<T extends StatefulWidget> on State<T> {
@@ -233,6 +257,10 @@ class HeaderControl extends StatefulWidget {
 class HeaderControl extends StatefulWidget {
   const HeaderControl({
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+class HeaderControl extends StatefulWidget {
+  const HeaderControl({
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.controller,
     required this.videoDetailCtr,
     required this.heroTag,
@@ -241,11 +269,14 @@ class HeaderControl extends StatefulWidget {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final bool isPortrait;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final PlPlayerController controller;
   final VideoDetailController videoDetailCtr;
   final String heroTag;
@@ -386,6 +417,7 @@ class HeaderControl extends StatefulWidget {
 class HeaderControlState extends State<HeaderControl>
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     with HeaderMixin, TimeBatteryMixin {
   @override
   late final PlPlayerController plPlayerController = widget.controller;
@@ -413,6 +445,8 @@ class HeaderControlState extends State<HeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     with HeaderMixin, TimeBatteryMixin, ToolbarAnimMixin {
   @override
   late final plPlayerController = widget.controller;
@@ -438,15 +472,19 @@ class HeaderControlState extends State<HeaderControl>
     isPortrait = MediaQuery.isPortraitOf(context);
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
     super.initState();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     videoDetailCtr.onShowSettingSheet = showSettingSheet;
     final heroTag = widget.heroTag;
@@ -455,6 +493,10 @@ class HeaderControlState extends State<HeaderControl>
     videoDetailCtr.onShowSettingSheet = showSettingSheet;
     final heroTag = widget.heroTag;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    videoDetailCtr.onShowSettingSheet = showSettingSheet;
+    final heroTag = widget.heroTag;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (isFileSource) {
       introController = Get.find<LocalIntroController>(tag: heroTag);
     } else if (videoDetailCtr.isUgc) {
@@ -468,6 +510,7 @@ class HeaderControlState extends State<HeaderControl>
   void showSettingSheet() {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
 =======
     showBottomSheet_(
@@ -475,6 +518,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
     showBottomSheet_(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       (context, setState) {
         final theme = Theme.of(context);
 
@@ -537,6 +583,7 @@ class HeaderControlState extends State<HeaderControl>
                     Get.back();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                     shutdownTimerService.showScheduleExitDialog(
                       this.context,
                       isFullScreen: isFullScreen,
@@ -547,6 +594,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
                     shutdownTimerService.showScheduleExitDialog(this.context);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                    shutdownTimerService.showScheduleExitDialog(this.context);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   },
                   leading: const Icon(Icons.hourglass_top_outlined, size: 20),
                   title: const Text('定时关闭', style: titleStyle),
@@ -1006,6 +1056,7 @@ class HeaderControlState extends State<HeaderControl>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
 =======
     showBottomSheet_(
@@ -1013,6 +1064,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
     showBottomSheet_(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       (context, setState) {
         final theme = Theme.of(context);
         return Padding(
@@ -1108,6 +1162,7 @@ class HeaderControlState extends State<HeaderControl>
     final List<AudioItem> audio = videoInfo.dash!.audio!;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
 =======
     showBottomSheet_(
@@ -1115,6 +1170,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
     showBottomSheet_(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       (context, setState) {
         final theme = Theme.of(context);
         return Padding(
@@ -1170,6 +1228,7 @@ class HeaderControlState extends State<HeaderControl>
                       title: Text(item.quality),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                       subtitle: Text(
                         item.codecs!,
                         style: subTitleStyle,
@@ -1177,6 +1236,8 @@ class HeaderControlState extends State<HeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       subtitle: item.codecs == null
                           ? null
                           : Text(
@@ -1184,9 +1245,12 @@ class HeaderControlState extends State<HeaderControl>
                               style: subTitleStyle,
                             ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       trailing: isCurr
                           ? Icon(
                               Icons.done,
@@ -1220,6 +1284,7 @@ class HeaderControlState extends State<HeaderControl>
     final curCodecs = videoDetailCtr.currentDecodeFormats.codes;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
 =======
     showBottomSheet_(
@@ -1227,6 +1292,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
     showBottomSheet_(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       (context, setState) {
         final colorScheme = ColorScheme.of(context);
         return Padding(
@@ -1405,6 +1473,7 @@ class HeaderControlState extends State<HeaderControl>
   void showSetSubtitle() {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet(
       padding: () => isFullScreen ? const .only(bottom: 70) : .zero,
 =======
@@ -1415,6 +1484,10 @@ class HeaderControlState extends State<HeaderControl>
     showBottomSheet_(
       padding: isFullScreen ? 70 : 0,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_(
+      padding: isFullScreen ? 70 : 0,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       (context, setState) {
         final theme = Theme.of(context);
 
@@ -1645,6 +1718,7 @@ class HeaderControlState extends State<HeaderControl>
     if (ctr == null) return;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showBottomSheet((context, setState) {
 =======
     showBottomSheet_((context, setState) {
@@ -1652,6 +1726,9 @@ class HeaderControlState extends State<HeaderControl>
 =======
     showBottomSheet_((context, setState) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    showBottomSheet_((context, setState) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       final theme = Theme.of(context);
       return Container(
         margin: const EdgeInsets.all(12),
@@ -1792,9 +1869,12 @@ class HeaderControlState extends State<HeaderControl>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _titleBuilder() {
     final videoDetail = introController.videoDetail.value;
     final String title;
@@ -2171,9 +2251,12 @@ class HeaderControlState extends State<HeaderControl>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Widget build(BuildContext context) {
     final isFullScreen = this.isFullScreen;
@@ -2182,26 +2265,33 @@ class HeaderControlState extends State<HeaderControl>
         !isFileSource && plPlayerController.showFSActionItem && isFSOrPip;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     showCurrTimeIfNeeded(isFullScreen);
 
     Widget? title;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
     showCurrTimeIfNeeded(isFullScreen);
 
     Widget? title;
     Widget? subtitle;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (introController.videoDetail.value.title != null &&
         (isFullScreen ||
             ((!horizontalScreen || plPlayerController.isDesktopPip) &&
                 !isPortrait))) {
       title = Padding(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         key: titleKey,
@@ -2254,20 +2344,26 @@ class HeaderControlState extends State<HeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         padding: isPortrait ? .zero : const .only(right: 10),
         child: Obx(_titleBuilder),
       );
       if (introController.isShowOnlineTotal) {
         subtitle = Obx(_watchingBuilder);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       }
     }
 
     return Padding(
       padding: const .symmetric(vertical: 12),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       child: Column(
@@ -2616,6 +2712,8 @@ class HeaderControlState extends State<HeaderControl>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: HeaderLayout(
         leading: _buildLeading(),
         title: title,
@@ -2623,9 +2721,12 @@ class HeaderControlState extends State<HeaderControl>
         actions: _buildActions(isFSOrPip),
         subactions: showFSActionItem ? _buildSubactions() : null,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }

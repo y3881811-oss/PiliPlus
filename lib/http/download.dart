@@ -44,6 +44,7 @@ abstract final class DownloadHttp {
       // segments
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       entry
         ..segments = response.clipInfoList
         ..volume = response.volume;
@@ -57,6 +58,11 @@ abstract final class DownloadHttp {
       // volume
       entry.volume = response.volume;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      if (ep != null) entry.segments = response.clipInfoList;
+      // volume
+      entry.volume = response.volume;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
       if (dash != null) {
         final (
@@ -81,6 +87,7 @@ abstract final class DownloadHttp {
               targetFormat.displayDesc ??
               VideoQuality.fromCode(targetQuality).shortDesc;
 
+<<<<<<< HEAD
         final Type2File videoFile = Type2File(
           id: videoDash.id,
           baseUrl: videoUrl,
@@ -95,6 +102,9 @@ abstract final class DownloadHttp {
           dashDrmType: 0,
         );
         List<Type2File>? audioFileList;
+=======
+        Type2File? audioFile;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         final List<AudioItem>? audioList = dash.audio;
         if (audioList != null && audioList.isNotEmpty) {
           final preferAudioQa =
@@ -103,10 +113,20 @@ abstract final class DownloadHttp {
             audioList,
             preferAudioQa,
           );
+<<<<<<< HEAD
+=======
+
+          entry
+            ..preferedAudioQuality = audioDash.id
+            ..audioQuality = audioDash.id
+            ..audioQualityPithyDescription = audioDash.quality;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           final audioUrl = VideoUtils.getCdnUrl(
             audioDash.playUrls,
             isAudio: true,
           );
+<<<<<<< HEAD
           audioFileList = [
             Type2File(
               id: audioDash.id,
@@ -128,10 +148,62 @@ abstract final class DownloadHttp {
           duration: dash.duration!,
           video: [videoFile],
           audio: audioFileList,
+=======
+          audioFile = Type2File(
+            id: audioDash.id,
+            baseUrl: audioUrl,
+            bandwidth: audioDash.bandWidth ?? 0,
+            codecid: audioDash.codecid ?? 0,
+            size: 0,
+            md5: '',
+            noRexcode: false,
+            frameRate: audioDash.frameRate ?? '',
+            width: audioDash.width ?? 1,
+            height: audioDash.height ?? 1,
+            dashDrmType: 0,
+          );
+          entry.hasDashAudio = true;
+        }
+
+        final Type2File videoFile;
+        if (entry.audioOnly) {
+          if (audioFile != null) {
+            videoFile = audioFile;
+            audioFile = null;
+          } else {
+            throw DownloadStatus.noAudioFile;
+          }
+        } else {
+          videoFile = Type2File(
+            id: videoDash.id,
+            baseUrl: videoUrl,
+            bandwidth: videoDash.bandWidth ?? 0,
+            codecid: videoDash.codecid ?? 0,
+            size: 0,
+            md5: '',
+            noRexcode: false,
+            frameRate: videoDash.frameRate ?? '',
+            width: videoDash.width ?? 1,
+            height: videoDash.height ?? 1,
+            dashDrmType: 0,
+          );
+        }
+
+        return Type2(
+          duration: dash.duration!,
+          video: [videoFile],
+          audio: audioFile != null ? [audioFile] : null,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           referer: referer,
           userAgent: userAgent,
         );
       } else {
+<<<<<<< HEAD
+=======
+        if (entry.audioOnly) {
+          throw DownloadStatus.noAudioFile;
+        }
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         final first = response.durl!.first;
         final List<Type1Segment> segmentList = [
           Type1Segment(

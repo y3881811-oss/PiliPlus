@@ -7,6 +7,7 @@ mixin _LiveSizeMixin on GetxController, _LiveDataMixin {
     final isVertical = value.$2 > value.$1;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     isPortrait.value = isVertical;
 =======
     this.isVertical.value = isVertical;
@@ -14,10 +15,14 @@ mixin _LiveSizeMixin on GetxController, _LiveDataMixin {
 =======
     this.isVertical.value = isVertical;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    this.isVertical.value = isVertical;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     plPlayerController.isVertical = isVertical;
   }
 
   void _startSizeSub() {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     if (isPortrait.value) return;
@@ -27,6 +32,9 @@ mixin _LiveSizeMixin on GetxController, _LiveDataMixin {
 =======
     if (isVertical.value) return;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    if (isVertical.value) return;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _stopSizeSub();
     _sizeSub = plPlayerController.videoPlayerController?.stream.size.listen(
       _onSizeChanged,

@@ -162,6 +162,7 @@ class _FollowPageState extends State<FollowPage>
         children: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           ViewSafeArea(
 =======
           ViewSafeArea.horizontal(
@@ -169,6 +170,9 @@ class _FollowPageState extends State<FollowPage>
 =======
           ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             child: TabBar(
               isScrollable: true,
               tabAlignment: TabAlignment.start,

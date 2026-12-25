@@ -24,12 +24,16 @@ import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/font_utils.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/ios/pip_helper.dart';
 import 'package:PiliPlus/utils/json_file_handler.dart';
 import 'package:PiliPlus/utils/max_screen_size.dart';
@@ -127,6 +131,7 @@ void main() async {
     await Future.wait([
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (Pref.horizontalScreen) ?fullMode() else ?portraitUpMode(),
 =======
       if (GlobalData().horizontalScreen) ?fullMode() else ?portraitUpMode(),
@@ -134,6 +139,9 @@ void main() async {
 =======
       if (GlobalData().horizontalScreen) ?fullMode() else ?portraitUpMode(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      if (GlobalData().horizontalScreen) ?fullMode() else ?portraitUpMode(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       setupServiceLocator(),
       if (Platform.isIOS) IOSPipHelper.init(),
     ]);
@@ -232,6 +240,7 @@ void main() async {
       void show([_]) => window
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         ..focus()
         ..show();
 =======
@@ -242,6 +251,10 @@ void main() async {
         ..show()
         ..focus();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        ..show()
+        ..focus();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       switch (WidgetsBinding.instance.schedulerPhase) {
         case .idle || .postFrameCallbacks:
           WidgetsBinding.instance.scheduleFrameCallback(show);
@@ -378,6 +391,7 @@ class MyApp extends StatelessWidget {
     if (PlatformUtils.isDesktop) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       return BackDetector(
 =======
       child = BackDetector(
@@ -385,10 +399,14 @@ class MyApp extends StatelessWidget {
 =======
       child = BackDetector(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      child = BackDetector(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         onBack: _onBack,
         child: child,
       );
     }
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -397,6 +415,9 @@ class MyApp extends StatelessWidget {
 =======
     tmpPadding = null;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    tmpPadding = null;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return child;
   }
 

@@ -1,14 +1,30 @@
+<<<<<<< HEAD
+=======
+// dart format width=100
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 part of 'base_quality.dart';
 
 class AudioQuality extends BaseQuality {
   /// 音质优先级，数值越大音质越高。未知音质为 0。
   final int rank;
+<<<<<<< HEAD
 
   const AudioQuality(super.code, super.desc, {this.rank = 0});
 
   static const AudioQuality hiRes = .new(30251, 'Hi-Res无损', rank: 60);
   static const AudioQuality dolby_30255 = .new(30255, '杜比全景声', rank: 50);
   static const AudioQuality dolby_30250 = .new(30250, '杜比全景声', rank: 50);
+=======
+  final String? _shortDesc;
+  String get shortDesc => _shortDesc ?? desc;
+
+  const AudioQuality(super.code, super.desc, {this._shortDesc, this.rank = 0});
+
+  static const AudioQuality hiRes = .new(30251, 'Hi-Res无损', shortDesc: 'Hi-Res', rank: 60);
+  static const AudioQuality dolby_30255 = .new(30255, '杜比全景声', shortDesc: '杜比', rank: 50);
+  static const AudioQuality dolby_30250 = .new(30250, '杜比全景声', shortDesc: '杜比', rank: 50);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   static const AudioQuality k192 = .new(30280, '192K', rank: 40);
   static const AudioQuality k132 = .new(30232, '132K', rank: 30);
   static const AudioQuality k64 = .new(30216, '64K', rank: 20);
@@ -24,7 +40,11 @@ class AudioQuality extends BaseQuality {
 
   static final _codeMap = {for (final i in values) i.code: i};
 
+<<<<<<< HEAD
   AudioQuality.fromId(super.code) : rank = 0, super.fromId();
+=======
+  AudioQuality.fromId(super.code) : rank = 0, _shortDesc = null, super.fromId();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   factory AudioQuality.fromCode(int code) => _codeMap[code] ?? .fromId(code);
 }

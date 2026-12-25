@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:io';
 =======
@@ -10,6 +11,10 @@ import 'dart:io' show File;
 import 'dart:async' show Timer;
 import 'dart:io' show File;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'dart:async' show Timer;
+import 'dart:io' show File;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
@@ -20,11 +25,14 @@ import 'package:PiliPlus/common/widgets/progress_bar/video_progress_indicator.da
 import 'package:PiliPlus/common/widgets/select_mask.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/models/common/badge_type.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/sponsor_block/segment_type.dart';
 import 'package:PiliPlus/models/common/video/source_type.dart';
 import 'package:PiliPlus/models_new/download/bili_download_entry_info.dart';
@@ -112,6 +120,7 @@ class DetailItem extends StatelessWidget {
             builder: (context) => SimpleDialog(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               clipBehavior: Clip.hardEdge,
               contentPadding: const EdgeInsets.symmetric(vertical: 12),
 =======
@@ -122,6 +131,10 @@ class DetailItem extends StatelessWidget {
               clipBehavior: .hardEdge,
               contentPadding: const .symmetric(vertical: 12),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              clipBehavior: .hardEdge,
+              contentPadding: const .symmetric(vertical: 12),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               children: [
                 DialogOption(
                   onPressed: () {
@@ -195,11 +208,14 @@ class DetailItem extends StatelessWidget {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Material(
       type: MaterialType.transparency,
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final coverUri = File(
       path.join(entry.entryDirPath, PathUtils.coverName),
     );
@@ -236,9 +252,12 @@ class DetailItem extends StatelessWidget {
     return Material(
       type: .transparency,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: InkWell(
         onTap: () async {
           if (!canDel) {
@@ -250,11 +269,19 @@ class DetailItem extends StatelessWidget {
             return;
           }
           if (entry.isCompleted) {
+<<<<<<< HEAD
+=======
+            if (entry.audioOnly) {
+              entry.toAudioPage();
+              return;
+            }
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             await PageUtils.toVideoPage(
               aid: entry.avid,
               cid: cid!,
               cover: entry.cover,
               title: entry.showTitle,
+<<<<<<< HEAD
               isVertical: entry.pageData?.isVertical ?? false,
               extraArguments: {
                 'sourceType': SourceType.file,
@@ -266,6 +293,12 @@ class DetailItem extends StatelessWidget {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              dimension: entry.pageData?.dimension,
+              extraArguments: {
+                'sourceType': SourceType.file,
+                'entry': entry,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               },
             );
             if (context.mounted) {
@@ -295,6 +328,7 @@ class DetailItem extends StatelessWidget {
         child: Padding(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           padding: const EdgeInsets.symmetric(
             horizontal: Style.safeSpace,
             vertical: 5,
@@ -305,10 +339,14 @@ class DetailItem extends StatelessWidget {
 =======
           padding: const .symmetric(horizontal: Style.safeSpace, vertical: 5),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          padding: const .symmetric(horizontal: Style.safeSpace, vertical: 5),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: Row(
             spacing: 10,
             children: [
               Stack(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 clipBehavior: Clip.none,
@@ -365,6 +403,11 @@ class DetailItem extends StatelessWidget {
                 children: [
                   cover,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                clipBehavior: .none,
+                children: [
+                  cover,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   entry.qaBadge,
                   if (progress != null)
                     ListenableBuilder(
@@ -414,6 +457,7 @@ class DetailItem extends StatelessWidget {
                           bottom: 7.0,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                           type: PBadgeType.gray,
 =======
                           type: .gray,
@@ -421,6 +465,9 @@ class DetailItem extends StatelessWidget {
 =======
                           type: .gray,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          type: .gray,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         );
                       },
                     )
@@ -433,6 +480,7 @@ class DetailItem extends StatelessWidget {
                       bottom: 7,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                       type: PBadgeType.gray,
 =======
                       type: .gray,
@@ -440,6 +488,9 @@ class DetailItem extends StatelessWidget {
 =======
                       type: .gray,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                      type: .gray,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     ),
                   Positioned.fill(
                     child: selectMask(
@@ -451,6 +502,7 @@ class DetailItem extends StatelessWidget {
               ),
               Expanded(
                 child: Stack(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   clipBehavior: Clip.none,
@@ -467,6 +519,8 @@ class DetailItem extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   clipBehavior: .none,
                   children: [
                     Column(
@@ -478,9 +532,12 @@ class DetailItem extends StatelessWidget {
                           textAlign: .start,
                           style: const TextStyle(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             height: 1.42,
                             letterSpacing: 0.3,
                           ),
@@ -491,6 +548,7 @@ class DetailItem extends StatelessWidget {
                               : 2,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                           overflow: TextOverflow.ellipsis,
 =======
                           overflow: .ellipsis,
@@ -498,6 +556,9 @@ class DetailItem extends StatelessWidget {
 =======
                           overflow: .ellipsis,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          overflow: .ellipsis,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         ),
                         if (showTitle) ...[
                           if (entry.pageData?.part case final part?)
@@ -507,6 +568,7 @@ class DetailItem extends StatelessWidget {
                                 maxLines: 1,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                                 overflow: TextOverflow.ellipsis,
 =======
                                 overflow: .ellipsis,
@@ -514,6 +576,9 @@ class DetailItem extends StatelessWidget {
 =======
                                 overflow: .ellipsis,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                                overflow: .ellipsis,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                 style: TextStyle(
                                   fontSize: 12,
                                   color: theme.colorScheme.onSurfaceVariant,
@@ -525,6 +590,7 @@ class DetailItem extends StatelessWidget {
                               maxLines: 2,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                               overflow: TextOverflow.ellipsis,
 =======
                               overflow: .ellipsis,
@@ -532,6 +598,9 @@ class DetailItem extends StatelessWidget {
 =======
                               overflow: .ellipsis,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                              overflow: .ellipsis,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                               style: TextStyle(
                                 fontSize: 12,
                                 color: theme.colorScheme.onSurfaceVariant,
@@ -573,6 +642,7 @@ class DetailItem extends StatelessWidget {
                                       final status = curDownload.status;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                                       final color =
                                           status != DownloadStatus.pause
 =======
@@ -581,11 +651,15 @@ class DetailItem extends StatelessWidget {
 =======
                                       final color = status != .pause
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                                      final color = status != .pause
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                           ? theme.colorScheme.primary
                                           : theme.colorScheme.outline;
                                       return progressWidget(
                                         statusMsg: status.message,
                                         progressStr:
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                                             status ==
@@ -600,6 +674,10 @@ class DetailItem extends StatelessWidget {
                                             status == .downloading ||
                                                 status == .pause
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                                            status == .downloading ||
+                                                status == .pause
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                             ? '${curDownload.downloadedBytes.formatSize}/${curDownload.totalBytes.formatSize}'
                                             : '',
                                         progress: curDownload.totalBytes == 0
@@ -649,6 +727,7 @@ class DetailItem extends StatelessWidget {
       spacing: 6,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -657,15 +736,20 @@ class DetailItem extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       mainAxisSize: .min,
       crossAxisAlignment: .start,
       children: [
         Row(
           mainAxisAlignment: .spaceBetween,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           children: [
             Text(
               statusMsg,

@@ -38,18 +38,28 @@ class VideoCardV extends StatelessWidget {
       case 'av':
         var bvid = videoItem.bvid ?? IdUtils.av2bv(videoItem.aid!);
         var cid = videoItem.cid;
+<<<<<<< HEAD
         bool isVertical = false;
         Dimension? dimension;
         if (videoItem is RcmdVideoItemAppModel) {
           if (videoItem.uri case final uri?) {
             isVertical = uri.isVerticalFromUri;
           }
+=======
+        Dimension? dimension;
+        if (videoItem is RcmdVideoItemAppModel) {
+          dimension = videoItem.uri?.dimension;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         }
         if (cid == null) {
           if (await SearchHttp.ab2cWithDimension(aid: videoItem.aid, bvid: bvid)
               case final res?) {
             cid = res.cid;
+<<<<<<< HEAD
             dimension = res.dimension;
+=======
+            dimension ??= res.dimension;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           }
         }
         if (cid != null) {
@@ -59,7 +69,10 @@ class VideoCardV extends StatelessWidget {
             cid: cid,
             cover: videoItem.cover,
             title: videoItem.title,
+<<<<<<< HEAD
             isVertical: isVertical,
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             dimension: dimension,
           );
         }
@@ -100,6 +113,7 @@ class VideoCardV extends StatelessWidget {
               children: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 AspectRatio(
                   aspectRatio: Style.aspectRatio,
                   child: LayoutBuilder(
@@ -132,6 +146,8 @@ class VideoCardV extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 Stack(
                   clipBehavior: Clip.none,
                   children: [
@@ -154,9 +170,12 @@ class VideoCardV extends StatelessWidget {
                       ),
                   ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 ),
                 content(context),
               ],

@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 /*
  * This file is part of PiliPlus
  *
@@ -133,6 +134,8 @@ class _M3ELoadingIndicatorState extends State<M3ELoadingIndicator>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:material_ui/material_ui.dart';
 
 class M3ELoadingIndicator extends StatelessWidget {
@@ -145,13 +148,17 @@ class M3ELoadingIndicator extends StatelessWidget {
       color: ColorScheme.of(context).secondaryFixedDim,
       constraints: const BoxConstraints(minWidth: 60.0, minHeight: 60.0),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 class RawM3ELoadingIndicator extends LeafRenderObjectWidget {
@@ -280,6 +287,8 @@ class RenderM3ELoadingIndicator extends RenderBox {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 final List<RoundedPolygon> _indeterminatePolygons =
     List<RoundedPolygon>.unmodifiable(<RoundedPolygon>[
       MaterialShapes.cookie9Sided,
@@ -291,6 +300,9 @@ final List<RoundedPolygon> _indeterminatePolygons =
       MaterialShapes.softBurst,
     ]);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062

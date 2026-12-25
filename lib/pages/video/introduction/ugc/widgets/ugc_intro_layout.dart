@@ -102,10 +102,14 @@ class _RenderUgcIntroLayout extends RenderBox
   @override
   void performLayout() {
 <<<<<<< HEAD
+<<<<<<< HEAD
     final constraints = this.constraints as _BoxConstraints;
 =======
     final constraints = this.constraints as _UgcIntroBoxConstraints;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final constraints = this.constraints as _UgcIntroBoxConstraints;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final maxWidth = constraints.maxWidth;
     final looseC = constraints.loosen();
 
@@ -206,10 +210,14 @@ class _RenderSliverUgcIntro extends RenderSliverToBoxAdapter {
     final SliverConstraints constraints = this.constraints;
     child!.layout(
 <<<<<<< HEAD
+<<<<<<< HEAD
       _BoxConstraints(
 =======
       _UgcIntroBoxConstraints(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      _UgcIntroBoxConstraints(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         minWidth: constraints.crossAxisExtent,
         maxWidth: constraints.crossAxisExtent,
         minHeight: 0.0,
@@ -245,12 +253,17 @@ class _RenderSliverUgcIntro extends RenderSliverToBoxAdapter {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 class _BoxConstraints extends BoxConstraints {
   const _BoxConstraints({
 =======
 class _UgcIntroBoxConstraints extends BoxConstraints {
   const _UgcIntroBoxConstraints({
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+class _UgcIntroBoxConstraints extends BoxConstraints {
+  const _UgcIntroBoxConstraints({
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     super.minWidth,
     super.maxWidth,
     super.minHeight,
@@ -260,7 +273,10 @@ class _UgcIntroBoxConstraints extends BoxConstraints {
 
   final bool isPortrait;
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   bool operator ==(Object other) {
@@ -286,5 +302,8 @@ class _UgcIntroBoxConstraints extends BoxConstraints {
   String toString() {
     return '_UgcIntroBoxConstraints(isPortrait=$isPortrait), ${super.toString()}';
   }
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

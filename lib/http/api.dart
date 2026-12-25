@@ -1047,4 +1047,16 @@ abstract final class Api {
 
   static const String liveEditPlugs =
       '${HttpString.liveBaseUrl}/xlive/web-ucenter/v1/labs/EditPlugs';
+<<<<<<< HEAD
+=======
+
+  static const String oauthInfo =
+      '${HttpString.passBaseUrl}/x/passport-login/oauth2/info';
+
+  static const String refreshToken =
+      '${HttpString.passBaseUrl}/x/passport-login/oauth2/refresh_token';
+
+  static const String confirmRefresh =
+      '${HttpString.passBaseUrl}/x/passport-login/confirm/refresh';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

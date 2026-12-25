@@ -6,6 +6,7 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -14,6 +15,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/download/bili_download_entry_info.dart';
 import 'package:PiliPlus/models_new/download/download_info.dart';
 import 'package:PiliPlus/pages/common/multi_select/base.dart';
@@ -172,11 +177,14 @@ class _DownloadPageState extends State<DownloadPage>
   Widget build(BuildContext context) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Obx(() {
       final enableMultiSelect = _controller.enableMultiSelect.value;
       return popScope(
@@ -219,6 +227,7 @@ class _DownloadPageState extends State<DownloadPage>
           ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           body: Padding(
             padding: EdgeInsets.only(left: padding.left, right: padding.right),
 =======
@@ -227,6 +236,9 @@ class _DownloadPageState extends State<DownloadPage>
 =======
           body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             child: CustomScrollView(
               slivers: [
                 Obx(() {
@@ -352,6 +364,7 @@ class _DownloadPageState extends State<DownloadPage>
                 }),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 SliverToBoxAdapter(
                   child: SizedBox(height: padding.bottom + 100),
                 ),
@@ -361,6 +374,9 @@ class _DownloadPageState extends State<DownloadPage>
 =======
                 const ViewSliverSafeArea.bottom(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                const ViewSliverSafeArea.bottom(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ],
             ),
           ),

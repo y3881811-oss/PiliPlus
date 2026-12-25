@@ -9,6 +9,7 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -17,6 +18,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/history/list.dart';
 import 'package:PiliPlus/pages/history/base_controller.dart';
@@ -72,17 +77,21 @@ class _HistoryPageState extends State<HistoryPage>
     super.build(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget child = refreshIndicator(
       onRefresh: _historyController.onRefresh,
       child: CustomScrollView(
         physics: const AlwaysScrollableScrollPhysics(),
         controller: _historyController.scrollController,
         slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
           SliverPadding(
@@ -98,6 +107,10 @@ class _HistoryPageState extends State<HistoryPage>
           ViewSliverSafeArea.bottom(
             minTop: 7,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          ViewSliverSafeArea.bottom(
+            minTop: 7,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             sliver: Obx(
               () => _buildBody(_historyController.loadingState.value),
             ),
@@ -127,6 +140,7 @@ class _HistoryPageState extends State<HistoryPage>
             ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             body: Padding(
               padding: .only(left: padding.left, right: padding.right),
 =======
@@ -135,6 +149,9 @@ class _HistoryPageState extends State<HistoryPage>
 =======
             body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               child: Obx(() {
                 final tabs = _historyController.tabs;
                 if (tabs.isEmpty) {

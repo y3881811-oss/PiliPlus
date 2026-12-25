@@ -19,6 +19,7 @@ class GlobalData {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   bool horizontalScreen = Pref.horizontalScreen;
 
@@ -27,6 +28,10 @@ class GlobalData {
   bool horizontalScreen = Pref.horizontalScreen;
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  bool horizontalScreen = Pref.horizontalScreen;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   // 私有构造函数
   GlobalData._();
 

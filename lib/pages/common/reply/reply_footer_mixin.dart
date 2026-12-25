@@ -1,18 +1,23 @@
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/bilibili/main/community/reply/v1.pb.dart'
     show FoldCard;
 import 'package:PiliPlus/pages/common/reply/fold/reply_fold_mixin.dart';
 import 'package:material_ui/material_ui.dart';
 
 mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   late EdgeInsets padding;
@@ -35,11 +40,17 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
   BaseReplyFoldMixin<R> get controller;
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  ColorScheme get colorScheme;
+  BaseReplyFoldMixin<R> get controller;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget buildFooter() {
     final fold = controller.foldCard;
     if (fold != null) return _buildFoldItem(fold);
 
     controller.onLoadMore();
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return buildEndItem();
@@ -65,6 +76,8 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return _buildFooter(controller.isEnd);
   }
 
@@ -87,9 +100,12 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
                   style: TextStyle(fontSize: 12, color: colorScheme.outline),
                 ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
           ),
@@ -99,6 +115,7 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
   }
 
   Widget buildEndItem() {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return Container(
@@ -112,6 +129,8 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return _buildFooter(true);
   }
 
@@ -127,9 +146,12 @@ mixin ReplyFooterMixin<T extends StatefulWidget, R> on State<T> {
           ),
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }

@@ -180,6 +180,7 @@ abstract final class ImageUtils {
       } else {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         final dst = await FilePicker.getDirectoryPath();
 =======
         final uri = await FilePicker.pickDirectory();
@@ -189,6 +190,10 @@ abstract final class ImageUtils {
         final uri = await FilePicker.pickDirectory();
         final dst = uri?.toFilePath();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        final uri = await FilePicker.pickDirectory();
+        final dst = uri?.toFilePath();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         if (dst == null) {
           SmartDialog.showToast('取消保存');
           return false;
@@ -211,6 +216,7 @@ abstract final class ImageUtils {
   );
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   static String safeThumbnailUrl(String? src) {
     if (src != null && _suffixRegex.hasMatch(src)) {
       return thumbnailUrl(src);
@@ -224,6 +230,11 @@ abstract final class ImageUtils {
     if (src != null && _suffixRegex.hasMatch(src)) {
       return thumbnailUrl(src, quality: quality);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  static String safeThumbnailUrl(String? src, {int quality = 1}) {
+    if (src != null && _suffixRegex.hasMatch(src)) {
+      return thumbnailUrl(src, quality: quality);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
     return src.http2https;
   }
@@ -232,6 +243,7 @@ abstract final class ImageUtils {
     r'(@(\d+[a-z]_?)*)(\..*)?$',
     caseSensitive: false,
   );
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   static String thumbnailUrl(String? src, [int maxQuality = 1]) {
@@ -247,12 +259,18 @@ abstract final class ImageUtils {
     if (src != null && quality != 100) {
       quality = math.max(quality, GlobalData().imgQuality);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  static String thumbnailUrl(String? src, {int quality = 1}) {
+    if (src != null && quality != 100) {
+      quality = math.max(quality, GlobalData().imgQuality);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       bool hasMatch = false;
       src = src.splitMapJoin(
         _thumbRegex,
         onMatch: (match) {
           hasMatch = true;
           String suffix = match.group(3) ?? '.webp';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
           return '${match.group(1)}_${maxQuality}q$suffix';
@@ -262,12 +280,16 @@ abstract final class ImageUtils {
 =======
           return '${match.group(1)}_${quality}q$suffix';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          return '${match.group(1)}_${quality}q$suffix';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         },
         onNonMatch: (String str) {
           return str;
         },
       );
       if (!hasMatch) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         src += '@${maxQuality}q.webp';
@@ -277,6 +299,9 @@ abstract final class ImageUtils {
 =======
         src += '@${quality}q.webp';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        src += '@${quality}q.webp';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       }
     }
     return src.http2https;

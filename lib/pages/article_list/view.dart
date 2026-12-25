@@ -4,20 +4,26 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_reverse.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/article/article_list/article.dart';
 import 'package:PiliPlus/models_new/article/article_list/list.dart';
 import 'package:PiliPlus/pages/article_list/controller.dart';
@@ -46,11 +52,14 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
   bool _reverse = false;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ColorScheme colorScheme;
 
   @override
@@ -59,11 +68,14 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
     colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
@@ -71,17 +83,21 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
     return Material(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       color: colorScheme.surface,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: refreshIndicator(
         onRefresh: _controller.onRefresh,
         child: CustomScrollView(
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
             Obx(() => _buildHeader(_controller.list.value)),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             SliverPadding(
@@ -96,6 +112,9 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
             ViewSliverSafeArea.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(_controller.loadingState.value),
               ),
@@ -109,6 +128,7 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
   @override
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget get gridSkeleton => SliverPadding(
     padding: EdgeInsets.only(
       top: padding.top + kToolbarHeight + 120,
@@ -117,6 +137,8 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget get gridSkeleton => SliverSafeArea(
     top: true,
     sliver: SliverPadding(
@@ -124,9 +146,12 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
       sliver: super.gridSkeleton,
     ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 
   Widget _buildBody(LoadingState<List<ArticleListItemModel>?> loadingState) {
@@ -155,6 +180,7 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
     }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     late final style = TextStyle(color: colorScheme.onSurfaceVariant);
     late final divider = TextSpan(
       text: '  |  ',
@@ -162,20 +188,26 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     late final style = TextStyle(fontSize: 13, color: colorScheme.outline);
     late final divider = TextSpan(
       text: '  |  ',
       style: TextStyle(color: colorScheme.outlineVariant),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
     return SliverAppBar.medium(
       title: Text(item.name!),
       pinned: true,
       expandedHeight: kToolbarHeight + 127,
       flexibleSpace: FlexibleSpaceBar(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         background: Container(
@@ -192,6 +224,8 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         background: ViewSafeArea.only(
           left: true,
           top: true,
@@ -205,13 +239,17 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
             children: [
               if (item.imageUrl?.isNotEmpty == true)
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 NetworkImgLayer(
                   width: 91,
                   height: 120,
                   src: item.imageUrl,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   borderRadius: const BorderRadius.all(
@@ -285,6 +323,8 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   borderRadius: const .all(.circular(6)),
                 ),
               Expanded(
@@ -358,9 +398,12 @@ class _ArticleListPageState extends State<ArticleListPage> with GridMixin {
                   ],
                 ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ],
           ),

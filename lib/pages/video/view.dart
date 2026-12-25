@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:io' show Platform;
 import 'dart:math';
 
@@ -10,6 +11,8 @@ import 'package:PiliPlus/common/widgets/flutter/pop_scope.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'dart:async';
 import 'dart:io' show Platform;
 
@@ -18,9 +21,12 @@ import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/flutter/pop_scope.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/keep_alive_wrapper.dart';
 import 'package:PiliPlus/common/widgets/route_aware_mixin.dart';
@@ -33,23 +39,30 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/common/widgets/simple_app_bar.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/sliver/video_header.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/svg/play_icon.dart';
 import 'package:PiliPlus/models/common/episode_panel_type.dart';
 import 'package:PiliPlus/models/common/pgc_episode_type.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_info_model/result.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/models_new/video/video_stein_edgeinfo/choice.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/models_new/video/video_stein_edgeinfo/choice.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/models_new/video/video_stein_edgeinfo/choice.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/video/video_tag/data.dart';
 import 'package:PiliPlus/pages/common/common_intro_controller.dart';
 import 'package:PiliPlus/pages/danmaku/view.dart';
@@ -79,11 +92,14 @@ import 'package:PiliPlus/pages/video/widgets/intro_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/player_focus.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/models/fullscreen_mode.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/video/widgets/player_menu_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/player_overlay_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/video_cover_layout.dart';
@@ -94,9 +110,12 @@ import 'package:PiliPlus/pages/video/widgets/video_layout_constraints.dart';
 import 'package:PiliPlus/pages/video/widgets/video_layout_v.dart';
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/plugin/pl_player/models/play_repeat.dart';
 import 'package:PiliPlus/plugin/pl_player/models/play_status.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
@@ -108,12 +127,16 @@ import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/android/bindings.g.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/scroll_controller_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
@@ -128,6 +151,7 @@ import 'package:PiliPlus/utils/theme_utils.dart';
 import 'package:extended_nested_scroll_view/extended_nested_scroll_view.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:flutter/foundation.dart' show kDebugMode, clampDouble;
 =======
 import 'package:flutter/foundation.dart' show kDebugMode;
@@ -135,6 +159,9 @@ import 'package:flutter/foundation.dart' show kDebugMode;
 =======
 import 'package:flutter/foundation.dart' show kDebugMode;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:flutter/foundation.dart' show kDebugMode;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
@@ -143,6 +170,7 @@ import 'package:screen_brightness_platform_interface/screen_brightness_platform_
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 const _kIconShaows = [Shadow(blurRadius: 1.5, color: Colors.black)];
 
@@ -151,6 +179,10 @@ const _kIconShaows = [Shadow(blurRadius: 1.5, color: Colors.black)];
 const _kIconShaows = [Shadow(blurRadius: 1.5, color: Colors.black)];
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+const _kIconShaows = [Shadow(blurRadius: 1.5, color: Colors.black)];
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 class VideoDetailPageV extends StatefulWidget {
   const VideoDetailPageV({super.key});
 
@@ -215,6 +247,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final videoReplyPanelKey = GlobalKey();
   final videoRelatedKey = GlobalKey();
   final videoIntroKey = GlobalKey();
@@ -228,6 +261,11 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   final videoRelatedKey = GlobalKey(debugLabel: 'videoRelatedKey');
   final videoIntroKey = GlobalKey(debugLabel: 'videoIntroKey');
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  final videoReplyPanelKey = GlobalKey(debugLabel: 'videoReplyPanelKey');
+  final videoRelatedKey = GlobalKey(debugLabel: 'videoRelatedKey');
+  final videoIntroKey = GlobalKey(debugLabel: 'videoIntroKey');
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
@@ -305,6 +343,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   Future<void> playerListener(PlayerStatus status) async {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final isPlaying = status.isPlaying;
     try {
       if (videoDetailController.scrollCtr.hasClients) {
@@ -340,21 +379,29 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         position.localJumpTo(0);
       }
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _overlayContext?.refresh();
 
     final positions = videoDetailController.nestedScrollController.positions;
     if (positions.isNotEmpty) {
       final position = positions.single as NestedScrollPosition;
       if (status.isPlaying) position.localJumpTo(0);
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       position.applyContentDimensions(
         position.minScrollExtent,
         position.maxScrollExtent + videoDetailController.lastPinnedHeight,
       );
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
 
     if (status.isCompleted) {
@@ -450,6 +497,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   void dispose() {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _clearOverlay();
 
@@ -458,6 +506,10 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
     _clearOverlay();
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    _clearOverlay();
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     plPlayerController
       ?..removeStatusLister(playerListener)
       ..removePositionListener(positionListener);
@@ -588,6 +640,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final size = MediaQuery.sizeOf(context);
     maxWidth = size.width;
     maxHeight = size.height;
@@ -612,6 +665,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     theme = videoDetailController.plPlayerController.darkVideoPage
         ? ThemeUtils.darkTheme
         : Theme.of(context);
@@ -622,6 +677,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
       videoDetailController.removeSafeArea ||
       (isWindowMode && isFullScreen && !isPortrait);
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget get childWhenDisabled {
@@ -749,6 +805,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildAppBar() {
     final scrollRatio = videoDetailController.scrollRatio.value;
     final brightness = colorScheme.brightness;
@@ -776,12 +834,15 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   double _pinnedHeaderSliverHeightBuilder(double viewportDimension) {
     if (!isShowing) return videoDetailController.lastPinnedHeight;
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (videoDetailController.tmpVideoHeight case final height?) {
       videoDetailController.tmpVideoHeight = null;
       return videoDetailController.lastPinnedHeight = height;
     }
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final isFullScreen = this.isFullScreen;
     return videoDetailController.lastPinnedHeight = isFullScreen || !isPortrait
         ? viewportDimension
@@ -790,6 +851,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         : kToolbarHeight;
   }
 
+<<<<<<< HEAD
   List<Widget> _headerSliverBuilder(bool isPipMode) {
     return [
       VideoHeader(
@@ -797,6 +859,19 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         isVertical: videoDetailController.isVertical.value,
         isFullScreen: isFullScreen || !isPortrait || isPipMode,
         callback: videoDetailController.onSetVideoConstraints,
+=======
+  List<Widget> _headerSliverBuilder(bool isPipMode, bool isFullScreen) {
+    return [
+      VideoHeader(
+        padding: padding,
+        ratio: videoDetailController.ratio,
+        isVertical:
+            videoDetailController.isVertical.value ||
+            videoDetailController.verticalLayout,
+        isFullScreen: isFullScreen || !isPortrait || isPipMode,
+        callback: videoDetailController.onSetVideoConstraints,
+        controller: videoDetailController.nestedScrollController,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: videoPlayer(),
       ),
     ];
@@ -812,6 +887,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         onlyOneScrollInBody: true,
         physics: platformClampingPhysics,
 <<<<<<< HEAD
+<<<<<<< HEAD
         key: videoDetailController.scrollKey,
         controller: videoDetailController.scrollCtr,
 =======
@@ -821,6 +897,14 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         scrollBehavior: const NoOverscrollIndicator(),
         pinnedHeaderSliverHeightBuilder: _pinnedHeaderSliverHeightBuilder,
         headerSliverBuilder: (_, _) => _headerSliverBuilder(isPipMode),
+=======
+        key: videoDetailController.nestedKey,
+        controller: videoDetailController.nestedScrollController,
+        scrollBehavior: const NoOverscrollIndicator(),
+        pinnedHeaderSliverHeightBuilder: _pinnedHeaderSliverHeightBuilder,
+        headerSliverBuilder: (_, _) =>
+            _headerSliverBuilder(isPipMode, isFullScreen),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         body: MiniScaffold(
           key: videoDetailController.childKey,
           body: Column(
@@ -853,9 +937,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   Widget _buildOverlayToolBar(BuildContext context) {
     _overlayContext = context;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final IconData icon;
     final String playStat;
     if (videoDetailController.playedTime == null) {
@@ -879,6 +966,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         ),
       ],
     );
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return Opacity(
@@ -1327,6 +1415,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return PlayerOverlayLayout(
       onPlay: _overlayPlay,
       color: colorScheme.surface,
@@ -1740,9 +1830,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   //   );
   // }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   Widget manualPlayerWidget(double height) => Obx(() {
     if (!videoDetailController.autoPlay) {
@@ -1867,12 +1960,15 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   Widget plPlayer({
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required double width,
     required double height,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     bool isPipMode = false,
   }) => popScope(
     key: videoDetailController.videoPlayerKey,
@@ -1891,6 +1987,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
           : PLVideoPlayer(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               maxWidth: width,
               maxHeight: height,
               plPlayerController: plPlayerController!,
@@ -1902,15 +1999,20 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               plPlayerController: plPlayerController!,
               videoDetailController: videoDetailController,
               introController: introController,
               toolbarAnimCtr: videoDetailController.toolbarAnimCtr,
               headerControl: HeaderControl(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 controller: videoDetailController.plPlayerController,
                 videoDetailCtr: videoDetailController,
                 heroTag: heroTag,
@@ -1918,6 +2020,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
               danmuWidget: isPipMode && pipNoDanmaku
                   ? null
                   : Obx(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                       () => PlDanmaku(
@@ -1931,6 +2034,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       () => AnimatedOpacity(
                         opacity: plPlayerController!.enableShowDanmaku.value
                             ? plPlayerController!.danmakuOpacity.value
@@ -1944,9 +2049,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
                           isFileSource: videoDetailController.isFileSource,
                         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       ),
                     ),
               showEpisodes: showEpisodes,
@@ -1958,6 +2066,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   late ThemeData theme;
   ColorScheme get colorScheme => theme.colorScheme;
   late bool isPortrait;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   late double maxWidth;
@@ -1982,6 +2091,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool isWindowMode = false;
   late EdgeInsets padding;
 
@@ -2068,14 +2179,18 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
       builder: _layoutBuilder,
     );
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (videoDetailController.plPlayerController.keyboardControl) {
       child = PlayerFocus(
         plPlayerController: videoDetailController.plPlayerController,
         introController: introController,
         onSendDanmaku: videoDetailController.showShootDanmakuSheet,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         canPlay: () {
@@ -2091,10 +2206,14 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
         canPlay: _canPlay,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        canPlay: _canPlay,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         onSkipSegment: videoDetailController.onSkipSegment,
         child: child,
       );
     }
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -2103,6 +2222,9 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
     child = Material(child: child);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    child = Material(child: child);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return videoDetailController.plPlayerController.darkVideoPage
         ? Theme(data: theme, child: child)
         : child;
@@ -2110,9 +2232,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool _canPlay() {
     if (videoDetailController.autoPlay) return true;
     handlePlay();
@@ -2120,9 +2245,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget buildTabBar({
     bool needIndicator = true,
     String? introText,
@@ -2281,6 +2409,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget videoPlayer({required double width, required double height}) {
     final isFullScreen = this.isFullScreen;
     return Stack(
@@ -2323,6 +2452,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildManualPlay() {
     if (!videoDetailController.autoPlay) {
       return VideoCoverLayout(
@@ -2399,14 +2530,18 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
         Obx(_buildManualPlay),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
         if (videoDetailController.plPlayerController.enableBlock ||
             videoDetailController.continuePlayingPart)
           Positioned(
             left: 16,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             bottom: isFullScreen ? max(75, maxHeight * 0.25) : 75,
@@ -2430,6 +2565,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             top: 0,
             bottom: 0,
             width: MediaQuery.textScalerOf(context).scale(120),
@@ -2450,9 +2587,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
             ),
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         // Positioned(
         //   right: 16,
         //   bottom: 75,
@@ -2460,6 +2600,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         //     onPressed: () {
         //       videoDetailController.onAddItem(
         //         SegmentModel(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         //           UUID: '',
@@ -2472,15 +2613,20 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         //           uuid: '',
         //           segmentType:
         //               .values[Utils.random.nextInt(SegmentType.values.length)],
         //           segment: const (0, 0),
         //           skipType: .alwaysSkip,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         //         ),
         //       );
         //     },
@@ -2497,6 +2643,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         //     child: const Text('index'),
         //   ),
         // ),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         Obx(
@@ -2564,18 +2711,24 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
         Obx(_buildSteinEdge),
 
         ?overlay,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ],
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget localIntroPanel({
@@ -2599,6 +2752,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildSteinItem(Choice item) {
     return FilledButton.tonal(
       style: FilledButton.styleFrom(
@@ -2682,13 +2837,17 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         ),
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   Widget videoIntro({
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     double? width,
@@ -2698,6 +2857,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     bool needRelated = true,
     bool needCtr = true,
   }) {
@@ -2722,15 +2883,19 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
             isPortrait: isPortrait,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             isHorizontal: isHorizontal ?? width! / height! >= kScreenRatio,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ),
           if (needRelated && videoDetailController.showRelatedVideo) ...[
             SliverToBoxAdapter(
               child: Padding(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 padding: const EdgeInsets.only(
@@ -2742,6 +2907,9 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
                 padding: const EdgeInsets.only(top: Style.safeSpace),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                padding: const EdgeInsets.only(top: Style.safeSpace),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 child: Divider(
                   height: 1,
                   indent: 12,
@@ -2760,11 +2928,14 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
             showIntroDetail: showIntroDetail,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             maxWidth: width ?? maxWidth,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             isPortrait: isPortrait,
           ),
         SliverToBoxAdapter(
@@ -2842,6 +3013,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
             child: Builder(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               builder: (context) {
                 return pgc.SeasonPanel(
                   pgcController: pgcIntroController,
@@ -2857,6 +3029,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               builder: (context) => pgc.SeasonPanel(
                 pgcController: pgcIntroController,
                 onSeasonChanged: () {
@@ -2868,9 +3042,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
                 },
               ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ),
           Expanded(child: child),
@@ -2967,6 +3144,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
   void showEpisodes({EpisodeType? type, PgcEpisodeType? episodeType}) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (type == null) {
 =======
     final Widget child;
@@ -2976,10 +3154,15 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
     final Widget child;
     if (type == null && !videoDetailController.isFileSource) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final Widget child;
+    if (type == null && !videoDetailController.isFileSource) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       videoDetailController.showMediaListPanel(context);
       return;
     }
     final isModal = isFullScreen || videoDetailController.showVideoSheet;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final child = EpisodePanel(
@@ -2993,6 +3176,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (videoDetailController.isFileSource) {
       WidgetsBinding.instance.addPostFrameCallback(
         localIntroController.jumpToCurr,
@@ -3020,9 +3205,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (isModal) {
       PageUtils.showVideoBottomSheet(context, child: child);
     } else {
@@ -3113,6 +3301,7 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   void onShowMemberPage(int? mid) {
     videoDetailController.childKey.currentState?.showBottomSheet(
       constraints: const BoxConstraints(),
@@ -3127,6 +3316,8 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void onShowMemberPage(int mid) {
     videoDetailController.childKey.currentState?.showBottomSheet(
       constraints: const BoxConstraints(),
@@ -3137,9 +3328,12 @@ class _VideoDetailPageVState extends State<VideoDetailPageV>
         ugcIntroController: ugcIntroController,
       ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 }

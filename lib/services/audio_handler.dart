@@ -66,9 +66,12 @@ typedef _StatusConfig = (
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 const _skipToPrevious = MediaControl(
   androidIcon: 'drawable/ic_player_skip_previous',
   label: 'Previous',
@@ -82,9 +85,12 @@ const _skipToNext = MediaControl(
 );
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
   VideoPlayerServiceHandler() {
     // Android 14 dispatches volume keys from the activity straight to the
@@ -116,12 +122,16 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
   void Function()? onSkipToPrevious;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   bool Function()? hasEpisodes;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
   bool Function()? hasEpisodes;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  bool Function()? hasEpisodes;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Future<void> play() {
@@ -145,21 +155,27 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
         return switch (playOwner.type) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           UgcIntroController _ => Get.find<UgcIntroController>(tag: tag),
           PgcIntroController _ => Get.find<PgcIntroController>(tag: tag),
           LocalIntroController _ => Get.find<LocalIntroController>(tag: tag),
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           const (UgcIntroController) => Get.find<UgcIntroController>(tag: tag),
           const (PgcIntroController) => Get.find<PgcIntroController>(tag: tag),
           const (LocalIntroController) => Get.find<LocalIntroController>(
             tag: tag,
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           _ => throw UnimplementedError(playOwner.type.toString()),
         };
       } catch (_) {
@@ -266,17 +282,23 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool get _hasEpisodes {
     return hasEpisodes?.call() ?? _findIntroController()?.hasEpisodes ?? false;
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void _updateState(
     AudioProcessingState state,
     bool playing,
@@ -286,12 +308,16 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
   }) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     final hasEpisodes = !isLive && _hasEpisodes;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
     final hasEpisodes = !isLive && _hasEpisodes;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final hasEpisodes = !isLive && _hasEpisodes;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     playbackState.add(
       playbackState.value.copyWith(
         processingState: state,
@@ -300,21 +326,27 @@ class VideoPlayerServiceHandler extends BaseAudioHandler with SeekHandler {
         controls: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           if (isLive) _refresh else _rewind,
           if (playing) _pause else _play,
           if (isLive) _dm else _fastForward,
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           if (hasEpisodes) _skipToPrevious,
           if (isLive) _refresh else _rewind,
           if (playing) _pause else _play,
           if (isLive) _dm else _fastForward,
           if (hasEpisodes) _skipToNext,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ],
         playing: playing,
         systemActions: const {.seek},

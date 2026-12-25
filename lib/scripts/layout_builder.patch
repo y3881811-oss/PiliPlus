@@ -1,6 +1,7 @@
 diff --git a/packages/flutter/lib/src/widgets/layout_builder.dart b/packages/flutter/lib/src/widgets/layout_builder.dart
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 index 9dbefb7132d..68af3a95739 100644
 --- a/packages/flutter/lib/src/widgets/layout_builder.dart
 +++ b/packages/flutter/lib/src/widgets/layout_builder.dart
@@ -8,6 +9,8 @@ index 9dbefb7132d..68af3a95739 100644
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 index 82cd3014a26..171218834c5 100644
 --- a/packages/flutter/lib/src/widgets/layout_builder.dart
 +++ b/packages/flutter/lib/src/widgets/layout_builder.dart
@@ -22,9 +25,12 @@ index 82cd3014a26..171218834c5 100644
  
 @@ -115,43 +117,43 @@ class _LayoutBuilderElement<LayoutInfoType> extends RenderObjectElement {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
  
    Element? _child;
  
@@ -101,9 +107,12 @@ index 82cd3014a26..171218834c5 100644
    void visitChildren(ElementVisitor visitor) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 @@ -170,7 +172,7 @@ class _LayoutBuilderElement<LayoutInfoType> extends RenderObjectElement {
    @override
    void mount(Element? parent, Object? newSlot) {
@@ -132,6 +141,9 @@ index 82cd3014a26..171218834c5 100644
      @pragma('vm:notify-debugger-on-exception')
      void updateChildCallback() {
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062

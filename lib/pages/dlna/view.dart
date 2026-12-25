@@ -109,6 +109,7 @@ class _DLNAPageState extends State<DLNAPage> {
           if (_isSearching) linearLoading,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           ViewSliverSafeArea(sliver: _buildBody(colorScheme)),
 =======
           ViewSliverSafeArea.all(sliver: _buildBody(colorScheme)),
@@ -116,6 +117,9 @@ class _DLNAPageState extends State<DLNAPage> {
 =======
           ViewSliverSafeArea.all(sliver: _buildBody(colorScheme)),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          ViewSliverSafeArea.all(sliver: _buildBody(colorScheme)),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ],
       ),
     );

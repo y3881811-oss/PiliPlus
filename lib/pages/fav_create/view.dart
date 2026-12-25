@@ -7,20 +7,28 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/fav.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/msg.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/file_ext.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
@@ -45,12 +53,15 @@ class _CreateFavPageState extends State<CreateFavPage> {
   late final TextEditingController _introController;
   String? _cover;
 <<<<<<< HEAD
+<<<<<<< HEAD
   bool _isPublic = true;
   late final _imagePicker = ImagePicker();
   String? _errMsg;
   int? _attr;
   late ThemeData theme;
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool _isPublic = false;
   late final _imagePicker = ImagePicker();
   String? _errMsg;
@@ -62,7 +73,10 @@ class _CreateFavPageState extends State<CreateFavPage> {
     super.didChangeDependencies();
     colorScheme = ColorScheme.of(context);
   }
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
@@ -76,6 +90,7 @@ class _CreateFavPageState extends State<CreateFavPage> {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
@@ -84,6 +99,8 @@ class _CreateFavPageState extends State<CreateFavPage> {
 
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void _getFolderInfo() {
     _errMsg = null;
     FavHttp.favFolderInfo(mediaId: _mediaId).then((res) {
@@ -93,9 +110,12 @@ class _CreateFavPageState extends State<CreateFavPage> {
         _isPublic = BiliUtils.isPublicFav(response.attr);
         _cover = response.cover;
 <<<<<<< HEAD
+<<<<<<< HEAD
         _attr = response.attr;
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       } else {
         _errMsg = res.toString();
       }
@@ -115,10 +135,14 @@ class _CreateFavPageState extends State<CreateFavPage> {
     return SimpleScaffold(
       appBar: AppBar(
 <<<<<<< HEAD
+<<<<<<< HEAD
         title: Text(_mediaId != null ? '编辑' : '创建'),
 =======
         title: _mediaId != null ? const Text('编辑') : const Text('创建'),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        title: _mediaId != null ? const Text('编辑') : const Text('创建'),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         actions: [
           TextButton(
             onPressed: () {
@@ -175,6 +199,7 @@ class _CreateFavPageState extends State<CreateFavPage> {
               AndroidUiSettings(
                 toolbarTitle: '裁剪',
 <<<<<<< HEAD
+<<<<<<< HEAD
                 toolbarColor: theme.colorScheme.secondaryContainer,
                 toolbarWidgetColor: theme.colorScheme.onSecondaryContainer,
                 statusBarLight: theme.isLight,
@@ -183,6 +208,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 toolbarWidgetColor: colorScheme.onSecondaryContainer,
                 statusBarLight: colorScheme.isLight,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                toolbarColor: colorScheme.secondaryContainer,
+                toolbarWidgetColor: colorScheme.onSecondaryContainer,
+                statusBarLight: colorScheme.isLight,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 aspectRatioPresets: [CropAspectRatioPreset.ratio16x9],
                 lockAspectRatio: true,
                 hideBottomControls: true,
@@ -211,10 +241,14 @@ class _CreateFavPageState extends State<CreateFavPage> {
             if (res case Success(:final response)) {
               _cover = response['location'];
 <<<<<<< HEAD
+<<<<<<< HEAD
               (context as Element).markNeedsBuild();
 =======
               context.refresh();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              context.refresh();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             } else {
               res.toast();
             }
@@ -237,10 +271,14 @@ class _CreateFavPageState extends State<CreateFavPage> {
         context: context,
         builder: (_) => SimpleDialog(
 <<<<<<< HEAD
+<<<<<<< HEAD
           clipBehavior: Clip.hardEdge,
 =======
           clipBehavior: .hardEdge,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          clipBehavior: .hardEdge,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           contentPadding: const .symmetric(vertical: 12),
           children: [
             DialogOption(
@@ -249,6 +287,7 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 _pickImg(context);
               },
 <<<<<<< HEAD
+<<<<<<< HEAD
               child: const Text(
                 '替换封面',
                 style: TextStyle(fontSize: 14),
@@ -256,11 +295,15 @@ class _CreateFavPageState extends State<CreateFavPage> {
 =======
               child: const Text('替换封面'),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              child: const Text('替换封面'),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
             DialogOption(
               onPressed: () {
                 Get.back();
                 _cover = null;
+<<<<<<< HEAD
 <<<<<<< HEAD
                 (context as Element).markNeedsBuild();
               },
@@ -273,6 +316,11 @@ class _CreateFavPageState extends State<CreateFavPage> {
               },
               child: const Text('移除封面'),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                context.refresh();
+              },
+              child: const Text('移除封面'),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ],
         ),
@@ -282,6 +330,7 @@ class _CreateFavPageState extends State<CreateFavPage> {
     }
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBody() => ViewInsetsSafeArea(
     child: SingleChildScrollView(
@@ -312,6 +361,8 @@ class _CreateFavPageState extends State<CreateFavPage> {
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 5),
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildBody() {
     return ViewInsetsSafeArea(
       child: SingleChildScrollView(
@@ -337,11 +388,15 @@ class _CreateFavPageState extends State<CreateFavPage> {
                       if (_cover?.isNotEmpty == true)
                         Padding(
                           padding: const .symmetric(vertical: 5),
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                           child: NetworkImgLayer(
                             src: _cover,
                             height: 55,
                             width: 88,
+<<<<<<< HEAD
 <<<<<<< HEAD
                             borderRadius: const BorderRadius.all(
                               Radius.circular(6),
@@ -349,10 +404,14 @@ class _CreateFavPageState extends State<CreateFavPage> {
 =======
                             borderRadius: const .all(.circular(6)),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                            borderRadius: const .all(.circular(6)),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                           ),
                         ),
                       Icon(
                         Icons.keyboard_arrow_right,
+<<<<<<< HEAD
 <<<<<<< HEAD
                         color: theme.colorScheme.outline,
                       ),
@@ -579,6 +638,8 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 title: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         color: colorScheme.outline,
                       ),
                     ],
@@ -639,7 +700,10 @@ class _CreateFavPageState extends State<CreateFavPage> {
                 tileColor: colorScheme.onInverseSurface,
                 title: Row(
                   crossAxisAlignment: .start,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   children: [
                     SizedBox(
                       width: 55,
@@ -648,10 +712,14 @@ class _CreateFavPageState extends State<CreateFavPage> {
                         style: TextStyle(
                           fontSize: 14,
 <<<<<<< HEAD
+<<<<<<< HEAD
                           color: theme.colorScheme.onSurfaceVariant,
 =======
                           color: colorScheme.onSurfaceVariant,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          color: colorScheme.onSurfaceVariant,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         ),
                       ),
                     ),
@@ -670,26 +738,35 @@ class _CreateFavPageState extends State<CreateFavPage> {
                           hintStyle: TextStyle(
                             fontSize: 14,
 <<<<<<< HEAD
+<<<<<<< HEAD
                             color: theme.colorScheme.outline,
 =======
                             color: colorScheme.outline,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                            color: colorScheme.outline,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                           ),
                           border: const OutlineInputBorder(
                             borderSide: BorderSide.none,
                             gapPadding: 0,
                           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
                           contentPadding: EdgeInsets.zero,
 =======
                           contentPadding: .zero,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                          contentPadding: .zero,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         ),
                       ),
                     ),
                   ],
                 ),
               ),
+<<<<<<< HEAD
 <<<<<<< HEAD
             Builder(
               builder: (context) {
@@ -723,6 +800,8 @@ class _CreateFavPageState extends State<CreateFavPage> {
     ),
   );
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Builder(
                 builder: (context) {
                   void onTap([_]) {
@@ -754,5 +833,8 @@ class _CreateFavPageState extends State<CreateFavPage> {
       ),
     );
   }
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

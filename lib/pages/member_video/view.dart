@@ -7,6 +7,7 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -15,6 +16,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/member/contribute_type.dart';
 import 'package:PiliPlus/models_new/space/space_archive/item.dart';
@@ -69,6 +74,7 @@ class _MemberVideoState extends State<MemberVideo>
         .scrollOffset;
     try {
 <<<<<<< HEAD
+<<<<<<< HEAD
       final state = Get.find<MemberController>(
         tag: widget.heroTag,
       ).scrollKey.currentState;
@@ -77,6 +83,11 @@ class _MemberVideoState extends State<MemberVideo>
           .nestedKey
           .currentState;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      final state = Get.find<MemberController>(tag: widget.heroTag)
+          .nestedKey
+          .currentState;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       if (state != null && state.mounted) {
         state.innerNestedPositions.first.localJumpTo(scrollOffset);
       }
@@ -155,6 +166,7 @@ class _MemberVideoState extends State<MemberVideo>
     final theme = Theme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
     Widget child = CustomScrollView(
       physics: ReloadScrollPhysics(controller: _controller),
@@ -164,14 +176,19 @@ class _MemberVideoState extends State<MemberVideo>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget child = CustomScrollView(
       physics: ReloadScrollPhysics(controller: _controller),
       slivers: [
         ViewSliverSafeArea.bottom(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           sliver: Obx(
             () => _buildBody(theme, _controller.loadingState.value),
           ),
@@ -185,6 +202,7 @@ class _MemberVideoState extends State<MemberVideo>
           () => !_controller.isLocating
               ? SlideTransition(
                   position: fabAnimation,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   child: Padding(
@@ -202,6 +220,11 @@ class _MemberVideoState extends State<MemberVideo>
                     minRight: kFloatingActionButtonMargin,
                     minBottom: kFloatingActionButtonMargin,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  child: ViewSafeArea.bottom(
+                    minRight: kFloatingActionButtonMargin,
+                    minBottom: kFloatingActionButtonMargin,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     child: FloatingActionButton.extended(
                       onPressed: () {
                         final fromViewAid = _controller.fromViewAid;

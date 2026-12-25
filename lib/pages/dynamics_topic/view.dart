@@ -1,20 +1,26 @@
 import 'package:PiliPlus/common/assets.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/dynamic_sliver_app_bar.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/button/style.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/dynamic_sliver_app_bar.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/pair.dart';
@@ -23,20 +29,26 @@ import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_pinned_header.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_feed/fold_card_item.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_feed/item.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_top/top_details.dart';
@@ -46,6 +58,7 @@ import 'package:PiliPlus/pages/dynamics_create/view.dart';
 import 'package:PiliPlus/pages/dynamics_topic/controller.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
@@ -53,6 +66,9 @@ import 'package:PiliPlus/utils/extension/context_ext.dart';
 =======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/global_data.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
@@ -69,12 +85,16 @@ import 'package:material_design_icons_flutter/material_design_icons_flutter.dart
 import 'package:material_ui/material_ui.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:piliplus_share/resize_image/image.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:piliplus_share/resize_image/image.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:piliplus_share/resize_image/image.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 class DynTopicPage extends StatefulWidget {
   const DynTopicPage({super.key});
@@ -87,11 +107,14 @@ class _DynTopicPageState extends State<DynTopicPage>
     with DynMixin, SingleTickerProviderStateMixin, BaseFabMixin, FabMixin {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ColorScheme colorScheme;
   final DynTopicController _controller = Get.put(
     DynTopicController(),
@@ -104,11 +127,14 @@ class _DynTopicPageState extends State<DynTopicPage>
     colorScheme = ColorScheme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
@@ -121,6 +147,7 @@ class _DynTopicPageState extends State<DynTopicPage>
             controller: _controller.scrollController,
             physics: const AlwaysScrollableScrollPhysics(),
             slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
               Obx(
@@ -136,11 +163,15 @@ class _DynTopicPageState extends State<DynTopicPage>
 =======
               Obx(() => _buildAppBar(_controller.topState.value)),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              Obx(() => _buildAppBar(_controller.topState.value)),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Obx(() {
                 final allSortBy = _controller.topicSortByConf.value?.allSortBy;
                 if (allSortBy != null && allSortBy.isNotEmpty) {
                   return SliverPinnedHeader(
                     backgroundColor: colorScheme.surface,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                     child: Padding(
@@ -152,15 +183,20 @@ class _DynTopicPageState extends State<DynTopicPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     child: ViewSafeArea.only(
                       left: true,
                       minLeft: 12,
                       minTop: 6,
                       minBottom: 6,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       child: Builder(
                         builder: (context) {
                           return ToggleButtons(
@@ -172,6 +208,7 @@ class _DynTopicPageState extends State<DynTopicPage>
                             ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                             tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                             borderRadius: const .all(.circular(25)),
                             onPressed: (index) {
@@ -180,15 +217,20 @@ class _DynTopicPageState extends State<DynTopicPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             tapTargetSize: .shrinkWrap,
                             borderRadius: const .all(.circular(25)),
                             onPressed: (index) {
                               _controller.onSort(allSortBy[index].sortBy!);
                               context.refresh();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             },
                             isSelected: allSortBy
                                 .map((e) => e.sortBy == _controller.sortBy)
@@ -218,6 +260,7 @@ class _DynTopicPageState extends State<DynTopicPage>
               }),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               SliverPadding(
                 padding: EdgeInsets.only(
                   left: padding.left,
@@ -230,6 +273,9 @@ class _DynTopicPageState extends State<DynTopicPage>
 =======
               ViewSliverSafeArea.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              ViewSliverSafeArea.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 sliver: buildPage(
                   Obx(() => _buildBody(_controller.loadingState.value)),
                 ),
@@ -240,6 +286,7 @@ class _DynTopicPageState extends State<DynTopicPage>
       ),
       fab: SlideTransition(
         position: fabAnimation,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         child: Padding(
@@ -257,6 +304,11 @@ class _DynTopicPageState extends State<DynTopicPage>
           minRight: kFloatingActionButtonMargin,
           minBottom: kFloatingActionButtonMargin,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        child: ViewSafeArea.fab(
+          minRight: kFloatingActionButtonMargin,
+          minBottom: kFloatingActionButtonMargin,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: FloatingActionButton.extended(
             onPressed: () {
               if (_controller.isLogin) {
@@ -279,6 +331,7 @@ class _DynTopicPageState extends State<DynTopicPage>
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildAppBar(
@@ -425,17 +478,23 @@ class _DynTopicPageState extends State<DynTopicPage>
           ),
 =======
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   double? _appBarHeight;
   void _layoutCallback(double height, double topPadding) {
     _appBarHeight = height;
     _controller.appbarOffset = height - kToolbarHeight - topPadding;
   }
 
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildAppBar(LoadingState<TopDetails?> topState) {
     return switch (topState) {
       Loading() => const SliverAppBar(),
       Success(:final response) when response != null => DynamicSliverAppBar.medium(
+<<<<<<< HEAD
 <<<<<<< HEAD
         onPerformLayout: (value, padding) =>
             _controller.appbarOffset = value.height - kToolbarHeight - padding,
@@ -443,6 +502,10 @@ class _DynTopicPageState extends State<DynTopicPage>
         maxExtent: _appBarHeight,
         layoutCallback: _layoutCallback,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        maxExtent: _appBarHeight,
+        layoutCallback: _layoutCallback,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         title: IgnorePointer(child: Text(response.topicItem!.name)),
         flexibleSpace: Stack(
           clipBehavior: .none,
@@ -619,9 +682,12 @@ class _DynTopicPageState extends State<DynTopicPage>
             ),
           ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
         actions: [
           IconButton(
@@ -632,6 +698,7 @@ class _DynTopicPageState extends State<DynTopicPage>
             icon: const Icon(MdiIcons.share),
           ),
           PopupMenuButton(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             itemBuilder: (context) {
@@ -659,6 +726,8 @@ class _DynTopicPageState extends State<DynTopicPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             itemBuilder: (context) => [
               PopupMenuItem(
                 onTap: _controller.onFav,
@@ -680,9 +749,12 @@ class _DynTopicPageState extends State<DynTopicPage>
               ),
             ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ),
           const SizedBox(width: 4),
         ],

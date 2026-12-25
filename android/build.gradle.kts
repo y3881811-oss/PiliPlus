@@ -31,6 +31,7 @@ subprojects {
             androidExtension.compileOptions {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 sourceCompatibility = JavaVersion.VERSION_17
                 targetCompatibility = JavaVersion.VERSION_17
 =======
@@ -41,10 +42,15 @@ subprojects {
                 sourceCompatibility = JavaVersion.VERSION_21
                 targetCompatibility = JavaVersion.VERSION_21
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                sourceCompatibility = JavaVersion.VERSION_21
+                targetCompatibility = JavaVersion.VERSION_21
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             }
 
             project.tasks.withType<KotlinCompile>().configureEach {
                 compilerOptions {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                     jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
@@ -54,6 +60,9 @@ subprojects {
 =======
                     jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21)
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                    jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21)
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 }
             }
 

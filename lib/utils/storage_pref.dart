@@ -5,6 +5,7 @@ import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recogniz
 import 'package:PiliPlus/common/widgets/pair.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/http/constants.dart';
 =======
 import 'package:PiliPlus/http/sponsor_block_api.dart';
@@ -12,6 +13,9 @@ import 'package:PiliPlus/http/sponsor_block_api.dart';
 =======
 import 'package:PiliPlus/http/sponsor_block_api.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/http/sponsor_block_api.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/bar_hide_type.dart';
 import 'package:PiliPlus/models/common/dynamic/dynamic_badge_mode.dart';
 import 'package:PiliPlus/models/common/dynamic/dynamics_type.dart';
@@ -66,6 +70,7 @@ abstract final class Pref {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   static List<double> get dynamicDetailRatio => List<double>.from(
     _setting.get(
       SettingBoxKey.dynamicDetailRatio,
@@ -80,6 +85,10 @@ abstract final class Pref {
   static double get dynamicDetailRatioV2 =>
       _setting.get(SettingBoxKey.dynamicDetailRatioV2, defaultValue: 0.6);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  static double get dynamicDetailRatioV2 =>
+      _setting.get(SettingBoxKey.dynamicDetailRatioV2, defaultValue: 0.6);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   static Set<int> get blackMids =>
       _localCache.get(LocalCacheKey.blackMids, defaultValue: <int>{});
@@ -368,6 +377,7 @@ abstract final class Pref {
     SettingBoxKey.blockServer,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     defaultValue: HttpString.sponsorBlockBaseUrl,
 =======
     defaultValue: SponsorBlockApi.server,
@@ -375,6 +385,9 @@ abstract final class Pref {
 =======
     defaultValue: SponsorBlockApi.server,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    defaultValue: SponsorBlockApi.server,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 
   static bool get blockTrack =>
@@ -1066,6 +1079,14 @@ abstract final class Pref {
   static bool get enableTapDm =>
       _setting.get(SettingBoxKey.enableTapDm, defaultValue: true);
 
+<<<<<<< HEAD
+=======
+  static bool get enableTwoFingerDoubleTapDm => _setting.get(
+    SettingBoxKey.enableTwoFingerDoubleTapDm,
+    defaultValue: true,
+  );
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   static bool get showTrayIcon =>
       _setting.get(SettingBoxKey.showTrayIcon, defaultValue: true);
 

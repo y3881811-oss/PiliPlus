@@ -62,10 +62,14 @@ class MemberVideoCtr
   set onlyInnerScroll(bool value) {
     final state = Get.find<MemberController>(tag: heroTag)
 <<<<<<< HEAD
+<<<<<<< HEAD
         .scrollKey
 =======
         .nestedKey
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        .nestedKey
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         .currentState;
     if (state != null && state.mounted) {
       state.onlyInnerScroll = value;
@@ -223,16 +227,24 @@ class MemberVideoCtr
                   (isVideo ? order == .click : sort == .asc)
               ? !desc
               : desc;
+<<<<<<< HEAD
           bool isVertical = false;
           if (element.uri case final uri?) {
             isVertical = uri.isVerticalFromUri;
           }
+=======
+          final dimension = element.uri?.dimension;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           PageUtils.toVideoPage(
             bvid: element.bvid,
             cid: element.cid!,
             cover: element.cover,
             title: element.title,
+<<<<<<< HEAD
             isVertical: isVertical,
+=======
+            dimension: dimension,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             extraArguments: {
               'sourceType': SourceType.archive,
               'mediaId': seasonId ?? seriesId ?? mid,

@@ -90,6 +90,7 @@ class _HotPageState extends State<HotPage>
                                 appBar: AppBar(title: const Text('排行榜')),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                                 body: const ViewSafeArea(child: RankPage()),
 =======
                                 body: const ViewSafeArea.horizontal(
@@ -101,6 +102,11 @@ class _HotPageState extends State<HotPage>
                                   child: RankPage(),
                                 ),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                                body: const ViewSafeArea.horizontal(
+                                  child: RankPage(),
+                                ),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                               ),
                             );
                           }

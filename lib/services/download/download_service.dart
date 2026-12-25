@@ -136,8 +136,14 @@ class DownloadService extends GetxService {
     VideoDetailData? videoDetail,
     ugc.EpisodeItem? videoArc,
     required VideoQuality videoQuality,
+<<<<<<< HEAD
     AudioQuality? audioQuality,
     SeasonInfo? seasonInfo,
+=======
+    required AudioQuality audioQuality,
+    SeasonInfo? seasonInfo,
+    required bool audioOnly,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }) {
     final cid = page.cid!;
     if (downloadList.indexWhere((e) => e.cid == cid) != -1) {
@@ -164,6 +170,10 @@ class DownloadService extends GetxService {
     final entry = BiliDownloadEntryInfo(
       mediaType: 2,
       hasDashAudio: false,
+<<<<<<< HEAD
+=======
+      audioOnly: audioOnly,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       isCompleted: false,
       totalBytes: 0,
       downloadedBytes: 0,
@@ -171,8 +181,14 @@ class DownloadService extends GetxService {
       typeTag: videoQuality.code.toString(),
       cover: (videoDetail?.pic ?? videoArc!.cover!).http2https,
       preferedVideoQuality: videoQuality.code,
+<<<<<<< HEAD
       preferedAudioQuality: audioQuality?.code,
       qualityPithyDescription: videoQuality.desc,
+=======
+      preferedAudioQuality: audioQuality.code,
+      qualityPithyDescription: videoQuality.desc,
+      audioQualityPithyDescription: audioQuality.desc,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       guessedTotalBytes: 0,
       totalTimeMilli: (page.duration ?? 0) * 1000,
       danmakuCount:
@@ -200,7 +216,12 @@ class DownloadService extends GetxService {
     required PgcInfoModel pgcItem,
     required pgc.EpisodeItem episode,
     required VideoQuality quality,
+<<<<<<< HEAD
     AudioQuality? audioQuality,
+=======
+    required AudioQuality audioQuality,
+    required bool audioOnly,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }) {
     final cid = episode.cid!;
     if (downloadList.indexWhere((e) => e.cid == cid) != -1) {
@@ -235,6 +256,10 @@ class DownloadService extends GetxService {
     final entry = BiliDownloadEntryInfo(
       mediaType: 2,
       hasDashAudio: false,
+<<<<<<< HEAD
+=======
+      audioOnly: audioOnly,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       isCompleted: false,
       totalBytes: 0,
       downloadedBytes: 0,
@@ -242,8 +267,14 @@ class DownloadService extends GetxService {
       typeTag: quality.code.toString(),
       cover: episode.cover!,
       preferedVideoQuality: quality.code,
+<<<<<<< HEAD
       preferedAudioQuality: audioQuality?.code,
       qualityPithyDescription: quality.desc,
+=======
+      preferedAudioQuality: audioQuality.code,
+      qualityPithyDescription: quality.desc,
+      audioQualityPithyDescription: audioQuality.desc,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       guessedTotalBytes: 0,
       totalTimeMilli:
           (episode.duration ?? 0) *
@@ -604,7 +635,11 @@ class DownloadService extends GetxService {
 
   Future<void> _startDownload(BiliDownloadEntryInfo entry) async {
     try {
+<<<<<<< HEAD
       if (!await downloadDanmaku(entry: entry)) {
+=======
+      if (!entry.audioOnly && !await downloadDanmaku(entry: entry)) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         return;
       }
 
@@ -688,7 +723,11 @@ class DownloadService extends GetxService {
           break;
       }
     } catch (e, s) {
+<<<<<<< HEAD
       _updateCurStatus(DownloadStatus.failPlayUrl);
+=======
+      _updateCurStatus(e is DownloadStatus ? e : DownloadStatus.failPlayUrl);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       if (kDebugMode) {
         debugPrint('get download url error: $e\n\n$s');
       }

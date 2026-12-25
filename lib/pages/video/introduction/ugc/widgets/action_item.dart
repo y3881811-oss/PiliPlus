@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_arc.dart';
 =======
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/triple_widget.dart';
@@ -7,6 +8,9 @@ import 'package:PiliPlus/pages/video/introduction/ugc/widgets/triple_widget.dart
 =======
 import 'package:PiliPlus/pages/video/introduction/ugc/widgets/triple_widget.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/video/introduction/ugc/widgets/triple_widget.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:material_ui/material_ui.dart';
@@ -22,6 +26,7 @@ class ActionItem extends StatelessWidget {
     this.selectStatus = false,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.semanticsLabel,
 =======
     this.semanticsLabel,
@@ -29,6 +34,9 @@ class ActionItem extends StatelessWidget {
 =======
     this.semanticsLabel,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    this.semanticsLabel,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.expand = true,
     this.animation,
     this.onStartTriple,
@@ -44,6 +52,7 @@ class ActionItem extends StatelessWidget {
   final bool selectStatus;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final String semanticsLabel;
 =======
   final String? semanticsLabel;
@@ -51,6 +60,9 @@ class ActionItem extends StatelessWidget {
 =======
   final String? semanticsLabel;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  final String? semanticsLabel;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool expand;
   final Animation<double>? animation;
   final VoidCallback? onStartTriple;
@@ -74,6 +86,7 @@ class ActionItem extends StatelessWidget {
     if (animation != null) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       child = Stack(
         clipBehavior: Clip.none,
         alignment: Alignment.center,
@@ -88,6 +101,8 @@ class ActionItem extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child = TripleWidget(
         size: 28,
         color: primary,
@@ -95,9 +110,12 @@ class ActionItem extends StatelessWidget {
         animation: animation!,
         child: child,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       );
     } else {
       child = SizedBox.square(dimension: 28, child: child);

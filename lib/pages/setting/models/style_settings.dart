@@ -6,6 +6,7 @@ import 'package:PiliPlus/common/widgets/custom_toast.dart';
 import 'package:PiliPlus/common/widgets/dialog/dialog.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/emote_tooltip.dart'
 =======
 import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart'
@@ -13,6 +14,9 @@ import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart'
 =======
 import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart'
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart'
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     show enableEmoteTooltip;
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/pendant_avatar.dart';
@@ -83,6 +87,7 @@ List<SettingsModel> get styleSettings => [
     setKey: SettingBoxKey.horizontalScreen,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     defaultVal: Pref.horizontalScreen,
 =======
     defaultVal: GlobalData().horizontalScreen,
@@ -90,6 +95,9 @@ List<SettingsModel> get styleSettings => [
 =======
     defaultVal: GlobalData().horizontalScreen,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    defaultVal: GlobalData().horizontalScreen,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     onChanged: _onHorizontalScreenChanged,
   ),
   const SwitchModel(
@@ -210,6 +218,7 @@ List<SettingsModel> get styleSettings => [
     setKey: SettingBoxKey.dynamicsWaterfallFlow,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     defaultVal: Pref.horizontalScreen,
 =======
     defaultVal: GlobalData().horizontalScreen,
@@ -217,6 +226,9 @@ List<SettingsModel> get styleSettings => [
 =======
     defaultVal: GlobalData().horizontalScreen,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    defaultVal: GlobalData().horizontalScreen,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     needReboot: true,
   ),
   PopupModel(
@@ -938,12 +950,16 @@ Widget _themeTrailing(ThemeData theme) {
 void _onHorizontalScreenChanged(bool value) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   GlobalData().horizontalScreen = value;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
   GlobalData().horizontalScreen = value;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  GlobalData().horizontalScreen = value;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   if (value) {
     fullMode();
   } else {

@@ -10,12 +10,16 @@ import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/extension/dimension_ext.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/utils/extension/dimension_ext.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/extension/dimension_ext.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/id_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
@@ -61,6 +65,7 @@ class VideoCardVMemberHome extends StatelessWidget {
         if (cid != null) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
@@ -72,11 +77,14 @@ class VideoCardVMemberHome extends StatelessWidget {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           PageUtils.toVideoPage(
             bvid: bvid,
             cid: cid,
             cover: videoItem.cover,
             title: videoItem.title,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             dimension: dimension,
@@ -86,6 +94,9 @@ class VideoCardVMemberHome extends StatelessWidget {
 =======
             isVertical: isVertical,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            dimension: dimension ?? videoItem.uri?.dimension,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           );
         }
         break;
@@ -114,6 +125,7 @@ class VideoCardVMemberHome extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             AspectRatio(
@@ -171,6 +183,8 @@ class VideoCardVMemberHome extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             Stack(
               clipBehavior: Clip.none,
               children: [
@@ -214,9 +228,12 @@ class VideoCardVMemberHome extends StatelessWidget {
                   ),
               ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
             content(context),
           ],

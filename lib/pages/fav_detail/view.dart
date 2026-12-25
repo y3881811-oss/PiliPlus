@@ -7,6 +7,7 @@ import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -15,6 +16,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/fav.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/fav_order_type.dart';
@@ -61,6 +66,7 @@ class _FavDetailPageState extends State<FavDetailPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late EdgeInsets padding;
 
   @override
@@ -77,6 +83,11 @@ class _FavDetailPageState extends State<FavDetailPage>
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Obx(
       () {
         final enableMultiSelect = controller.enableMultiSelect.value;
@@ -88,6 +99,7 @@ class _FavDetailPageState extends State<FavDetailPage>
             }
           },
           child: SimpleScaffold(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             fab: Padding(
@@ -125,6 +137,8 @@ class _FavDetailPageState extends State<FavDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             fab: ViewSafeArea.fab(
               minRight: kFloatingActionButtonMargin,
               minBottom: kFloatingActionButtonMargin,
@@ -132,9 +146,12 @@ class _FavDetailPageState extends State<FavDetailPage>
                 () => controller.folderInfo.value.mediaCount > 0
                     ? controller.playAllBtn(controller.toViewPlayAll)
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     : const SizedBox.shrink(),
               ),
             ),
@@ -145,6 +162,7 @@ class _FavDetailPageState extends State<FavDetailPage>
                 controller: controller.scrollController,
                 slivers: [
                   _buildHeader(enableMultiSelect, theme),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   SliverPadding(
@@ -161,6 +179,10 @@ class _FavDetailPageState extends State<FavDetailPage>
                   ViewSliverSafeArea.horizontal(
                     bottom: true,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  ViewSliverSafeArea.horizontal(
+                    bottom: true,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     sliver: Obx(
                       () => _buildBody(
                         enableMultiSelect,
@@ -410,6 +432,7 @@ class _FavDetailPageState extends State<FavDetailPage>
     return FlexibleSpaceBar(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       background: Padding(
         padding: EdgeInsets.only(
           top: kToolbarHeight + padding.top + 10,
@@ -420,6 +443,8 @@ class _FavDetailPageState extends State<FavDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       background: ViewSafeArea.only(
         top: true,
         left: true,
@@ -428,9 +453,12 @@ class _FavDetailPageState extends State<FavDetailPage>
         minRight: 12,
         minBottom: 7,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: SizedBox(
           height: 110,
           child: Obx(

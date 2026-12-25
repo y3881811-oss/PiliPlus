@@ -129,6 +129,7 @@ class _FavPageState extends State<FavPage> with SingleTickerProviderStateMixin {
       ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       body: ViewSafeArea(
 =======
       body: ViewSafeArea.horizontal(
@@ -136,6 +137,9 @@ class _FavPageState extends State<FavPage> with SingleTickerProviderStateMixin {
 =======
       body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: Column(
           children: [
             TabBar(

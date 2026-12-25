@@ -61,16 +61,24 @@ class VideoCardHMemberVideo extends StatelessWidget {
                   if (videoItem.bvid == null || videoItem.cid == null) {
                     return;
                   }
+<<<<<<< HEAD
                   bool isVertical = false;
                   if (videoItem.uri case final uri?) {
                     isVertical = uri.isVerticalFromUri;
                   }
+=======
+                  final dimension = videoItem.uri?.dimension;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   PageUtils.toVideoPage(
                     bvid: videoItem.bvid,
                     cid: videoItem.cid!,
                     cover: videoItem.cover,
                     title: videoItem.title,
+<<<<<<< HEAD
                     isVertical: isVertical,
+=======
+                    dimension: dimension,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   );
                 },
             child: Padding(
@@ -79,6 +87,7 @@ class VideoCardHMemberVideo extends StatelessWidget {
                 vertical: 5,
               ),
               child: Row(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -180,6 +189,8 @@ class VideoCardHMemberVideo extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 spacing: 10,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -259,15 +270,19 @@ class VideoCardHMemberVideo extends StatelessWidget {
                             } catch (_) {
                               return PBadge(
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                 text: DurationUtils.formatDuration(
                                   videoItem.duration,
                                 ),
                                 right: 6.0,
                                 bottom: 6.0,
                                 type: PBadgeType.gray,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                               ),
@@ -280,6 +295,8 @@ class VideoCardHMemberVideo extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                               );
                             }
                           },
@@ -296,9 +313,12 @@ class VideoCardHMemberVideo extends StatelessWidget {
                     ],
                   ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   content(context, theme),
                 ],
               ),

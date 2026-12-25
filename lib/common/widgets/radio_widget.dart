@@ -3,7 +3,11 @@ import 'package:material_ui/material_ui.dart';
 
 class RadioWidget<T> extends StatefulWidget {
   final T value;
+<<<<<<< HEAD
   final String title;
+=======
+  final Widget title;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool tristate;
   final EdgeInsetsGeometry? padding;
   final MainAxisSize mainAxisSize;
@@ -74,7 +78,11 @@ class RadioWidgetState<T> extends State<RadioWidget<T>> with RadioClient<T> {
                 : .shrinkWrap,
           ),
         ),
+<<<<<<< HEAD
         Text(widget.title),
+=======
+        widget.title,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ],
     );
     return InkWell(
@@ -118,7 +126,11 @@ class WrapRadioOptionsGroup<T> extends StatelessWidget {
             children: options.entries.map((entry) {
               return RadioWidget<T>(
                 value: entry.key,
+<<<<<<< HEAD
                 title: entry.value,
+=======
+                title: Text(entry.value),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 padding: itemPadding ?? const EdgeInsets.only(right: 10),
               );
             }).toList(),

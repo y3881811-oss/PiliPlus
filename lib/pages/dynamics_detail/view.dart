@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:math';
 
@@ -8,30 +9,40 @@ import 'package:PiliPlus/common/widgets/custom_icon.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'dart:async' show Timer;
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/button/style.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/flutter/dyn_tab_bar.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/flutter/text_field/controller.dart';
 import 'package:PiliPlus/common/widgets/gesture/horizontal_drag_gesture_recognizer.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/pair.dart';
 import 'package:PiliPlus/common/widgets/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/scroll_behavior.dart'
@@ -42,11 +53,15 @@ import 'package:PiliPlus/common/widgets/scroll_behavior.dart';
 =======
 import 'package:PiliPlus/common/widgets/scroll_behavior.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/scroll_behavior.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show ReloadScrollPhysics, platformAlwaysClampingPhysics;
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_to_box_adapter.dart';
 import 'package:PiliPlus/common/widgets/tap_region_surface.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -57,6 +72,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/constants.dart';
 import 'package:PiliPlus/http/dynamics.dart';
 import 'package:PiliPlus/http/loading_state.dart';
@@ -65,12 +84,16 @@ import 'package:PiliPlus/models/dynamics/result.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_page.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/common/dyn/like_list/controller.dart';
 import 'package:PiliPlus/pages/common/dyn/like_list/view.dart';
 import 'package:PiliPlus/pages/common/dyn/repost_list/controller.dart';
@@ -80,6 +103,7 @@ import 'package:PiliPlus/pages/dynamics/widgets/dynamic_panel.dart';
 import 'package:PiliPlus/pages/dynamics_create/view.dart';
 import 'package:PiliPlus/pages/dynamics_detail/controller.dart';
 import 'package:PiliPlus/pages/dynamics_repost/view.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/utils/extension/get_ext.dart';
@@ -92,6 +116,10 @@ import 'package:PiliPlus/utils/extension/get_ext.dart';
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 import 'package:PiliPlus/utils/extension/get_ext.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/extension/context_ext.dart';
+import 'package:PiliPlus/utils/extension/get_ext.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/reply_scheme_helper.dart';
 import 'package:PiliPlus/utils/request_utils.dart';
@@ -112,12 +140,16 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
     with DynReplyLocateStateMixin {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   late final TabController tabController;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
   late final TabController tabController;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  late final TabController tabController;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   late final DynamicDetailController controller;
   late final DynRepostController _repostController;
@@ -143,10 +175,13 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
     super.initState();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final Map args = Get.arguments;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     tabController = TabController(
       length: DynType.values.length,
       initialIndex: DynType.reply.index,
@@ -155,9 +190,12 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 
     final args = Get.arguments;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final item = args['item'] as DynamicItemModel;
     final id = item.idStr.toString();
     if (args['viewComment'] == true || args.containsKey(rootRpIdKey)) {
@@ -185,18 +223,23 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
     _scrollable = null;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     tabController.dispose();
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
     tabController.dispose();
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    tabController.dispose();
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     return SelectionTapRegionSurface(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       /// apply `lib/scripts/scrollable.patch`
@@ -209,6 +252,8 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       isScrolling: () => _scrollable?.shouldIgnorePointer ?? false,
       child: SimpleScaffold(
         appBar: _buildAppBar(),
@@ -217,9 +262,12 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
             child: isPortrait ? _buildPortrait() : _buildHorizontal(),
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
         fab: SlideTransition(
           position: fabAnimation,
@@ -389,6 +437,7 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
     ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     actions: isPortrait
         ? null
         : [ratioWidget(maxWidth), const SizedBox(width: 16)],
@@ -398,6 +447,9 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
     actions: isPortrait ? null : [ratioWidget(), const SizedBox(width: 16)],
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    actions: isPortrait ? null : [ratioWidget(), const SizedBox(width: 16)],
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 
   Widget _buildTabBar() {
@@ -412,6 +464,7 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
         labelPadding: const .symmetric(horizontal: 12),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         dividerColor: theme.colorScheme.outline.withValues(alpha: 0.1),
 =======
         dividerColor: colorScheme.outline.withValues(alpha: 0.1),
@@ -419,6 +472,9 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
         dividerColor: colorScheme.outline.withValues(alpha: 0.1),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        dividerColor: colorScheme.outline.withValues(alpha: 0.1),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         onTap: (value) {
           if (!tabController.indexIsChanging) {
             final positions = PrimaryScrollController.of(context).positions;
@@ -540,6 +596,7 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget _buildPortrait(double padding) {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: padding),
@@ -556,6 +613,8 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   List<Widget> _headerSliverBuilder(
     BuildContext context,
     bool innerBoxIsScrolled,
@@ -572,14 +631,18 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
           appBar: _buildTabBar(),
           body: _buildTabBody(),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       ),
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildHorizontal(double padding) {
@@ -647,6 +710,8 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildHorizontal() {
     return DynLayout(
       left: CustomScrollView(
@@ -676,9 +741,12 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
       foregroundColor: WidgetStatePropertyAll(outline),
       padding: const WidgetStatePropertyAll(.symmetric(horizontal: 15)),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
 
     Widget textIconButton({
@@ -709,6 +777,7 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 
     final dynItem = controller.dynItem;
     final moduleStat = dynItem.modules.moduleStat;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     return Padding(
@@ -818,6 +887,8 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Builder(
       builder: (context) {
         final padding = MediaQuery.viewPaddingOf(context);
@@ -925,14 +996,18 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
         );
       },
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   @override
   Widget buildReplyHeader([bool isPortrait = true]) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final secondary = theme.colorScheme.secondary;
@@ -942,6 +1017,9 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
     final secondary = colorScheme.secondary;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    final secondary = colorScheme.secondary;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final child = Padding(
       padding: const .fromLTRB(12, 2.5, 6, 2.5),
       child: Obx(
@@ -954,22 +1032,29 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
               TextButton.icon(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 style: Style.buttonStyle,
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 style: Style.buttonStyle.copyWith(
                   overlayColor: overlayColor(secondary),
                   foregroundColor: WidgetStatePropertyAll(secondary),
                 ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 onPressed: controller.queryBySort,
                 icon: Icon(Icons.sort, size: 16, color: secondary),
                 label: Text(
                   sortType.descShort,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                   style: TextStyle(fontSize: 13, color: secondary),
@@ -979,6 +1064,9 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
                   style: const TextStyle(fontSize: 13),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  style: const TextStyle(fontSize: 13),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 ),
               ),
             ],
@@ -989,6 +1077,7 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
     return SliverFloatingHeaderWidget(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       backgroundColor: theme.colorScheme.surface,
 =======
       backgroundColor: colorScheme.surface,
@@ -996,6 +1085,9 @@ class _DynamicDetailPageState extends CommonDynPageMultiState<DynamicDetailPage>
 =======
       backgroundColor: colorScheme.surface,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      backgroundColor: colorScheme.surface,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: child,
     );
   }

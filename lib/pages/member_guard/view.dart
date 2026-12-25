@@ -65,6 +65,7 @@ class _MemberGuardState extends State<MemberGuard> {
           slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
@@ -72,6 +73,9 @@ class _MemberGuardState extends State<MemberGuard> {
 =======
             ViewSliverSafeArea.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],
@@ -200,6 +204,7 @@ class _MemberGuardState extends State<MemberGuard> {
           src: BiliUtils.liveGuardPendant(guardLevel),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           getPlaceHolder: () => const SizedBox.shrink(),
 =======
           placeHolder: () => null,
@@ -207,6 +212,9 @@ class _MemberGuardState extends State<MemberGuard> {
 =======
           placeHolder: () => null,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          placeHolder: () => null,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       ],
     );

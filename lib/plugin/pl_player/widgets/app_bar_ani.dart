@@ -7,6 +7,7 @@ class AppBarAni extends StatelessWidget {
     required this.child,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.controller,
 =======
     required this.toolbarAnimCtr,
@@ -14,12 +15,16 @@ class AppBarAni extends StatelessWidget {
 =======
     required this.toolbarAnimCtr,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    required this.toolbarAnimCtr,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.isTop,
     required this.isFullScreen,
     required this.removeSafeArea,
   });
 
   final Widget child;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   final AnimationController controller;
@@ -29,6 +34,9 @@ class AppBarAni extends StatelessWidget {
 =======
   final AnimationController toolbarAnimCtr;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  final AnimationController toolbarAnimCtr;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool isTop;
   final bool isFullScreen;
   final bool removeSafeArea;
@@ -68,6 +76,7 @@ class AppBarAni extends StatelessWidget {
     return SlideTransition(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       position: controller.drive(isTop ? _topPos : _bottomPos),
 =======
       position: toolbarAnimCtr.drive(isTop ? _topPos : _bottomPos),
@@ -75,12 +84,16 @@ class AppBarAni extends StatelessWidget {
 =======
       position: toolbarAnimCtr.drive(isTop ? _topPos : _bottomPos),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      position: toolbarAnimCtr.drive(isTop ? _topPos : _bottomPos),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: DecoratedBox(
         decoration: BoxDecoration(
           gradient: isTop ? _topDecoration : _bottomDecoration,
         ),
         child: removeSafeArea
             ? child
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             : ViewSafeArea(
@@ -90,6 +103,9 @@ class AppBarAni extends StatelessWidget {
 =======
             : ViewSafeArea.only(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            : ViewSafeArea.only(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 left: isFullScreen,
                 right: isFullScreen,
                 child: child,

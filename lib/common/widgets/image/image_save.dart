@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'dart:math' as math;
 
@@ -8,6 +9,10 @@ import 'dart:math' as math;
 import 'dart:math' as math;
 
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'dart:math' as math;
+
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
@@ -19,16 +24,21 @@ import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/utils.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:material_ui/material_ui.dart';
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 const _iconSize = 20.0;
@@ -36,6 +46,8 @@ const _iconSize = 20.0;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 part 'image_save_layout.dart';
 
 const _iconSize = 20.0;
@@ -51,9 +63,12 @@ enum _ImageCoverType {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 void showPgcCover({
   required String? title,
   required String? cover,
@@ -66,6 +81,7 @@ void showPgcCover({
   bvid: bvid,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   orientation: .portrait,
   aspectRatio: Style.aspectRatio3x4,
 =======
@@ -74,6 +90,9 @@ void showPgcCover({
 =======
   type: .portrait,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  type: .portrait,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 );
 
 void imageSaveDialog({
@@ -81,6 +100,7 @@ void imageSaveDialog({
   required String? cover,
   dynamic aid,
   String? bvid,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Orientation orientation = .landscape,
@@ -93,12 +113,17 @@ void imageSaveDialog({
   // ignore: library_private_types_in_public_api
   _ImageCoverType type = .landscape,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  // ignore: library_private_types_in_public_api
+  _ImageCoverType type = .landscape,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }) {
   Get.key.currentState!.push(
     PublishRoute(
       transitionDuration: const Duration(milliseconds: 200),
       pageBuilder: (context, animation, secondaryAnimation) {
         final colorScheme = ColorScheme.of(context);
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         final double width, height;
@@ -201,6 +226,8 @@ void imageSaveDialog({
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         return _ImageCover(
           type: type,
           radius: Style.imgRadius,
@@ -279,9 +306,12 @@ void imageSaveDialog({
               ),
             ],
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ),
         );
       },
@@ -293,6 +323,7 @@ void imageSaveDialog({
     ),
   );
 }
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -375,3 +406,5 @@ class _ImageDecorationPainter extends BoxPainter {
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062

@@ -9,17 +9,22 @@ import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
 import 'package:PiliPlus/common/widgets/video_card/video_card_h.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/video/source_type.dart';
 import 'package:PiliPlus/models/model_hot_video_item.dart';
 import 'package:PiliPlus/models_new/popular/popular_series_one/config.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/pages/popular_series/controller.dart';
@@ -28,6 +33,8 @@ import 'package:PiliPlus/utils/page_utils.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/common/play_all_btn_mixin.dart';
 import 'package:PiliPlus/pages/popular_series/controller.dart';
 import 'package:PiliPlus/utils/device_utils.dart';
@@ -36,9 +43,12 @@ import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/scroll_offset_helper.dart'
     show calcItemCenteredOffset;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -51,12 +61,15 @@ class PopularSeriesPage extends StatefulWidget {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 class _PopularSeriesPageState extends State<PopularSeriesPage> with GridMixin {
   final _controller = Get.put(PopularSeriesController());
 
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 class _PopularSeriesPageState extends State<PopularSeriesPage>
     with GridMixin, PlayAllBtnMixin {
   final _controller = Get.put(PopularSeriesController());
@@ -70,9 +83,12 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Widget build(BuildContext context) {
     return SimpleScaffold(
@@ -92,6 +108,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
           slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             ViewSliverSafeArea(
 =======
             ViewSliverSafeArea.all(
@@ -99,6 +116,9 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
 =======
             ViewSliverSafeArea.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(() => _buildBody(_controller.loadingState.value)),
             ),
           ],
@@ -106,9 +126,12 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
       ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       fab: ViewSafeArea.fab(
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
@@ -145,14 +168,18 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
             }
           : null,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   Widget _buildBody(LoadingState<List<HotVideoItemModel>?> value) {
     switch (value) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       case Loading():
@@ -162,6 +189,9 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
 =======
       case Loading _:
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      case Loading _:
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         return gridSkeleton;
       case Success<List<HotVideoItemModel>?>(:final response):
         Widget sliver;
@@ -173,6 +203,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
               final item = response[index];
               return VideoCardH(
                 videoItem: item,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 onTap: () {
@@ -199,6 +230,10 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
                 onTap: () =>
                     toVideoPage(item, index: index, isPlayAll: isPlayAll.value),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                onTap: () =>
+                    toVideoPage(item, index: index, isPlayAll: isPlayAll.value),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               );
             },
           );
@@ -223,6 +258,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
   }
 
   Widget _buildSeriesList(PopularSeriesConfig config) {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final colorScheme = ColorScheme.of(context);
@@ -296,6 +332,11 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
       behavior: .opaque,
       onTap: _showSeriesList,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    Widget child = GestureDetector(
+      behavior: .opaque,
+      onTap: _showSeriesList,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: Text.rich(
         style: TextStyle(
           height: 1,
@@ -309,6 +350,7 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
             WidgetSpan(
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               alignment: PlaceholderAlignment.middle,
 =======
               alignment: .middle,
@@ -316,6 +358,9 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
 =======
               alignment: .middle,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              alignment: .middle,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               child: Icon(
                 size: 18,
                 Icons.keyboard_arrow_down,
@@ -348,9 +393,12 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
   }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   void _showSeriesList() {
     const kItemExtent = 44.0;
@@ -417,7 +465,10 @@ class _PopularSeriesPageState extends State<PopularSeriesPage>
     ).whenComplete(controller.dispose);
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

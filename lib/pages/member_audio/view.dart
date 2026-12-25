@@ -5,12 +5,16 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/space/space_audio/item.dart';
 import 'package:PiliPlus/pages/member_audio/controller.dart';
@@ -58,6 +62,7 @@ class _MemberAudioState extends State<MemberAudio>
         slivers: [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           SliverPadding(
             padding: EdgeInsets.only(
               bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
@@ -68,6 +73,9 @@ class _MemberAudioState extends State<MemberAudio>
 =======
           ViewSliverSafeArea.bottom(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          ViewSliverSafeArea.bottom(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             sliver: Obx(
               () => _buildBody(colorScheme, _controller.loadingState.value),
             ),

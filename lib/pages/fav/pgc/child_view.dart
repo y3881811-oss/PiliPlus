@@ -6,6 +6,7 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -14,6 +15,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/fav/fav_pgc/list.dart';
 import 'package:PiliPlus/pages/fav/pgc/controller.dart';
@@ -56,11 +61,14 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
     final theme = Theme.of(context);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return PgcLayout(
       body: refreshIndicator(
         onRefresh: _favPgcController.onRefresh,
@@ -68,6 +76,7 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
           controller: _favPgcController.scrollController,
           physics: const AlwaysScrollableScrollPhysics(),
           slivers: [
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             SliverPadding(
@@ -78,6 +87,9 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
 =======
             ViewSliverSafeArea.bottom(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            ViewSliverSafeArea.bottom(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(
                 () => _buildBody(_favPgcController.loadingState.value),
               ),
@@ -93,6 +105,7 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
           duration: const Duration(milliseconds: 150),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           child: Container(
             padding: .only(bottom: padding.bottom),
 =======
@@ -101,6 +114,9 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
 =======
           child: DecoratedBox(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+          child: DecoratedBox(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             decoration: BoxDecoration(
               color: theme.colorScheme.onInverseSurface,
               border: Border(
@@ -110,6 +126,7 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
                 ),
               ),
             ),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
             child: Row(
@@ -182,6 +199,8 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             child: ViewSafeArea.bottom(
               child: Row(
                 children: [
@@ -252,14 +271,18 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
                                   color: theme.colorScheme.onSurfaceVariant,
                                 ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                               ),
                             ),
                           ),
                         ),
                       ),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                     ),
@@ -275,6 +298,11 @@ class _FavPgcChildPageState extends State<FavPgcChildPage>
                 ],
               ),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                  const SizedBox(width: 20),
+                ],
+              ),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ),
         ),

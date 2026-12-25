@@ -2,6 +2,7 @@ import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
@@ -9,6 +10,9 @@ import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 =======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/image/image_save.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
@@ -69,7 +73,11 @@ class SearchArchiveGrpc extends StatelessWidget {
                 cid: arc.firstCid.toInt(),
                 cover: arc.pic,
                 title: titleStr,
+<<<<<<< HEAD
                 isVertical: arc.dimension.isVertical,
+=======
+                dimension: arc.dimension.toDimension,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               );
             },
             child: Padding(
@@ -78,6 +86,7 @@ class SearchArchiveGrpc extends StatelessWidget {
                 vertical: 5,
               ),
               child: Row(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -120,6 +129,8 @@ class SearchArchiveGrpc extends StatelessWidget {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 spacing: 10,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
@@ -149,9 +160,12 @@ class SearchArchiveGrpc extends StatelessWidget {
                     ],
                   ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   content(context, regTitle),
                 ],
               ),

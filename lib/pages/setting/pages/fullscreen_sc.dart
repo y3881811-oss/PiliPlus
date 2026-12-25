@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/custom_icon.dart';
 import 'package:PiliPlus/common/widgets/extra_hittest_stack.dart';
 =======
@@ -13,11 +14,16 @@ import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 import 'package:PiliPlus/common/widgets/extra_hittest_stack.dart';
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/extra_hittest_stack.dart';
+import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/models_new/live/live_superchat/item.dart';
 import 'package:PiliPlus/pages/live_room/superchat/superchat_card.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -26,6 +32,9 @@ import 'package:PiliPlus/utils/global_data.dart';
 =======
 import 'package:PiliPlus/utils/global_data.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/global_data.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
@@ -65,6 +74,7 @@ class _FullScreenScState extends State<FullScreenSc> {
     if (PlatformUtils.isMobile) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       if (Pref.horizontalScreen) {
 =======
       if (GlobalData().horizontalScreen) {
@@ -72,6 +82,9 @@ class _FullScreenScState extends State<FullScreenSc> {
 =======
       if (GlobalData().horizontalScreen) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      if (GlobalData().horizontalScreen) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         fullMode();
       } else {
         portraitUpMode();

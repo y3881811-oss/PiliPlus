@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:io';
 import 'dart:math';
 import 'dart:ui';
@@ -24,6 +25,8 @@ import 'package:PiliPlus/pages/common/publish/publish_route.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'dart:io' show Platform;
 
 import 'package:PiliPlus/common/assets.dart';
@@ -42,9 +45,12 @@ import 'package:PiliPlus/models/common/live/live_contribution_rank_type.dart';
 import 'package:PiliPlus/models_new/live/live_room_info_h5/data.dart';
 import 'package:PiliPlus/models_new/live/live_superchat/item.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/danmaku/danmaku_model.dart';
 import 'package:PiliPlus/pages/fans_medal/controller.dart';
 import 'package:PiliPlus/pages/fans_medal/medal_setting_mixin.dart';
@@ -60,6 +66,7 @@ import 'package:PiliPlus/pages/live_room/widgets/chat_panel.dart';
 import 'package:PiliPlus/pages/live_room/widgets/header_control.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/pages/video/widgets/player_focus.dart';
 import 'package:PiliPlus/pages/webview/view.dart';
 =======
@@ -72,11 +79,17 @@ import 'package:PiliPlus/pages/live_room/widgets/live_player_layout.dart';
 import 'package:PiliPlus/pages/live_room/widgets/live_room_layout.dart';
 import 'package:PiliPlus/pages/video/widgets/player_focus.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/live_room/widgets/live_player_layout.dart';
+import 'package:PiliPlus/pages/live_room/widgets/live_room_layout.dart';
+import 'package:PiliPlus/pages/video/widgets/player_focus.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/plugin/pl_player/controller.dart';
 import 'package:PiliPlus/plugin/pl_player/models/play_status.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/danmaku_options.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
 import 'package:PiliPlus/plugin/pl_player/view/view.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/services/service_locator.dart';
@@ -89,6 +102,8 @@ import 'package:PiliPlus/utils/max_screen_size.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/services/service_locator.dart'
     show videoPlayerServiceHandler;
 import 'package:PiliPlus/utils/android/bindings.g.dart';
@@ -97,15 +112,19 @@ import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:PiliPlus/utils/global_data.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/mobile_observer.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/share_utils.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
@@ -114,10 +133,15 @@ import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/utils/storage.dart';
+import 'package:PiliPlus/utils/storage_key.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/storage_pref.dart';
 import 'package:PiliPlus/utils/theme_utils.dart';
 import 'package:PiliPlus/utils/utils.dart';
 import 'package:cached_network_image_ce/cached_network_image.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:canvas_danmaku/danmaku_screen.dart';
@@ -127,26 +151,35 @@ import 'package:canvas_danmaku/canvas_danmaku.dart';
 =======
 import 'package:canvas_danmaku/canvas_danmaku.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:canvas_danmaku/canvas_danmaku.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:screen_brightness_platform_interface/screen_brightness_platform_interface.dart';
 
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:piliplus_share/resize_image/image.dart';
 import 'package:screen_brightness_platform_interface/screen_brightness_platform_interface.dart';
 
 const _kBtnSize = 34.0;
 const _kBtnIconSize = 22.0;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 const baseWhite = Color(0xFFEEEEEE);
 
 class LiveRoomPage extends StatefulWidget {
@@ -164,6 +197,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
         MedalSettingMixin,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         LiveMedalMixin {
 =======
         LiveMedalMixin,
@@ -173,6 +207,10 @@ class _LiveRoomPageState extends State<LiveRoomPage>
         LiveMedalMixin,
         SingleTickerProviderStateMixin {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        LiveMedalMixin,
+        SingleTickerProviderStateMixin {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late final fullScreenSCWidth = Pref.fullScreenSCWidth;
   PlayOwner get _playOwner => (tag: heroTag, type: null);
   final String heroTag = Utils.generateRandomString(6);
@@ -183,6 +221,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
   @override
   ThemeData get pageTheme => ThemeUtils.darkTheme;
   @override
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   ColorScheme get colorScheme => ThemeUtils.darkTheme.colorScheme;
@@ -196,6 +235,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final colorScheme = ThemeUtils.darkTheme.colorScheme;
   @override
   FansMedalController get medalController => liveController.medalController;
@@ -210,14 +251,18 @@ class _LiveRoomPageState extends State<LiveRoomPage>
   late bool isPortrait;
   late EdgeInsets padding;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
     super.initState();
     addObserverMobile(this);
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     liveController = Get.put(
@@ -230,6 +275,9 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
     liveController = Get.put(LiveRoomController(heroTag), tag: heroTag);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    liveController = Get.put(LiveRoomController(heroTag), tag: heroTag);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     plPlayerController = liveController.plPlayerController
       ..addStatusLister(playerListener);
     _setPlayCallBack();
@@ -255,6 +303,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final size = MediaQuery.sizeOf(context);
     maxWidth = size.width;
     maxHeight = size.height;
@@ -274,6 +323,11 @@ class _LiveRoomPageState extends State<LiveRoomPage>
         ? MediaQuery.isPortraitOf(context)
         : true;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    isPortrait = GlobalData().horizontalScreen
+        ? MediaQuery.isPortraitOf(context)
+        : true;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   void _onPushPopupRoute() {
@@ -328,6 +382,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
       ..danmakuController?.clear()
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       ..stopService()
 =======
       ..stopService(stopTrace: false)
@@ -335,6 +390,9 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
       ..stopService(stopTrace: false)
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      ..stopService(stopTrace: false)
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ..isPlaying = plPlayerController.playerStatus.isPlaying;
     super.didPushNext();
   }
@@ -370,6 +428,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     _toolbarAnimCtr?.dispose();
     _toolbarAnimCtr = null;
@@ -378,6 +437,10 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     _toolbarAnimCtr?.dispose();
     _toolbarAnimCtr = null;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    _toolbarAnimCtr?.dispose();
+    _toolbarAnimCtr = null;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     super.dispose();
   }
 
@@ -389,6 +452,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
           ..refreshMsgIfNeeded()
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
           ..startService(startDM: false);
         plPlayerController.showDanmaku = true;
       }
@@ -397,21 +461,27 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ..startService(startTrace: false, startDM: false);
         plPlayerController.showDanmaku = true;
       }
     } else if (state == .paused) {
       liveController.stopService(stopTrace: false, stopDM: false);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       plPlayerController
         ..showDanmaku = false
         ..danmakuController?.clear();
     }
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   late double maxWidth;
@@ -444,6 +514,11 @@ class _LiveRoomPageState extends State<LiveRoomPage>
   Widget build(BuildContext context) {
     Widget child = Obx(_onBuild);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  @override
+  Widget build(BuildContext context) {
+    Widget child = Obx(_onBuild);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (plPlayerController.keyboardControl) {
       child = PlayerFocus(
         plPlayerController: plPlayerController,
@@ -457,6 +532,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   Widget videoPlayerPanel(
     bool isFullScreen, {
     required double width,
@@ -467,6 +543,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _playerBuilder(Alignment alignment, bool needDm, bool isPipMode) {
     if (liveController.isLoaded.value && plPlayerController.isLive) {
       final roomInfoH5 = liveController.roomInfoH5.value;
@@ -514,9 +592,12 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     bool isPipMode = false,
     Alignment alignment = .center,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     bool needDm = true,
   }) {
     if (liveController.enableFSSC &&
@@ -524,6 +605,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
         !plPlayerController.isDesktopPip) {
       liveController.fsSC.value = null;
     }
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     liveController.isFullScreen = isFullScreen;
@@ -579,6 +661,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget player = Obx(
       () => LivePlayerLayout(
         scWidth: fullScreenSCWidth,
@@ -594,9 +678,12 @@ class _LiveRoomPageState extends State<LiveRoomPage>
           Positioned.fill(child: player),
           if (isFullScreen) ...[
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             Positioned(
               top: 50,
               right: 0,
@@ -605,6 +692,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
                   final item = SuperChatItem.random;
                   liveController
                     ..fsSC.value = item
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                     ..addDm(item);
@@ -616,6 +704,10 @@ class _LiveRoomPageState extends State<LiveRoomPage>
                     ..addDm(item)
                     ..superChatMsg.insert(0, item);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                    ..addDm(item)
+                    ..superChatMsg.insert(0, item);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 },
                 child: const Text('add superchat'),
               ),
@@ -624,6 +716,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
               right: 0,
               top: 90,
               child: TextButton(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 onPressed: () {
@@ -635,10 +728,14 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
                 onPressed: () => liveController.fsSC.value = null,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                onPressed: () => liveController.fsSC.value = null,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 child: const Text('remove superchat'),
               ),
             ),
           ],
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
           Positioned(
@@ -834,6 +931,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ],
       );
     }
@@ -959,13 +1058,17 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     }
     return const SizedBox.shrink();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   Widget get onlineWidget => GestureDetector(
     onTap: _showRank,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     child: Obx(() {
@@ -983,6 +1086,9 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
     child: Obx(_onlineBuilder),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    child: Obx(_onlineBuilder),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   );
 
   void _showRank() {
@@ -990,16 +1096,20 @@ class _LiveRoomPageState extends State<LiveRoomPage>
       _onPushPopupRoute();
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       final heightFactor = PlatformUtils.isMobile && !isPortrait ? 1.0 : 0.7;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       showModalBottomSheet(
         context: context,
         useSafeArea: true,
         clipBehavior: .hardEdge,
         isScrollControlled: true,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         constraints: const BoxConstraints(maxWidth: 450),
@@ -1014,6 +1124,10 @@ class _LiveRoomPageState extends State<LiveRoomPage>
         constraints: const BoxConstraints(),
         builder: (context) => ModalBottomSheetLayout.all(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        constraints: const BoxConstraints(),
+        builder: (context) => ModalBottomSheetLayout.all(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: ContributionRankPanel(
             ruid: ruid,
             roomId: liveController.roomId,
@@ -1023,6 +1137,7 @@ class _LiveRoomPageState extends State<LiveRoomPage>
     }
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   PreferredSizeWidget _buildAppBar(bool isFullScreen) {
@@ -1205,6 +1320,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget _buildTitle() {
     final roomInfoH5 = liveController.roomInfoH5.value;
     if (roomInfoH5 == null) return const SizedBox.shrink();
@@ -1284,14 +1401,18 @@ class _LiveRoomPageState extends State<LiveRoomPage>
             itemBuilder: (context) => _menuItems,
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       ],
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBodyH(bool isFullScreen) {
@@ -1507,6 +1628,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   List<PopupMenuItem> get _menuItems => [
     PopupMenuItem(
       height: 40,
@@ -1666,14 +1789,18 @@ class _LiveRoomPageState extends State<LiveRoomPage>
                 ],
               ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ),
         ),
       ),
     );
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     if (liveController.showSuperChat) {
@@ -1701,6 +1828,8 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Stack(
       clipBehavior: .none,
       children: [
@@ -1784,9 +1913,12 @@ class _LiveRoomPageState extends State<LiveRoomPage>
 
   static WidgetStateProperty<Color?>? _overlayColor(ColorScheme colorScheme) =>
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       WidgetStateProperty.resolveWith((Set<WidgetState> states) {
         final color = states.contains(WidgetState.selected)
             ? colorScheme.primary
@@ -1874,6 +2006,7 @@ class _RenderBorderIndicator extends RenderBox {
       ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       borderRadius: BorderRadius.only(
 =======
       borderRadius: .only(
@@ -1881,6 +2014,9 @@ class _RenderBorderIndicator extends RenderBox {
 =======
       borderRadius: .only(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      borderRadius: .only(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         topLeft: _isLeft ? _radius : .zero,
         topRight: _isLeft ? .zero : _radius,
       ),
@@ -1898,11 +2034,14 @@ class LiveDanmaku extends StatefulWidget {
   final bool isFullScreen;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Size size;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   const LiveDanmaku({
     super.key,
@@ -1912,11 +2051,14 @@ class LiveDanmaku extends StatefulWidget {
     required this.isFullScreen,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.size,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   });
 
   @override
@@ -1944,6 +2086,7 @@ class _LiveDanmakuState extends State<LiveDanmaku> {
     final option = DanmakuOptions.get(notFullscreen: widget.notFullscreen);
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Obx(
       () => AnimatedOpacity(
         opacity: plPlayerController.enableShowLiveDanmaku.value
@@ -1962,14 +2105,19 @@ class _LiveDanmakuState extends State<LiveDanmaku> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return DanmakuScreen<DanmakuExtra>(
       createdController: (e) => widget.liveRoomController.danmakuController =
           plPlayerController.danmakuController = e,
       option: option,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 }

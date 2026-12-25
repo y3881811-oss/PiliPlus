@@ -14,6 +14,7 @@ class BottomControl extends StatelessWidget {
     super.key,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.maxWidth,
     required this.isFullScreen,
     required this.animCtr,
@@ -25,11 +26,16 @@ class BottomControl extends StatelessWidget {
     required this.isFullScreen,
     required this.toolbarAnimCtr,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    required this.isFullScreen,
+    required this.toolbarAnimCtr,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.controller,
     required this.buildBottomControl,
     required this.videoDetailController,
   });
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   final double maxWidth;
@@ -43,6 +49,10 @@ class BottomControl extends StatelessWidget {
   final bool isFullScreen;
   final AnimationController toolbarAnimCtr;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  final bool isFullScreen;
+  final AnimationController toolbarAnimCtr;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final PlPlayerController controller;
   final ValueGetter<Widget> buildBottomControl;
   final VideoDetailController videoDetailController;
@@ -73,6 +83,7 @@ class BottomControl extends StatelessWidget {
   void _onHover(double dx, int seconds) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (animCtr.isAnimating) return;
 =======
     if (toolbarAnimCtr.isAnimating) return;
@@ -80,6 +91,9 @@ class BottomControl extends StatelessWidget {
 =======
     if (toolbarAnimCtr.isAnimating) return;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    if (toolbarAnimCtr.isAnimating) return;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (controller.isSeeking.rawValue) return;
     controller
       ..hoverDx = dx

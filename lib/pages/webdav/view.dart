@@ -3,6 +3,7 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_insets_safe_area.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
@@ -11,6 +12,10 @@ import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/view_safe_area.dart';
+import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/webdav/webdav.dart';
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
@@ -49,6 +54,7 @@ class _WebDavSettingPageState extends State<WebDavSettingPage> {
   @override
   Widget build(BuildContext context) {
     final showAppBar = widget.showAppBar;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     final padding = MediaQuery.viewPaddingOf(context);
@@ -132,6 +138,8 @@ class _WebDavSettingPageState extends State<WebDavSettingPage> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return SimpleScaffold(
       appBar: showAppBar ? AppBar(title: const Text('WebDAV 设置')) : null,
       body: ViewInsetsSafeArea(
@@ -216,13 +224,17 @@ class _WebDavSettingPageState extends State<WebDavSettingPage> {
                 ],
               ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ],
         ),
       ),
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
       fab: Padding(
@@ -233,14 +245,19 @@ class _WebDavSettingPageState extends State<WebDavSettingPage> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       fab: ViewSafeArea.bottom(
         right: showAppBar,
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: ViewInsetsSafeArea(
           child: FloatingActionButton(
             child: const Icon(Icons.save),

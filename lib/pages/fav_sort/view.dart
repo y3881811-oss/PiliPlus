@@ -29,9 +29,12 @@ class _FavSortPageState extends State<FavSortPage> with ReorderMixin {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late EdgeInsets padding;
 
   @override
@@ -43,9 +46,12 @@ class _FavSortPageState extends State<FavSortPage> with ReorderMixin {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void onLoadMore() {
     if (_favDetailController.isEnd) {
       return;
@@ -121,6 +127,7 @@ class _FavSortPageState extends State<FavSortPage> with ReorderMixin {
       physics: const AlwaysScrollableScrollPhysics(),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       padding:
           MediaQuery.viewPaddingOf(context).copyWith(top: 0) +
           const EdgeInsets.only(bottom: 100),
@@ -130,6 +137,9 @@ class _FavSortPageState extends State<FavSortPage> with ReorderMixin {
 =======
       padding: padding,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      padding: padding,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       itemCount: sortList.length,
       itemBuilder: (context, index) {
         final item = sortList[index];

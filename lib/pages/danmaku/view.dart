@@ -10,11 +10,14 @@ import 'package:PiliPlus/utils/danmaku_utils.dart';
 import 'package:canvas_danmaku/canvas_danmaku.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:get/get.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:material_ui/material_ui.dart';
 
 /// 传入播放器控制器，监听播放进度，加载对应弹幕
@@ -26,11 +29,14 @@ class PlDanmaku extends StatefulWidget {
   final bool isFileSource;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final Size size;
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   const PlDanmaku({
     super.key,
@@ -41,11 +47,14 @@ class PlDanmaku extends StatefulWidget {
     required this.isFileSource,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     required this.size,
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   });
 
   @override
@@ -97,6 +106,7 @@ class _PlDanmakuState extends State<PlDanmaku> {
     }
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
     if (widget.cid != oldWidget.cid) {
       _plDanmakuController.reset(widget.cid);
@@ -107,6 +117,11 @@ class _PlDanmakuState extends State<PlDanmaku> {
       _plDanmakuController.reset(widget.cid);
     }
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    if (widget.cid != oldWidget.cid) {
+      _plDanmakuController.reset(widget.cid);
+    }
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   // 播放器状态监听
@@ -206,6 +221,7 @@ class _PlDanmakuState extends State<PlDanmaku> {
     );
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     return Obx(
       () => AnimatedOpacity(
         opacity: playerController.enableShowDanmaku.value
@@ -223,15 +239,20 @@ class _PlDanmakuState extends State<PlDanmaku> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return DanmakuScreen<DanmakuExtra>(
       createdController: (e) {
         playerController.danmakuController = _controller = e;
       },
       option: option,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 }

@@ -1,10 +1,13 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'package:PiliPlus/common/widgets/self_sized_horizontal_list.dart';
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/sliver/sliver_pinned_header.dart';
 import 'package:PiliPlus/models/common/member/archive_order_type_web.dart';
 import 'package:PiliPlus/models_new/member/search_archive/data.dart';
@@ -57,9 +60,12 @@ class _MemberVideoWebState
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late double tagHeight;
 
   @override
@@ -69,14 +75,18 @@ class _MemberVideoWebState
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Widget? buildTags(ColorScheme colorScheme) {
     if (controller.tags case final tags?) {
       return SliverPinnedHeader(
         backgroundColor: colorScheme.surface,
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         child: SelfSizedHorizontalList(
@@ -105,6 +115,8 @@ class _MemberVideoWebState
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: SizedBox(
           height: tagHeight,
           child: ListView.separated(
@@ -134,9 +146,12 @@ class _MemberVideoWebState
             separatorBuilder: (_, _) => const SizedBox(width: 10),
           ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       );
     }

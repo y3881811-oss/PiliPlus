@@ -81,6 +81,7 @@ class VideoReplyReplyPanel extends CommonSlidePage {
         ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         body: ViewSafeArea(
 =======
         body: ViewSafeArea.horizontal(
@@ -88,6 +89,9 @@ class VideoReplyReplyPanel extends CommonSlidePage {
 =======
         body: ViewSafeArea.horizontal(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        body: ViewSafeArea.horizontal(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: VideoReplyReplyPanel(
             enableSlide: false,
             oid: oid,
@@ -234,6 +238,7 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
             replyLevel: 2,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             needDivider: false,
 =======
             needsDivider: false,
@@ -241,6 +246,9 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
 =======
             needsDivider: false,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            needsDivider: false,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             onReply: (replyItem) => controller.onReply(replyItem, index: -1),
             upMid: widget.upMid ?? controller.upMid,
             onCheckReply: controller.onCheckReply,
@@ -314,6 +322,7 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
               },
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               icon: const Icon(
                 Icons.view_comfortable_outlined,
                 size: 22,
@@ -324,11 +333,15 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
 =======
               icon: const Icon(Icons.view_comfortable_outlined, size: 22),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+              icon: const Icon(Icons.view_comfortable_outlined, size: 22),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               color: colorScheme.outline,
               tooltip: '线程化展示',
             ),
             Expanded(
               child: Obx(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
                 () => LinearProgressIndicator(
@@ -341,6 +354,8 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 () {
                   final progress = controller.progress.value;
                   if (controller.replyTree.rawValue != null ||
@@ -357,9 +372,12 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
                   );
                 },
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
             TextButton.icon(
@@ -409,6 +427,7 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
                 onCheckReply: controller.onCheckReply,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
                 needDivider: false,
 =======
                 needsDivider: false,
@@ -416,6 +435,9 @@ class _VideoReplyReplyPanelState extends State<VideoReplyReplyPanel>
 =======
                 needsDivider: false,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+                needsDivider: false,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 depth: node.depth,
                 reason: node.reason,
                 onReply: (reply) => controller.onReplyByTreeNode(index, reply),

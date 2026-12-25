@@ -44,16 +44,21 @@ class _SuperChatCardState extends State<SuperChatCard> {
   RxInt? _remains;
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
   late SuperChatItem item;
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
   late SuperChatItem item;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  late SuperChatItem item;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
     super.initState();
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     if (!widget.persistentSC) {
@@ -72,6 +77,8 @@ class _SuperChatCardState extends State<SuperChatCard> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _init();
   }
 
@@ -99,13 +106,17 @@ class _SuperChatCardState extends State<SuperChatCard> {
     } else {
       _remove();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
   }
 
   void _remove() {
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -120,6 +131,8 @@ class _SuperChatCardState extends State<SuperChatCard> {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     WidgetsBinding.instance.addPostFrameCallback(
       (_) => Timer(const Duration(seconds: 1), _onRemove),
     );
@@ -129,9 +142,12 @@ class _SuperChatCardState extends State<SuperChatCard> {
     item.expired = true;
     widget.onRemove?.call();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   void _callback(_) {
@@ -179,7 +195,10 @@ class _SuperChatCardState extends State<SuperChatCard> {
         PopupMenuItem(
           height: 38,
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           onTap: () => Utils.copyText(item.message),
           child: const Text(
             '复制 SC 文本',
@@ -188,7 +207,10 @@ class _SuperChatCardState extends State<SuperChatCard> {
         ),
         PopupMenuItem(
           height: 38,
+<<<<<<< HEAD
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           onTap: () => Utils.copyText(Utils.jsonEncoder.convert(item.toJson())),
           child: const Text(
             '复制 SC 信息',
@@ -226,6 +248,7 @@ class _SuperChatCardState extends State<SuperChatCard> {
   Widget build(BuildContext context) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     return _build(item: widget.item, remains: _remains, showMenu: _showMenu);
 =======
     return _build(item: item, remains: _remains, showMenu: _showMenu);
@@ -233,6 +256,9 @@ class _SuperChatCardState extends State<SuperChatCard> {
 =======
     return _build(item: item, remains: _remains, showMenu: _showMenu);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    return _build(item: item, remains: _remains, showMenu: _showMenu);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 }
 
@@ -313,6 +339,7 @@ Widget _build({
     ),
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     padding: const EdgeInsets.all(8),
 =======
     height: _kTopHeight,
@@ -322,6 +349,10 @@ Widget _build({
     height: _kTopHeight,
     padding: const EdgeInsets.all(_kTopPadding),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    height: _kTopHeight,
+    padding: const EdgeInsets.all(_kTopPadding),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     child: Row(
       spacing: 12,
       children: [
@@ -395,6 +426,7 @@ Widget _build({
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 Widget _avatar(String face, String? faceFrame) {
   const size = 45.0;
   final avatar = NetworkImgLayer(
@@ -404,6 +436,8 @@ Widget _avatar(String face, String? faceFrame) {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 const _kAvatarSize = 45.0;
 const _kTopPadding = 8.0;
 const _kTopHeight = _kAvatarSize + 2 * _kTopPadding;
@@ -414,13 +448,17 @@ Widget _avatar(String face, String? faceFrame) {
     width: _kAvatarSize,
     height: _kAvatarSize,
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     type: .avatar,
   );
   if (faceFrame != null && faceFrame.isNotEmpty) {
     const ratio = 1.16;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     const pendantSize = size * ratio;
@@ -433,6 +471,10 @@ Widget _avatar(String face, String? faceFrame) {
     const pendantSize = _kAvatarSize * ratio;
     const offset = ((1 - ratio) * _kAvatarSize) / 2;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    const pendantSize = _kAvatarSize * ratio;
+    const offset = ((1 - ratio) * _kAvatarSize) / 2;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Stack(
       clipBehavior: .none,
       alignment: .center,
@@ -447,6 +489,7 @@ Widget _avatar(String face, String? faceFrame) {
             src: faceFrame,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
             getPlaceHolder: () => const SizedBox.shrink(),
 =======
             placeHolder: () => null,
@@ -454,6 +497,9 @@ Widget _avatar(String face, String? faceFrame) {
 =======
             placeHolder: () => null,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+            placeHolder: () => null,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ),
         ),
       ],

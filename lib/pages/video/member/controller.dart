@@ -13,12 +13,15 @@ class HorizontalMemberPageController
     extends CommonListController<SpaceArchiveData, SpaceArchiveItem> {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   HorizontalMemberPageController({this.mid, required this.currAid});
 
   dynamic mid;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   HorizontalMemberPageController({
     required this.mid,
     required this.currAid,
@@ -26,9 +29,12 @@ class HorizontalMemberPageController
 
   late int mid;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   final Rx<LoadingState<MemberInfoModel>> userState =
       LoadingState<MemberInfoModel>.loading().obs;

@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:math';
 
 import 'package:PiliPlus/common/widgets/fractionally_sized_box.dart';
@@ -15,6 +16,11 @@ import 'package:PiliPlus/common/widgets/image_viewer/gallery_viewer.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero_dialog_route.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/common/widgets/image_viewer/gallery_viewer.dart';
+import 'package:PiliPlus/common/widgets/image_viewer/hero_dialog_route.dart';
+import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/im.dart';
 import 'package:PiliPlus/http/dynamics.dart';
 import 'package:PiliPlus/http/loading_state.dart';
@@ -33,12 +39,16 @@ import 'package:PiliPlus/pages/fav_panel/view.dart';
 import 'package:PiliPlus/pages/share/view.dart';
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 import 'package:PiliPlus/pages/video/widgets/video_bottom_sheet_layout.dart';
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 import 'package:PiliPlus/pages/video/widgets/video_bottom_sheet_layout.dart';
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+import 'package:PiliPlus/pages/video/widgets/video_bottom_sheet_layout.dart';
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/android/android_helper.dart';
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/extension/get_ext.dart';
@@ -180,6 +190,7 @@ abstract final class PageUtils {
       isScrollControlled: true,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       constraints: BoxConstraints(
         maxWidth: min(640, MediaQuery.shortestSideOf(context)),
       ),
@@ -189,11 +200,15 @@ abstract final class PageUtils {
 =======
       constraints: const BoxConstraints(),
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      constraints: const BoxConstraints(),
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       builder: (BuildContext context) {
         final maxChildSize =
             PlatformUtils.isMobile && !MediaQuery.isPortraitOf(context)
             ? 1.0
             : 0.7;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         return DraggableScrollableSheet(
@@ -203,6 +218,9 @@ abstract final class PageUtils {
 =======
         final child = DraggableScrollableSheet(
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        final child = DraggableScrollableSheet(
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           minChildSize: 0,
           maxChildSize: 1,
           snap: true,
@@ -218,16 +236,21 @@ abstract final class PageUtils {
         );
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
         return ModalBottomSheetLayout.width(child: child);
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
         return ModalBottomSheetLayout.width(child: child);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+        return ModalBottomSheetLayout.width(child: child);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       },
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   static void reportVideo(int aid) {
@@ -237,6 +260,9 @@ abstract final class PageUtils {
 =======
   static void reportVideo(Object aid) {
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  static void reportVideo(Object aid) {
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Get.toNamed(
       '/webview',
       parameters: {'url': 'https://www.bilibili.com/appeal/?avid=$aid'},
@@ -514,6 +540,7 @@ abstract final class PageUtils {
     required Widget child,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     ValueGetter<EdgeInsets>? padding,
 =======
     double padding = 0,
@@ -521,6 +548,9 @@ abstract final class PageUtils {
 =======
     double padding = 0,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+    double padding = 0,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     double maxWidth = 500,
   }) {
     if (!context.mounted) {
@@ -528,6 +558,7 @@ abstract final class PageUtils {
     }
     return Get.key.currentState!.push(
       PublishRoute(
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
         pageBuilder: (context, animation, secondaryAnimation) {
@@ -548,6 +579,8 @@ abstract final class PageUtils {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         pageBuilder: (_, _, _) => SafeArea(
           child: VideoSheetLayout(
             maxWidth: maxWidth,
@@ -556,9 +589,12 @@ abstract final class PageUtils {
           ),
         ),
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         transitionDuration: const Duration(milliseconds: 350),
         transitionBuilder: (context, animation, secondaryAnimation, child) {
           final begin = MediaQuery.isPortraitOf(context)
@@ -607,7 +643,10 @@ abstract final class PageUtils {
     int? progress, // milliseconds
     Map? extraArguments,
     bool off = false,
+<<<<<<< HEAD
     bool isVertical = false,
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Dimension? dimension,
     int? rootRpId,
     int? secondRpId,
@@ -623,7 +662,11 @@ abstract final class PageUtils {
       'title': ?title,
       'progress': ?progress,
       'videoType': videoType,
+<<<<<<< HEAD
       'isVertical': dimension?.isVertical ?? isVertical,
+=======
+      'dimension': ?dimension,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       'heroTag': Utils.makeHeroTag(cid),
       rootRpIdKey: ?rootRpId,
       secondRpIdKey: ?secondRpId,

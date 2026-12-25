@@ -1,11 +1,14 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 import 'dart:async';
 import 'dart:math' as math;
 import 'dart:math' show max;
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 /*
  * This file is part of PiliPlus
  *
@@ -26,13 +29,17 @@ import 'dart:math' show max;
 import 'dart:async' show Timer;
 import 'dart:math' as math;
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/assets.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:PiliPlus/pages/common/publish/publish_route.dart';
@@ -42,6 +49,8 @@ import 'package:PiliPlus/utils/extension/widget_ext.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/simple_visibility.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/pages/common/publish/publish_route.dart';
@@ -49,13 +58,17 @@ import 'package:PiliPlus/utils/colors.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/size_ext.dart';
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/global_data.dart';
 import 'package:PiliPlus/utils/storage.dart';
 import 'package:PiliPlus/utils/storage_key.dart';
 import 'package:PiliPlus/utils/storage_pref.dart';
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 import 'package:get/get.dart';
@@ -64,6 +77,8 @@ import 'package:material_ui/material_ui.dart';
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
@@ -71,9 +86,12 @@ import 'package:material_ui/material_ui.dart';
 part 'layout.dart';
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 typedef OnPayCoin = Function(int coin, bool coinWithLike);
 
 class PayCoinsPage extends StatefulWidget {
@@ -121,11 +139,14 @@ class _PayCoinsPageState extends State<PayCoinsPage>
     with TickerProviderStateMixin {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   late final _key = GlobalKey();
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late final _hasCopyright = widget.hasCopyright;
   late bool _isPaying = false;
   PageController? _controller;
@@ -175,6 +196,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
   Color _getPayFilter(int index) =>
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       _canPay(index) ? Colors.transparent : const Color(0x66000000);
 =======
       _canPay(index) ? Colors.transparent : Colours.black40;
@@ -182,6 +204,9 @@ class _PayCoinsPageState extends State<PayCoinsPage>
 =======
       _canPay(index) ? Colors.transparent : Colours.black40;
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      _canPay(index) ? Colors.transparent : Colours.black40;
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void initState() {
@@ -264,6 +289,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
   Widget build(BuildContext context) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     final size = MediaQuery.sizeOf(context);
     final isPortrait = size.isPortrait;
     return isPortrait
@@ -276,6 +302,8 @@ class _PayCoinsPageState extends State<PayCoinsPage>
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget child = Column(
       mainAxisSize: .min,
       crossAxisAlignment: .start,
@@ -476,9 +504,12 @@ class _PayCoinsPageState extends State<PayCoinsPage>
     }
     return _PayCoinsLayout(child: child);
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   Widget _buildCoinWidget(int index, double factor) {
@@ -535,6 +566,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
       onVerticalDragCancel: canPay ? _onDragEnd : null,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       behavior: HitTestBehavior.opaque,
 =======
       behavior: .opaque,
@@ -542,6 +574,9 @@ class _PayCoinsPageState extends State<PayCoinsPage>
 =======
       behavior: .opaque,
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      behavior: .opaque,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: ScaleTransition(
         scale: _scale22Controller,
         child: SlideTransition(
@@ -561,6 +596,7 @@ class _PayCoinsPageState extends State<PayCoinsPage>
     );
   }
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   Widget _buildBody(bool isV) => Stack(
@@ -773,6 +809,8 @@ class _PayCoinsPageState extends State<PayCoinsPage>
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late bool _isHorizontal = true;
   DragStartDetails? _downPos;
   void _onDragDown(DragStartDetails detail) => _downPos = detail;

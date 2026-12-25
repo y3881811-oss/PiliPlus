@@ -14,18 +14,31 @@ class LoginAccountAdapter extends TypeAdapter<LoginAccount> {
       for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
     };
     return LoginAccount(
+<<<<<<< HEAD
       fields[0] as DefaultCookieJar,
       fields[1] as String?,
       fields[2] as String?,
       (fields[3] as List?)?.cast<AccountType>().toSet(),
       fields[4] as String?,
+=======
+      cookieJar: fields[0] as DefaultCookieJar,
+      accessKey: fields[1] as String?,
+      refresh: fields[2] as String?,
+      type: (fields[3] as List?)?.cast<AccountType>().toSet(),
+      buvid: fields[4] as String?,
+      expiresIn: fields[5] as int?,
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   @override
   void write(BinaryWriter writer, LoginAccount obj) {
     writer
+<<<<<<< HEAD
       ..writeByte(5)
+=======
+      ..writeByte(6)
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ..writeByte(0)
       ..write(obj.cookieJar)
       ..writeByte(1)
@@ -35,7 +48,13 @@ class LoginAccountAdapter extends TypeAdapter<LoginAccount> {
       ..writeByte(3)
       ..write(obj.type.toList())
       ..writeByte(4)
+<<<<<<< HEAD
       ..write(obj.buvid);
+=======
+      ..write(obj.buvid)
+      ..writeByte(5)
+      ..write(obj.expiresIn);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override

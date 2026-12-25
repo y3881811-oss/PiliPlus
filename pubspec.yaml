@@ -17,6 +17,7 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
 # update when release
+<<<<<<< HEAD
 version: 2.2.1+1
 
 environment:
@@ -32,6 +33,13 @@ environment:
   sdk: ">=3.14.0"
   flutter: 3.50.4
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+version: 2.2.2+1
+
+environment:
+  sdk: ">=3.14.0"
+  flutter: 3.50.4
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -63,6 +71,7 @@ dependencies:
   battery_plus: ^7.0.0
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   brotli: ^0.6.0
 =======
   brotli: ^1.1.0
@@ -70,6 +79,9 @@ dependencies:
 =======
   brotli: ^1.1.0
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  brotli: ^1.1.0
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   cached_network_image_ce:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_cached_network_image_ce.git
@@ -126,6 +138,7 @@ dependencies:
       ref: master
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   flutter_staggered_grid_view: ^0.7.0
 =======
   flutter_staggered_grid_view: ^0.8.0
@@ -133,6 +146,9 @@ dependencies:
 =======
   flutter_staggered_grid_view: ^0.8.0
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  flutter_staggered_grid_view: ^0.9.0
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   flutter_svg: ^2.0.14
   flutter_volume_controller: ^2.0.0
   font_awesome_flutter:
@@ -148,6 +164,7 @@ dependencies:
   http2: ^2.3.1
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   image_cropper: ^13.0.0
 =======
   image_cropper: ^14.0.0
@@ -155,6 +172,9 @@ dependencies:
 =======
   image_cropper: ^14.0.0
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  image_cropper: ^14.0.0
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   image_picker: ^1.1.2
   intl: ^0.20.2
   jni: ^1.0.0
@@ -168,16 +188,20 @@ dependencies:
       ref: const
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   material_new_shapes: ^1.0.0
 =======
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   material_ui: ^1.0.0
   media_kit: 1.1.11
   media_kit_libs_video: 1.0.5
   media_kit_video: 1.2.5
   mime: ^2.0.0
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   nativeapi: ^0.5.2
@@ -187,6 +211,9 @@ dependencies:
 =======
   nativeapi: ^0.6.3
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  nativeapi: ^0.6.3
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   native_device_orientation:
     git:
       url: https://github.com/bggRGjQaUbCoE/flutter_native_device_orientation.git
@@ -201,22 +228,29 @@ dependencies:
   permission_handler_platform_interface: ^4.4.0
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   piliplus_share:
     git:
       url: https://github.com/bggRGjQaUbCoE/piliplus_share.git
       ref: main
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   pretty_qr_code: ^3.3.0
   protobuf: ^6.0.0
   re_highlight: ^0.0.3
   saver_gallery: ^5.0.2
   screen_brightness_platform_interface: ^2.1.0
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   screen_retriever: ^0.3.0
@@ -226,6 +260,9 @@ dependencies:
 =======
   screen_retriever: ^0.4.2
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  screen_retriever: ^0.4.2
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   share_plus: ^13.1.0
   stream_transform: ^2.1.1
   super_sliver_list:
@@ -235,6 +272,7 @@ dependencies:
   synchronized: ^3.3.0
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   tray_manager: ^0.8.0
 =======
   tray_manager: ^0.9.2
@@ -242,6 +280,9 @@ dependencies:
 =======
   tray_manager: ^0.9.2
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  tray_manager: ^0.9.2
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   url_launcher: ^6.3.1
   uuid: ^4.5.1
   vector_math: ^2.2.0
@@ -256,6 +297,7 @@ dependencies:
   win32: ^6.3.0
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   window_manager: ^0.6.0
 =======
   window_manager: ^0.7.2
@@ -263,6 +305,9 @@ dependencies:
 =======
   window_manager: ^0.7.2
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+  window_manager: ^0.7.2
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 dependency_overrides:
   flutter_inappwebview_android:

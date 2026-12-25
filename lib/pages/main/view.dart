@@ -74,6 +74,7 @@ class _MainAppState extends PopScopeState<MainApp>
     if (!_mainController.useSideBar) {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
       _mainController.useBottomNav = MediaQuery.isPortraitOf(context);
 =======
       _mainController.isPortrait = MediaQuery.isPortraitOf(context);
@@ -81,6 +82,9 @@ class _MainAppState extends PopScopeState<MainApp>
 =======
       _mainController.isPortrait = MediaQuery.isPortraitOf(context);
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+      _mainController.isPortrait = MediaQuery.isPortraitOf(context);
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
   }
 

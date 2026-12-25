@@ -21,6 +21,7 @@ class PlDanmakuController {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   final int _cid;
   final PlPlayerController _plPlayerController;
   final bool _mergeDanmaku;
@@ -34,6 +35,8 @@ class PlDanmakuController {
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool _mergeDanmaku;
   final bool _isFileSource;
   late final _isLogin = Accounts.main.isLogin;
@@ -43,9 +46,12 @@ class PlDanmakuController {
   late final Set<int> _requestedSeg = HashSet();
   late final Map<int, List<DanmakuElem>> _dmSegMap = HashMap();
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   void dispose() {
     _dmSegMap.clear();
@@ -54,9 +60,12 @@ class PlDanmakuController {
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void reset(int cid) {
     _cid = cid;
     _dmSegMap.clear();
@@ -64,9 +73,12 @@ class PlDanmakuController {
   }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
 =======
 >>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
+=======
+>>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Future<void> queryDanmaku(int segmentIndex) async {
     if (_isFileSource) {
       return;

@@ -1,18 +1,6 @@
 import 'dart:math' show max;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/custom_icon.dart';
-=======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/setting/models/model.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/filtering_text.dart';
@@ -33,11 +21,7 @@ List<SettingsModel> get dmSettings => [
     setKey: SettingBoxKey.enableShowDanmaku,
     defaultVal: true,
   ),
-<<<<<<< HEAD
-  if (PlatformUtils.isMobile)
-=======
   if (PlatformUtils.isMobile) ...[
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     const SwitchModel(
       title: '启用点击弹幕',
       subtitle: '点击弹幕悬停，支持点赞、复制、举报操作',
@@ -45,8 +29,6 @@ List<SettingsModel> get dmSettings => [
       setKey: SettingBoxKey.enableTapDm,
       defaultVal: true,
     ),
-<<<<<<< HEAD
-=======
     const SwitchModel(
       title: '双指双击开关弹幕',
       subtitle: '播放页双指双击屏幕快捷开启或关闭弹幕',
@@ -55,7 +37,6 @@ List<SettingsModel> get dmSettings => [
       defaultVal: true,
     ),
   ],
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   NormalModel(
     title: '弹幕行高',
     subtitle: '默认1.6',

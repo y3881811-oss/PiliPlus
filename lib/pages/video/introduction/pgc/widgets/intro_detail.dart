@@ -3,18 +3,7 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show tabBarScrollPhysics;
 import 'package:PiliPlus/common/widgets/selection_text.dart';
 import 'package:PiliPlus/common/widgets/stat/stat.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models/common/stat_type.dart';
 import 'package:PiliPlus/models_new/pgc/pgc_info_model/result.dart';
 import 'package:PiliPlus/models_new/video/video_tag/data.dart';
@@ -128,105 +117,6 @@ class _IntroDetailState extends State<PgcIntroPanel>
     final TextStyle textStyle = TextStyle(
       color: theme.colorScheme.onSurfaceVariant,
     );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    return ListView(
-      controller: _controller,
-      physics: const AlwaysScrollableScrollPhysics(),
-      padding: EdgeInsets.only(
-        left: 14,
-        right: 14,
-        top: 14,
-        bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
-      ),
-      children: [
-        SelectionText(
-          widget.item.title!,
-          style: const TextStyle(fontSize: 16),
-        ),
-        const SizedBox(height: 4),
-        Row(
-          spacing: 6,
-          children: [
-            StatWidget(
-              type: StatType.play,
-              value: widget.item.stat!.view,
-            ),
-            StatWidget(
-              type: StatType.danmaku,
-              value: widget.item.stat!.danmaku,
-            ),
-          ],
-        ),
-        const SizedBox(height: 4),
-        Row(
-          spacing: 6,
-          children: [
-            if (widget.item.areas?.isNotEmpty ?? false)
-              Text(
-                widget.item.areas!.first.name!,
-                style: smallTitle,
-              ),
-            Text(
-              widget.item.publish!.pubTimeShow!,
-              style: smallTitle,
-            ),
-            Text(
-              widget.item.newEp!.desc!,
-              style: smallTitle,
-            ),
-          ],
-        ),
-        if (widget.item.evaluate?.isNotEmpty == true) ...[
-          const SizedBox(height: 20),
-          Text(
-            '简介：',
-            style: theme.textTheme.titleMedium,
-          ),
-          const SizedBox(height: 4),
-          SelectionText(
-            widget.item.evaluate!,
-            style: textStyle,
-          ),
-        ],
-        if (widget.item.actors?.isNotEmpty == true) ...[
-          const SizedBox(height: 20),
-          Text(
-            '演职人员：',
-            style: theme.textTheme.titleMedium,
-          ),
-          const SizedBox(height: 4),
-          Text(
-            widget.item.actors!,
-            style: textStyle,
-          ),
-        ],
-        if (widget.videoTags?.isNotEmpty == true) ...[
-          const SizedBox(height: 10),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: widget.videoTags!
-                .map(
-                  (item) => SearchText(
-                    fontSize: 13,
-                    text: item.tagName!,
-                    onTap: (tagName) => Get.toNamed(
-                      '/searchResult',
-                      parameters: {'keyword': tagName},
-                    ),
-                    onLongPress: Utils.copyText,
-                  ),
-                )
-                .toList(),
-          ),
-        ],
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return CustomScrollView(
       controller: _controller,
       physics: const AlwaysScrollableScrollPhysics(),
@@ -321,13 +211,6 @@ class _IntroDetailState extends State<PgcIntroPanel>
             ],
           ),
         ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ],
     );
   }

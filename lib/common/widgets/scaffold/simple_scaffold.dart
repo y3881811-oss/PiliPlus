@@ -1,11 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 // ignore_for_file: library_private_types_in_public_api
 
 /*
@@ -25,13 +17,6 @@
  * along with PiliPlus.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'dart:math' as math;
 
 import 'package:PiliPlus/common/widgets/slotted_layout_helper.dart';
@@ -44,18 +29,7 @@ class SimpleScaffold extends StatelessWidget {
     this.backgroundColor,
     this.fab,
     this.appBar,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.extendBodyBehindAppBar = false,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.extendBodyBehindAppBar = false,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.extendBodyBehindAppBar = false,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.body,
   });
 
@@ -63,18 +37,7 @@ class SimpleScaffold extends StatelessWidget {
   final Widget? fab;
   final Widget? appBar;
   final Widget body;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final bool extendBodyBehindAppBar;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final bool extendBodyBehindAppBar;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final bool extendBodyBehindAppBar;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Widget build(BuildContext context) {
@@ -84,18 +47,7 @@ class SimpleScaffold extends StatelessWidget {
         fab: fab,
         appBar: appBar,
         body: body,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
         extendBodyBehindAppBar: extendBodyBehindAppBar,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        extendBodyBehindAppBar: extendBodyBehindAppBar,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        extendBodyBehindAppBar: extendBodyBehindAppBar,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }
@@ -109,36 +61,14 @@ class ScaffoldLayout
     super.key,
     this.fab,
     this.appBar,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.extendBodyBehindAppBar = false,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.extendBodyBehindAppBar = false,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.extendBodyBehindAppBar = false,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.body,
   });
 
   final Widget? fab;
   final Widget? appBar;
   final Widget body;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final bool extendBodyBehindAppBar;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final bool extendBodyBehindAppBar;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final bool extendBodyBehindAppBar;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Iterable<ScaffoldType> get slots => ScaffoldType.values;
@@ -151,18 +81,6 @@ class ScaffoldLayout
   };
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  SlottedContainerRenderObjectMixin<ScaffoldType, RenderBox> createRenderObject(
-    BuildContext context,
-  ) {
-    return _RenderScaffoldLayout();
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   _RenderScaffoldLayout createRenderObject(BuildContext context) {
     return _RenderScaffoldLayout(
       extendBodyBehindAppBar: extendBodyBehindAppBar,
@@ -175,13 +93,6 @@ class ScaffoldLayout
     _RenderScaffoldLayout renderObject,
   ) {
     renderObject.extendBodyBehindAppBar = extendBodyBehindAppBar;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 }
 
@@ -193,14 +104,6 @@ class _RenderScaffoldLayout extends RenderBox
   RenderBox? get appBar => childForSlot(.appBar);
   RenderBox get body => childForSlot(.body)!;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   _RenderScaffoldLayout({
     required this._extendBodyBehindAppBar,
   });
@@ -212,13 +115,6 @@ class _RenderScaffoldLayout extends RenderBox
     markNeedsLayout();
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Iterable<ScaffoldType> get slots => ScaffoldType.values;
 
@@ -238,19 +134,6 @@ class _RenderScaffoldLayout extends RenderBox
       ).height;
       setOffset(appBar, .zero);
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      bodyOffset = Offset(0, appBarHeight);
-      bodyConstraints = BoxConstraints.tightFor(
-        width: constraints.maxWidth,
-        height: math.max(constraints.maxHeight - appBarHeight, 0.0),
-      );
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       if (_extendBodyBehindAppBar) {
         bodyOffset = .zero;
         bodyConstraints = constraints;
@@ -261,13 +144,6 @@ class _RenderScaffoldLayout extends RenderBox
           height: math.max(constraints.maxHeight - appBarHeight, 0.0),
         );
       }
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     } else {
       bodyOffset = .zero;
       bodyConstraints = constraints;
@@ -297,23 +173,8 @@ class _RenderScaffoldLayout extends RenderBox
       }
     }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    doPaint(appBar);
-    doPaint(body);
-=======
     doPaint(body);
     doPaint(appBar);
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    doPaint(body);
-    doPaint(appBar);
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    doPaint(body);
-    doPaint(appBar);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     doPaint(fab);
   }
 }

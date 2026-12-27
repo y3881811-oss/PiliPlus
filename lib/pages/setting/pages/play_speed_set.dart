@@ -1,28 +1,8 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'dart:math';
-
-import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
-import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/flutter/list_tile.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/setting/widgets/switch_item.dart';
 import 'package:PiliPlus/utils/filtering_text.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -138,29 +118,9 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
       useSafeArea: true,
       isScrollControlled: true,
       clipBehavior: Clip.hardEdge,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      constraints: BoxConstraints(
-        maxWidth: min(640, MediaQuery.shortestSideOf(context)),
-      ),
-      builder: (context) {
-        return Column(
-=======
       constraints: const BoxConstraints(),
       builder: (context) {
         final child = Column(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      constraints: const BoxConstraints(),
-      builder: (context) {
-        final child = Column(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      constraints: const BoxConstraints(),
-      builder: (context) {
-        final child = Column(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           mainAxisSize: MainAxisSize.min,
           children: [
             const SizedBox(height: 10),
@@ -182,28 +142,10 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
                 ),
               ),
             ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            SizedBox(height: 25 + MediaQuery.viewPaddingOf(context).bottom),
-          ],
-        );
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             const ViewSafeArea.bottom(minBottom: 25),
           ],
         );
         return ModalBottomSheetLayout.width(child: child);
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       },
     );
   }
@@ -253,92 +195,6 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
           const SizedBox(width: 16),
         ],
       ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      body: ViewSafeArea(
-        child: ListView(
-          padding: .only(
-            bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
-          ),
-          children: [
-            Padding(
-              padding: const EdgeInsets.only(
-                left: 14,
-                right: 14,
-                top: 6,
-                bottom: 0,
-              ),
-              child: Text(
-                '点击下方按钮设置默认（长按）倍速',
-                style: TextStyle(color: theme.colorScheme.outline),
-              ),
-            ),
-            ListTile(
-              title: const Text('默认倍速'),
-              subtitle: Text(playSpeedDefault.toString()),
-            ),
-            SetSwitchItem(
-              title: '动态长按倍速',
-              subtitle: '根据默认倍速长按时自动双倍',
-              setKey: SettingBoxKey.enableAutoLongPressSpeed,
-              defaultVal: enableAutoLongPressSpeed,
-              onChanged: (val) =>
-                  setState(() => enableAutoLongPressSpeed = val),
-            ),
-            if (!enableAutoLongPressSpeed)
-              ListTile(
-                title: const Text('默认长按倍速'),
-                subtitle: Text(longPressSpeedDefault.toString()),
-              ),
-            Padding(
-              padding: const EdgeInsets.only(
-                left: 14,
-                right: 14,
-                bottom: 10,
-                top: 20,
-              ),
-              child: Row(
-                children: [
-                  Text(
-                    '倍速列表',
-                    style: theme.textTheme.titleMedium,
-                  ),
-                  const SizedBox(width: 12),
-                  TextButton(
-                    onPressed: onAddSpeed,
-                    child: const Text('添加'),
-                  ),
-                ],
-              ),
-            ),
-            Padding(
-              padding: const EdgeInsets.only(
-                left: 18,
-                right: 18,
-                bottom: 30,
-              ),
-              child: Wrap(
-                alignment: WrapAlignment.start,
-                spacing: 8,
-                runSpacing: 2,
-                children: List.generate(
-                  speedList.length,
-                  (index) => FilledButton.tonal(
-                    style: FilledButton.styleFrom(tapTargetSize: .padded),
-                    onPressed: () => showBottomSheet(theme, index),
-                    child: Text(speedList[index].toString()),
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       body: CustomScrollView(
         slivers: [
           ViewSliverSafeArea.all(
@@ -418,13 +274,6 @@ class _PlaySpeedPageState extends State<PlaySpeedPage> {
             ),
           ),
         ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }

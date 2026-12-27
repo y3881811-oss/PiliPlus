@@ -18,18 +18,7 @@ import 'package:PiliPlus/common/widgets/flutter/text_field/system_context_menu.d
 import 'package:PiliPlus/common/widgets/flutter/text_field/text_selection.dart';
 import 'package:cupertino_ui/cupertino_ui.dart'
     hide
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
         CupertinoTextField,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        CupertinoTextField,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        CupertinoTextField,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         EditableText,
         EditableTextState,
         CupertinoSpellCheckSuggestionsToolbar,
@@ -39,18 +28,6 @@ import 'package:cupertino_ui/cupertino_ui.dart'
         TextSelectionGestureDetectorBuilderDelegate,
         TextSelectionGestureDetectorBuilder,
         TextSelectionOverlay;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:flutter/foundation.dart' show defaultTargetPlatform;
-import 'package:flutter/gestures.dart';
-import 'package:flutter/rendering.dart';
-import 'package:flutter/services.dart';
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:flutter/foundation.dart'
     show
         defaultTargetPlatform,
@@ -81,13 +58,6 @@ import 'package:flutter/services.dart'
         AutofillConfiguration,
         TextInputConfiguration,
         LengthLimitingTextInputFormatter;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 const TextStyle _kDefaultPlaceholderStyle = TextStyle(
   fontWeight: FontWeight.w400,
@@ -192,20 +162,6 @@ class _CupertinoTextFieldSelectionGestureDetectorBuilder
 ///
 /// {@macro flutter.widgets.EditableText.onChanged}
 ///
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-/// {@tool dartpad}
-/// This example shows how to set the initial value of the [CupertinoRichTextField] using
-/// a [controller] that already contains some text.
-///
-/// ** See code in examples/api/lib/cupertino/text_field/cupertino_text_field.0.dart **
-/// {@end-tool}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 /// <callout-box>
 ///
 /// This example shows how to set the initial value of the [CupertinoRichTextField] using
@@ -218,13 +174,6 @@ class _CupertinoTextFieldSelectionGestureDetectorBuilder
 /// {@example /example/lib/text_field/cupertino_text_field.0.dart#body}
 ///
 /// </callout-box>
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 ///
 /// The [controller] can also control the selection and composing region (and to
 /// observe changes to the text, selection, and composing region).
@@ -233,28 +182,12 @@ class _CupertinoTextFieldSelectionGestureDetectorBuilder
 /// rounded rectangle border around the text field. If you set the [decoration]
 /// property to null, the decoration will be removed entirely.
 ///
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-/// {@macro flutter.material.textfield.wantKeepAlive}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 /// {@template cupertino_ui.textfield.wantKeepAlive}
 /// When the widget has focus, it will prevent itself from disposing via its
 /// underlying [EditableText]'s [AutomaticKeepAliveClientMixin.wantKeepAlive] in
 /// order to avoid losing the selection. Removing the focus will allow it to be
 /// disposed.
 /// {@endtemplate}
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 ///
 /// Remember to call [RichTextEditingController.dispose] when it is no longer
 /// needed. This will ensure we discard any resources used by the object.
@@ -427,27 +360,9 @@ class CupertinoRichTextField extends StatefulWidget {
        assert(maxLength == null || maxLength > 0),
        // Assert the following instead of setting it directly to avoid surprising the user by silently changing the value they set.
        assert(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-         !identical(textInputAction, TextInputAction.newline) ||
-             maxLines == 1 ||
-             !identical(keyboardType, TextInputType.text),
-=======
          textInputAction != TextInputAction.newline ||
              maxLines == 1 ||
              keyboardType != TextInputType.text,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-         textInputAction != TextInputAction.newline ||
-             maxLines == 1 ||
-             keyboardType != TextInputType.text,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-         textInputAction != TextInputAction.newline ||
-             maxLines == 1 ||
-             keyboardType != TextInputType.text,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
          'Use keyboardType TextInputType.multiline when using TextInputAction.newline on a multiline TextField.',
        ),
        keyboardType =
@@ -591,27 +506,9 @@ class CupertinoRichTextField extends StatefulWidget {
        assert(maxLength == null || maxLength > 0),
        // Assert the following instead of setting it directly to avoid surprising the user by silently changing the value they set.
        assert(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-         !identical(textInputAction, TextInputAction.newline) ||
-             maxLines == 1 ||
-             !identical(keyboardType, TextInputType.text),
-=======
          textInputAction != TextInputAction.newline ||
              maxLines == 1 ||
              keyboardType != TextInputType.text,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-         textInputAction != TextInputAction.newline ||
-             maxLines == 1 ||
-             keyboardType != TextInputType.text,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-         textInputAction != TextInputAction.newline ||
-             maxLines == 1 ||
-             keyboardType != TextInputType.text,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
          'Use keyboardType TextInputType.multiline when using TextInputAction.newline on a multiline TextField.',
        ),
        keyboardType =
@@ -744,15 +641,6 @@ class CupertinoRichTextField extends StatefulWidget {
   )
   final ToolbarOptions? toolbarOptions;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.material.InputDecorator.textAlignVertical}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// {@template cupertino_ui.InputDecorator.textAlignVertical}
   /// How the text should be aligned vertically.
   ///
@@ -765,13 +653,6 @@ class CupertinoRichTextField extends StatefulWidget {
   /// available, then the prefix and suffix will be allowed to overflow first
   /// before the text scrolls.
   /// {@endtemplate}
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final TextAlignVertical? textAlignVertical;
 
   /// {@macro flutter.widgets.editableText.textDirection}
@@ -847,15 +728,6 @@ class CupertinoRichTextField extends StatefulWidget {
   /// {@macro flutter.services.textFormatter.maxLengthEnforcement}
   final MaxLengthEnforcement? maxLengthEnforcement;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.widgets.editableText.onChanged}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// Called when the user initiates a change to the TextField's
   /// value: when they have inserted or deleted text.
   ///
@@ -863,13 +735,6 @@ class CupertinoRichTextField extends StatefulWidget {
   // TODO(dkwingsmt): Migrate the doc back to macro
   // flutter.widgets.editableText.onChanged
   // https://github.com/flutter/flutter/issues/189629
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final ValueChanged<String>? onChanged;
 
   /// {@macro flutter.widgets.editableText.onEditingComplete}
@@ -963,15 +828,6 @@ class CupertinoRichTextField extends StatefulWidget {
   /// {@macro flutter.widgets.editableText.selectionEnabled}
   bool get selectionEnabled => enableInteractiveSelection;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.material.textfield.onTap}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// {@template cupertino_ui.textfield.onTap}
   /// Called for the first tap in a series of taps.
   ///
@@ -992,54 +848,22 @@ class CupertinoRichTextField extends StatefulWidget {
   /// To listen to arbitrary pointer events without competing with the
   /// text field's internal gesture detector, use a [Listener].
   /// {@endtemplate}
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final GestureTapCallback? onTap;
 
   /// {@macro flutter.widgets.editableText.autofillHints}
   /// {@macro flutter.services.AutofillConfiguration.autofillHints}
   final Iterable<String>? autofillHints;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.material.Material.clipBehavior}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// {@template cupertino_ui.Material.clipBehavior}
   /// The content will be clipped (or not) according to this option.
   ///
   /// See the enum [Clip] for details of all possible options and their common
   /// use cases.
   /// {@endtemplate}
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ///
   /// Defaults to [Clip.hardEdge].
   final Clip clipBehavior;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.material.textfield.restorationId}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// {@template cupertino_ui.textfield.restorationId}
   /// Restoration ID to save and restore the state of the text field.
   ///
@@ -1057,13 +881,6 @@ class CupertinoRichTextField extends StatefulWidget {
   ///  * [RestorationManager], which explains how state restoration works in
   ///    Flutter.
   /// {@endtemplate}
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final String? restorationId;
 
   /// {@macro flutter.widgets.editableText.scribbleEnabled}
@@ -1082,18 +899,6 @@ class CupertinoRichTextField extends StatefulWidget {
   /// {@macro flutter.services.TextInputConfiguration.enableInlinePrediction}
   final bool? enableInlinePrediction;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@macro flutter.widgets.editableText.contentInsertionConfiguration}
-  final ContentInsertionConfiguration? contentInsertionConfiguration;
-
-  /// {@macro flutter.widgets.EditableText.contextMenuBuilder}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// Configuration of handler for media content inserted via the system input
   /// method.
   ///
@@ -1109,13 +914,6 @@ class CupertinoRichTextField extends StatefulWidget {
   // TODO(dkwingsmt): Migrate the doc back to macro
   // flutter.widgets.EditableText.contextMenuBuilder
   // https://github.com/flutter/flutter/issues/189629
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ///
   /// If not provided, will build a default menu based on the platform.
   ///
@@ -1148,19 +946,6 @@ class CupertinoRichTextField extends StatefulWidget {
   ///
   /// {@macro flutter.widgets.magnifier.intro}
   ///
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@tool dartpad}
-  /// This sample demonstrates how to customize the magnifier that this text field uses.
-  ///
-  /// ** See code in examples/api/lib/widgets/text_magnifier/text_magnifier.0.dart **
-  /// {@end-tool}
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// <callout-box>
   ///
   // TODO(framework): Add unit tests to this code snippet.
@@ -1171,13 +956,6 @@ class CupertinoRichTextField extends StatefulWidget {
   /// {@example /example/lib/magnifier/text_magnifier.0.dart#body}
   ///
   /// </callout-box>
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final TextMagnifierConfiguration? magnifierConfiguration;
 
   /// {@macro flutter.widgets.EditableText.spellCheckConfiguration}
@@ -1868,18 +1646,7 @@ class _CupertinoRichTextFieldState extends State<CupertinoRichTextField>
       autofillConfiguration: autofillConfiguration,
     );
   }
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   // AutofillClient implementation end.
 
   @override
@@ -2241,31 +2008,10 @@ class _RenderBaselineAlignedStack extends RenderBox
           RenderBox
         > {
   _RenderBaselineAlignedStack({
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    required TextAlignVertical textAlignVertical,
-    required TextBaseline editableTextBaseline,
-    required TextBaseline placeholderBaseline,
-  }) : _textAlignVertical = textAlignVertical,
-       _editableTextBaseline = editableTextBaseline,
-       _placeholderBaseline = placeholderBaseline;
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this._textAlignVertical,
     required this._editableTextBaseline,
     required this._placeholderBaseline,
   });
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   TextAlignVertical get textAlignVertical => _textAlignVertical;
   TextAlignVertical _textAlignVertical;

@@ -15,51 +15,15 @@ abstract class CommonSlidePage extends StatefulWidget {
 mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   static const double offset = 30.0;
   double? _downDx;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  late double _maxWidth;
-  double get maxWidth => _maxWidth;
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   double get width => (context.findRenderObject() as RenderBox).size.width;
 
   late double _maxWidth;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late bool _isRTL = false;
   late final bool enableSlide;
   late final AnimationController _animController;
   SlideDragGestureRecognizer? _slideDragGestureRecognizer;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  static bool slideDismissReplyPage = Pref.slideDismissReplyPage;
-
-  bool isDxAllowed(double dx) {
-    return enableSlide
-        ? dx > CommonSlideMixin.offset &&
-              dx < maxWidth - CommonSlideMixin.offset
-        : true;
-  }
-
-  TabBarDragGestureRecognizer horizontalDragGestureRecognizer() {
-    return TabBarDragGestureRecognizer(isDxAllowed: isDxAllowed);
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   static bool slideDismissReplyPage = Pref.slideDismissReplyPage;
 
@@ -84,33 +48,11 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
 
   TabBarDragGestureRecognizer horizontalDragGestureRecognizer() {
     return TabBarDragGestureRecognizer(isDxAllowed: isTabBarDxAllowed);
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   late ThemeData theme;
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    theme = Theme.of(context);
-  }
-
-  @override
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void initState() {
     super.initState();
     enableSlide = widget.enableSlide && slideDismissReplyPage;
@@ -120,29 +62,7 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
         reverseDuration: const Duration(milliseconds: 500),
       );
       _slideDragGestureRecognizer =
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          SlideDragGestureRecognizer(
-              isDxAllowed: (double dx) {
-                final isLTR = dx <= offset;
-                final isRTL = dx >= _maxWidth - offset;
-                if (isLTR || isRTL) {
-                  _isRTL = isRTL;
-                  return true;
-                }
-                return false;
-              },
-            )
-=======
           SlideDragGestureRecognizer(isDxAllowed: _isSlideDxAllowed)
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-          SlideDragGestureRecognizer(isDxAllowed: _isSlideDxAllowed)
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          SlideDragGestureRecognizer(isDxAllowed: _isSlideDxAllowed)
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ..onStart = _onDragStart
             ..onUpdate = _onDragUpdate
             ..onEnd = _onDragEnd
@@ -151,27 +71,12 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   }
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void didChangeDependencies() {
     super.didChangeDependencies();
     theme = Theme.of(context);
   }
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   void dispose() {
     if (enableSlide) {
       _animController.dispose();
@@ -184,29 +89,6 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
   @override
   Widget build(BuildContext context) {
     if (enableSlide) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      return LayoutBuilder(
-        builder: (context, constraints) {
-          _maxWidth = constraints.maxWidth;
-          return AnimatedBuilder(
-            animation: _animController,
-            builder: (context, child) {
-              return Align(
-                alignment: AlignmentDirectional.topStart,
-                heightFactor: 1 - _animController.value,
-                child: child,
-              );
-            },
-            child: buildPage(),
-          );
-        },
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       return AnimatedBuilder(
         animation: _animController,
         builder: (context, child) => Align(
@@ -215,13 +97,6 @@ mixin CommonSlideMixin<T extends CommonSlidePage> on State<T>, TickerProvider {
           child: child,
         ),
         child: buildPage(),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       );
     }
     return buildPage();

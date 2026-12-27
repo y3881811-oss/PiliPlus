@@ -28,32 +28,9 @@ class PgcCardVMemberPgc extends StatelessWidget {
           children: [
             AspectRatio(
               aspectRatio: Style.aspectRatio3x4,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              child: LayoutBuilder(
-                builder: (context, boxConstraints) {
-                  return NetworkImgLayer(
-                    src: item.cover,
-                    width: boxConstraints.maxWidth,
-                    height: boxConstraints.maxHeight,
-                  );
-                },
-=======
               child: NetworkImgLayer.adaptive(
                 src: item.cover,
                 borderRadius: Style.mdRadius,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-              child: NetworkImgLayer.adaptive(
-                src: item.cover,
-                borderRadius: Style.mdRadius,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-              child: NetworkImgLayer.adaptive(
-                src: item.cover,
-                borderRadius: Style.mdRadius,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
             Padding(

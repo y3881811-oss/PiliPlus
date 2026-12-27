@@ -138,19 +138,7 @@ abstract final class SettingBoxKey {
       banWordForDyn = 'banWordForDyn',
       enableLog = 'enableLog',
       memberTab = 'memberTab',
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      dynamicDetailRatio = 'dynamicDetailRatio',
-=======
       dynamicDetailRatioV2 = 'dynamicDetailRatioV2',
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      dynamicDetailRatioV2 = 'dynamicDetailRatioV2',
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      dynamicDetailRatioV2 = 'dynamicDetailRatioV2',
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       directExitOnBack = 'directExitOnBack',
       quickFavId = 'quickFavId',
       showFsScreenshotBtn = 'showFsScreenshotBtn',
@@ -159,10 +147,7 @@ abstract final class SettingBoxKey {
       showMemberShop = 'showMemberShop',
       enablePlayAll = 'enablePlayAll',
       enableTapDm = 'enableTapDm',
-<<<<<<< HEAD
-=======
       enableTwoFingerDoubleTapDm = 'enableTwoFingerDoubleTapDm',
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       setSystemBrightness = 'setSystemBrightness',
       downloadPath = 'downloadPath',
       cachePlayInfo = 'cachePlayInfo',

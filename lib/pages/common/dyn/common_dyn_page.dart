@@ -1,19 +1,7 @@
 import 'package:PiliPlus/common/skeleton/video_reply.dart';
 import 'package:PiliPlus/common/sliver_single_child_delegate.dart';
 import 'package:PiliPlus/common/style.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/custom_icon.dart';
-=======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
@@ -25,40 +13,14 @@ import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/enum_with_label.dart';
 import 'package:PiliPlus/pages/article/widgets/sliver_list.dart';
 import 'package:PiliPlus/pages/common/dyn/common_dyn_controller.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/pages/common/dyn/dyn_layout.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/common/fab_mixin.dart';
 import 'package:PiliPlus/pages/common/reply/reply_footer_mixin.dart';
 import 'package:PiliPlus/pages/common/reply/vote/reply_vote_item.dart';
 import 'package:PiliPlus/pages/video/reply/widgets/reply_item_grpc.dart';
 import 'package:PiliPlus/pages/video/reply_reply/view.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/utils/extension/num_ext.dart';
-import 'package:PiliPlus/utils/extension/size_ext.dart';
-=======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/utils/extension/context_ext.dart';
-import 'package:PiliPlus/utils/extension/num_ext.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/utils/extension/context_ext.dart';
-import 'package:PiliPlus/utils/extension/num_ext.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/feed_back.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -124,37 +86,7 @@ abstract class CommonDynPageMultiState<T extends StatefulWidget>
         BaseFabMixin,
         FabMixin,
         ReplyFooterMixin<T, MainListReply>,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        CommonDynPageMixin<T> {
-  late final TabController tabController;
-
-  @override
-  void initState() {
-    super.initState();
-    tabController = TabController(
-      length: DynType.values.length,
-      initialIndex: DynType.reply.index,
-      vsync: this,
-    );
-  }
-
-  @override
-  void dispose() {
-    tabController.dispose();
-    super.dispose();
-  }
-}
-=======
         CommonDynPageMixin<T> {}
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        CommonDynPageMixin<T> {}
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        CommonDynPageMixin<T> {}
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 mixin CommonDynPageMixin<T extends StatefulWidget>
     on
@@ -175,41 +107,12 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
   @override
   ColorScheme get colorScheme => theme.colorScheme;
   late bool isPortrait;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  late double maxWidth;
-  late double maxHeight;
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final size = MediaQuery.sizeOf(context);
-    theme = Theme.of(context);
-    maxWidth = size.width;
-    maxHeight = size.height;
-    isPortrait = size.isPortrait;
-=======
     theme = Theme.of(context);
     isPortrait = MediaQuery.isPortraitOf(context);
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    theme = Theme.of(context);
-    isPortrait = MediaQuery.isPortraitOf(context);
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    theme = Theme.of(context);
-    isPortrait = MediaQuery.isPortraitOf(context);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override
@@ -351,19 +254,7 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
 
   void replyReply(BuildContext context, ReplyInfo replyItem, int? id) {
     Widget replyReplyPage({bool showBackBtn = true}) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      final child = ViewSafeArea(
-=======
       final child = ViewSafeArea.only(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      final child = ViewSafeArea.only(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      final child = ViewSafeArea.only(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         left: showBackBtn,
         right: showBackBtn,
         child: VideoReplyReplyPanel(
@@ -412,42 +303,6 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget ratioWidget(double maxWidth) => IconButton(
-    tooltip: '页面比例调节',
-    onPressed: () => showDialog(
-      context: context,
-      builder: (context) => Align(
-        alignment: Alignment.topRight,
-        child: Container(
-          margin: const EdgeInsets.only(top: 56, right: 16),
-          width: maxWidth / 4,
-          height: 32,
-          child: Builder(
-            builder: (context) => Slider(
-              min: 1,
-              max: 100,
-              value: controller.ratio.first,
-              onChanged: (value) {
-                if (value >= 10 && value <= 90) {
-                  value = value.toPrecision(2);
-                  controller.ratio
-                    ..[0] = value
-                    ..[1] = 100 - value;
-
-                  (context as Element).markNeedsBuild();
-                  setState(() {});
-                }
-              },
-              onChangeEnd: (_) => GStorage.setting.put(
-                SettingBoxKey.dynamicDetailRatio,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget ratioWidget() => IconButton(
     tooltip: '页面比例调节',
     onPressed: () => showDialog(
@@ -469,13 +324,6 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
               },
               onChangeEnd: (_) => GStorage.setting.put(
                 SettingBoxKey.dynamicDetailRatioV2,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 controller.ratio,
               ),
             ),
@@ -486,34 +334,9 @@ mixin CommonDynPageMixin<T extends StatefulWidget>
     icon: const Icon(CustomIcons.splitscreen_rotate_90, size: 19),
   );
 
-  FloatingActionButtonLocation get floatingActionButtonLocation =>
-      controller.showDynActionBar
-      ? const ActionBarLocation()
-      : const NoBottomPaddingFabLocation();
-
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget get fabButton => Padding(
-    padding: .only(
-      right: kFloatingActionButtonMargin + padding.right,
-      bottom: kFloatingActionButtonMargin + padding.bottom,
-    ),
-=======
   Widget get fabButton => ViewSafeArea.fab(
     minRight: kFloatingActionButtonMargin,
     minBottom: kFloatingActionButtonMargin,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  Widget get fabButton => ViewSafeArea.fab(
-    minRight: kFloatingActionButtonMargin,
-    minBottom: kFloatingActionButtonMargin,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  Widget get fabButton => ViewSafeArea.fab(
-    minRight: kFloatingActionButtonMargin,
-    minBottom: kFloatingActionButtonMargin,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     child: replyButton,
   );
 

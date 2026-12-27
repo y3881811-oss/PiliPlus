@@ -45,19 +45,7 @@ abstract class CommonSearchPageState<S extends StatefulWidget, R, T>
           physics: const AlwaysScrollableScrollPhysics(),
           controller: controller.scrollController,
           slivers: [
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            ViewSliverSafeArea(
-=======
             ViewSliverSafeArea.all(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-            ViewSliverSafeArea.all(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-            ViewSliverSafeArea.all(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               sliver: Obx(() => _buildBody(controller.loadingState.value)),
             ),
           ],

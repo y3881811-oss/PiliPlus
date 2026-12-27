@@ -4,23 +4,10 @@ import 'package:PiliPlus/models/common/video/video_type.dart';
 import 'package:PiliPlus/models/video/play/url.dart' show Volume;
 import 'package:PiliPlus/models_new/download/download_info.dart';
 import 'package:PiliPlus/models_new/sponsor_block/segment_item.dart';
-<<<<<<< HEAD
-import 'package:PiliPlus/models_new/video/video_play_info/subtitle.dart';
-import 'package:PiliPlus/models_new/video/video_play_info/view_point.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-import 'package:PiliPlus/pages/audio/view.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/pages/audio/view.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
 import 'package:PiliPlus/models_new/video/video_detail/dimension.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/subtitle.dart';
 import 'package:PiliPlus/models_new/video/video_play_info/view_point.dart';
 import 'package:PiliPlus/pages/audio/view.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/pages/common/multi_select/base.dart'
     show MultiSelectData;
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -37,10 +24,7 @@ int downloadEntrySort(BiliDownloadEntryInfo a, BiliDownloadEntryInfo b) {
 class BiliDownloadEntryInfo with MultiSelectData {
   int mediaType;
   bool hasDashAudio;
-<<<<<<< HEAD
-=======
   bool audioOnly;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool isCompleted;
   int totalBytes;
   int downloadedBytes;
@@ -48,19 +32,11 @@ class BiliDownloadEntryInfo with MultiSelectData {
   String? typeTag;
   final String cover;
   int? videoQuality;
-<<<<<<< HEAD
-  int preferedVideoQuality;
-
-  /// 缓存时选择的音质，null 表示跟随设置中的默认音质
-  int? preferedAudioQuality;
-  String qualityPithyDescription;
-=======
   int? audioQuality;
   int preferedVideoQuality;
   int? preferedAudioQuality;
   String qualityPithyDescription;
   String? audioQualityPithyDescription;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final int guessedTotalBytes;
   int totalTimeMilli;
   final int danmakuCount;
@@ -103,17 +79,6 @@ class BiliDownloadEntryInfo with MultiSelectData {
     return title;
   }
 
-<<<<<<< HEAD
-  Widget get qaBadge => PBadge(
-    text: videoQuality != null
-        ? VideoQuality.safeFromCode(videoQuality!)?.shortDesc ??
-              qualityPithyDescription
-        : qualityPithyDescription,
-    right: 6.0,
-    top: 6.0,
-    type: .gray,
-  );
-=======
   Widget get qaBadge {
     final String badge;
     if (audioOnly) {
@@ -131,7 +96,6 @@ class BiliDownloadEntryInfo with MultiSelectData {
       type: .gray,
     );
   }
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   DownloadPageInfo toDownloadPageInfo(String pageId, {int? sortKey}) =>
       DownloadPageInfo(
@@ -144,16 +108,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
         entries: [this],
       );
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-  void _toVideoPage() {
-=======
   void toVideoPage() {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (ep case final ep?) {
       if (ep.from == VideoType.pugv.name) {
         PageUtils.viewPugv(
@@ -175,20 +130,6 @@ class BiliDownloadEntryInfo with MultiSelectData {
       epId: ep?.episodeId,
       title: title,
       cover: cover,
-<<<<<<< HEAD
-      isVertical: pageData?.isVertical ?? false,
-    );
-  }
-
-  void _toAudioPage() {
-    AudioPage.toAudioPage(offline: true, cid: cid);
-  }
-
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
       dimension: pageData?.dimension,
     );
   }
@@ -197,7 +138,6 @@ class BiliDownloadEntryInfo with MultiSelectData {
     AudioPage.toAudioPage(offline: true, cid: cid);
   }
 
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget moreBtn(ColorScheme colorScheme) => SizedBox(
     width: 29,
     height: 29,
@@ -212,57 +152,13 @@ class BiliDownloadEntryInfo with MultiSelectData {
       itemBuilder: (_) => [
         PopupMenuItem(
           height: 38,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
-          onTap: () {
-            if (ep case final ep?) {
-              if (ep.from == VideoType.pugv.name) {
-                PageUtils.viewPugv(
-                  seasonId: seasonId,
-                  epId: ep.episodeId,
-                );
-              } else {
-                PageUtils.viewPgc(
-                  seasonId: seasonId,
-                  epId: ep.episodeId,
-                );
-              }
-              return;
-            }
-            PageUtils.toVideoPage(
-              aid: avid,
-              bvid: bvid,
-              cid: cid,
-              epId: ep?.episodeId,
-              title: title,
-              cover: cover,
-              isVertical: pageData?.isVertical ?? false,
-            );
-          },
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-          onTap: _toAudioPage,
-=======
           onTap: toAudioPage,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: const Text('听音频', style: TextStyle(fontSize: 13)),
         ),
         PopupMenuItem(
           height: 38,
-<<<<<<< HEAD
-          onTap: _toVideoPage,
-          child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
           onTap: toVideoPage,
           child: const Text('查看详情页', style: TextStyle(fontSize: 13)),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
         if (PlatformUtils.isDesktop)
           PopupMenuItem(
@@ -292,10 +188,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
   BiliDownloadEntryInfo({
     this.mediaType = 1,
     this.hasDashAudio = false,
-<<<<<<< HEAD
-=======
     this.audioOnly = false,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.isCompleted,
     required this.totalBytes,
     required this.downloadedBytes,
@@ -303,17 +196,11 @@ class BiliDownloadEntryInfo with MultiSelectData {
     this.typeTag,
     required this.cover,
     this.videoQuality,
-<<<<<<< HEAD
-    required this.preferedVideoQuality,
-    this.preferedAudioQuality,
-    this.qualityPithyDescription = '',
-=======
     this.audioQuality,
     required this.preferedVideoQuality,
     this.preferedAudioQuality,
     this.qualityPithyDescription = '',
     this.audioQualityPithyDescription,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.guessedTotalBytes,
     required this.totalTimeMilli,
     required this.danmakuCount,
@@ -343,10 +230,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
   ) => BiliDownloadEntryInfo(
     mediaType: json['media_type'] as int,
     hasDashAudio: json['has_dash_audio'] as bool,
-<<<<<<< HEAD
-=======
     audioOnly: json['audio_only'] ?? false,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     isCompleted: json['is_completed'] as bool,
     totalBytes: json['total_bytes'] as int,
     downloadedBytes: json['downloaded_bytes'] as int,
@@ -354,18 +238,12 @@ class BiliDownloadEntryInfo with MultiSelectData {
     typeTag: json['type_tag'] as String?,
     cover: json['cover'] as String,
     videoQuality: json['video_quality'] as int?,
-<<<<<<< HEAD
-    preferedVideoQuality: json['prefered_video_quality'] as int,
-    preferedAudioQuality: json['prefered_audio_quality'] as int?,
-    qualityPithyDescription: json['quality_pithy_description'] as String,
-=======
     audioQuality: json['audio_quality'] as int?,
     preferedVideoQuality: json['prefered_video_quality'] as int,
     preferedAudioQuality: json['prefered_audio_quality'] as int?,
     qualityPithyDescription: json['quality_pithy_description'] as String,
     audioQualityPithyDescription:
         json['audio_quality_pithy_description'] as String?,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     guessedTotalBytes: json['guessed_total_bytes'] as int,
     totalTimeMilli: json['total_time_milli'] as int,
     danmakuCount: json['danmaku_count'] as int,
@@ -402,10 +280,7 @@ class BiliDownloadEntryInfo with MultiSelectData {
   Map<String, dynamic> toJson() => <String, dynamic>{
     'media_type': mediaType,
     'has_dash_audio': hasDashAudio,
-<<<<<<< HEAD
-=======
     'audio_only': audioOnly,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     'is_completed': isCompleted,
     'total_bytes': totalBytes,
     'downloaded_bytes': downloadedBytes,
@@ -413,17 +288,11 @@ class BiliDownloadEntryInfo with MultiSelectData {
     'type_tag': ?typeTag,
     'cover': cover,
     'video_quality': ?videoQuality,
-<<<<<<< HEAD
-    'prefered_video_quality': preferedVideoQuality,
-    'prefered_audio_quality': ?preferedAudioQuality,
-    'quality_pithy_description': qualityPithyDescription,
-=======
     'audio_quality': ?audioQuality,
     'prefered_video_quality': preferedVideoQuality,
     'prefered_audio_quality': ?preferedAudioQuality,
     'quality_pithy_description': qualityPithyDescription,
     'audio_quality_pithy_description': ?audioQualityPithyDescription,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     'guessed_total_bytes': guessedTotalBytes,
     'total_time_milli': totalTimeMilli,
     'danmaku_count': danmakuCount,
@@ -526,24 +395,10 @@ class PageInfo {
   final String? downloadTitle;
   final String? downloadSubtitle;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  bool get cacheWidth => width <= height;
-=======
-  bool get isCacheWidth => width <= height;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  bool get isCacheWidth => width <= height;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-
-  bool get isVertical => rotate == 1 ? width > height : height > width;
-=======
   bool get isCacheWidth => width <= height;
 
   Dimension get dimension =>
       Dimension(rotate: rotate == 1, width: width, height: height);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   PageInfo({
     required this.cid,
@@ -698,10 +553,7 @@ enum DownloadStatus {
   failDownloadAudio('音频下载失败'),
   failDanmaku('获取弹幕失败'),
   failPlayUrl('获取播放地址失败'),
-<<<<<<< HEAD
-=======
   noAudioFile('无独立音频文件'),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   pause('暂停中'),
   wait('等待中'),
   ;

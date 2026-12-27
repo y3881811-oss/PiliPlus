@@ -8,26 +8,9 @@
 library;
 
 import 'package:PiliPlus/common/widgets/flutter/text_field/editable_text.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
-=======
 import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:flutter/services.dart'
     show SystemContextMenuController, IOSSystemContextMenuItemData;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:flutter/foundation.dart' show defaultTargetPlatform;
-import 'package:flutter/services.dart'
-    show SystemContextMenuController, IOSSystemContextMenuItemData;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:flutter/foundation.dart' show defaultTargetPlatform;
-import 'package:flutter/services.dart'
-    show SystemContextMenuController, IOSSystemContextMenuItemData;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:material_ui/material_ui.dart'
     hide EditableText, EditableTextState, SystemContextMenu;
 
@@ -182,36 +165,6 @@ class SystemContextMenu extends StatefulWidget {
     // Use the generic Flutter-rendered context menu model as the single source of truth.
     for (final ContextMenuButtonItem button
         in editableTextState.contextMenuButtonItems) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      switch (button.type) {
-        case ContextMenuButtonType.copy:
-          items.add(const IOSSystemContextMenuItemCopy());
-        case ContextMenuButtonType.cut:
-          items.add(const IOSSystemContextMenuItemCut());
-        case ContextMenuButtonType.paste:
-          items.add(const IOSSystemContextMenuItemPaste());
-        case ContextMenuButtonType.selectAll:
-          items.add(const IOSSystemContextMenuItemSelectAll());
-        case ContextMenuButtonType.lookUp:
-          items.add(const IOSSystemContextMenuItemLookUp());
-        case ContextMenuButtonType.searchWeb:
-          items.add(const IOSSystemContextMenuItemSearchWeb());
-        case ContextMenuButtonType.share:
-          items.add(const IOSSystemContextMenuItemShare());
-        case ContextMenuButtonType.liveTextInput:
-          items.add(const IOSSystemContextMenuItemLiveText());
-        case ContextMenuButtonType.delete:
-        // No native iOS system menu button for Delete — intentionally ignored.
-        case ContextMenuButtonType.custom:
-        // Custom items are provided explicitly via SystemContextMenu.items,
-        // not via defaults. Intentionally ignore in default mapping.
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       switch (button.kind) {
         case ContextMenuButtonKind.copy:
           items.add(const IOSSystemContextMenuItemCopy());
@@ -238,13 +191,6 @@ class SystemContextMenu extends StatefulWidget {
         // not via defaults. Intentionally ignore in default mapping.
         case _:
         // Kinds added in the future are ignored until they're mapped here.
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       }
     }
 

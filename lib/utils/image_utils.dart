@@ -178,22 +178,8 @@ abstract final class ImageUtils {
         }
         await SaverGallery.saveFiles(saveList, skipIfExists: false);
       } else {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        final dst = await FilePicker.getDirectoryPath();
-=======
         final uri = await FilePicker.pickDirectory();
         final dst = uri?.toFilePath();
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        final uri = await FilePicker.pickDirectory();
-        final dst = uri?.toFilePath();
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        final uri = await FilePicker.pickDirectory();
-        final dst = uri?.toFilePath();
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         if (dst == null) {
           SmartDialog.showToast('取消保存');
           return false;
@@ -214,27 +200,9 @@ abstract final class ImageUtils {
     r'\.(jpg|jpeg|png|webp|gif|avif)$',
     caseSensitive: false,
   );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  static String safeThumbnailUrl(String? src) {
-    if (src != null && _suffixRegex.hasMatch(src)) {
-      return thumbnailUrl(src);
-=======
   static String safeThumbnailUrl(String? src, {int quality = 1}) {
     if (src != null && _suffixRegex.hasMatch(src)) {
       return thumbnailUrl(src, quality: quality);
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  static String safeThumbnailUrl(String? src, {int quality = 1}) {
-    if (src != null && _suffixRegex.hasMatch(src)) {
-      return thumbnailUrl(src, quality: quality);
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  static String safeThumbnailUrl(String? src, {int quality = 1}) {
-    if (src != null && _suffixRegex.hasMatch(src)) {
-      return thumbnailUrl(src, quality: quality);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     }
     return src.http2https;
   }
@@ -243,65 +211,23 @@ abstract final class ImageUtils {
     r'(@(\d+[a-z]_?)*)(\..*)?$',
     caseSensitive: false,
   );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  static String thumbnailUrl(String? src, [int maxQuality = 1]) {
-    if (src != null && maxQuality != 100) {
-      maxQuality = math.max(maxQuality, GlobalData().imgQuality);
-=======
   static String thumbnailUrl(String? src, {int quality = 1}) {
     if (src != null && quality != 100) {
       quality = math.max(quality, GlobalData().imgQuality);
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  static String thumbnailUrl(String? src, {int quality = 1}) {
-    if (src != null && quality != 100) {
-      quality = math.max(quality, GlobalData().imgQuality);
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  static String thumbnailUrl(String? src, {int quality = 1}) {
-    if (src != null && quality != 100) {
-      quality = math.max(quality, GlobalData().imgQuality);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       bool hasMatch = false;
       src = src.splitMapJoin(
         _thumbRegex,
         onMatch: (match) {
           hasMatch = true;
           String suffix = match.group(3) ?? '.webp';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          return '${match.group(1)}_${maxQuality}q$suffix';
-=======
           return '${match.group(1)}_${quality}q$suffix';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-          return '${match.group(1)}_${quality}q$suffix';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          return '${match.group(1)}_${quality}q$suffix';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         },
         onNonMatch: (String str) {
           return str;
         },
       );
       if (!hasMatch) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        src += '@${maxQuality}q.webp';
-=======
         src += '@${quality}q.webp';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        src += '@${quality}q.webp';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        src += '@${quality}q.webp';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       }
     }
     return src.http2https;

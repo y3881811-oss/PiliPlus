@@ -1,21 +1,8 @@
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/dynamics/result.dart';
 import 'package:PiliPlus/pages/dynamics/widgets/dynamic_panel.dart';
@@ -58,30 +45,6 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   @override
   Widget build(BuildContext context) {
     super.build(context);
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final padding = MediaQuery.viewPaddingOf(context);
-    return widget.mid == null
-        ? SimpleScaffold(
-            appBar: AppBar(title: const Text('我的动态')),
-            body: Padding(
-              padding: EdgeInsets.only(
-                left: padding.left,
-                right: padding.right,
-              ),
-              child: _buildBody(padding),
-            ),
-          )
-        : _buildBody(padding);
-  }
-
-  Widget _buildBody(EdgeInsets padding) => refreshIndicator(
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return widget.mid == null
         ? SimpleScaffold(
             appBar: AppBar(title: const Text('我的动态')),
@@ -91,32 +54,12 @@ class _MemberDynamicsPageState extends State<MemberDynamicsPage>
   }
 
   Widget _buildBody() => refreshIndicator(
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     isClampingScrollPhysics: widget.mid != null,
     onRefresh: _memberDynamicController.onRefresh,
     child: CustomScrollView(
       physics: const AlwaysScrollableScrollPhysics(),
       slivers: [
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        SliverPadding(
-          padding: EdgeInsets.only(bottom: padding.bottom + 100),
-=======
         ViewSliverSafeArea.bottom(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        ViewSliverSafeArea.bottom(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        ViewSliverSafeArea.bottom(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           sliver: buildPage(
             Obx(
               () => _buildContent(_memberDynamicController.loadingState.value),

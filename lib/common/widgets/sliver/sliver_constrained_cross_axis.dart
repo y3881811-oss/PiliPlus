@@ -5,53 +5,18 @@ import 'package:material_ui/material_ui.dart';
 class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
   const CenteredSliverConstrainedCrossAxis({
     super.key,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.callback,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.callback,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.callback,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required super.maxExtent,
     required super.sliver,
   });
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final ValueChanged<bool>? callback;
 
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final ValueChanged<bool>? callback;
-
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final ValueChanged<bool>? callback;
-
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   Widget build(BuildContext context) {
     return SliverZeroFlexParentDataWidget(
       sliver: _CenteredSliverConstrainedCrossAxis(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
         callback: callback,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        callback: callback,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        callback: callback,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         maxExtent: maxExtent,
         sliver: sliver,
       ),
@@ -61,50 +26,17 @@ class CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis {
 
 class _CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis_ {
   const _CenteredSliverConstrainedCrossAxis({
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.callback,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.callback,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.callback,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required super.maxExtent,
     required super.sliver,
   });
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final ValueChanged<bool>? callback;
 
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final ValueChanged<bool>? callback;
-
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final ValueChanged<bool>? callback;
-
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   CenteredRenderSliverConstrainedCrossAxis createRenderObject(
     BuildContext context,
   ) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    return CenteredRenderSliverConstrainedCrossAxis(maxExtent: maxExtent);
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return CenteredRenderSliverConstrainedCrossAxis(
       callback: callback,
       maxExtent: maxExtent,
@@ -118,37 +50,11 @@ class _CenteredSliverConstrainedCrossAxis extends SliverConstrainedCrossAxis_ {
   ) {
     super.updateRenderObject(context, renderObject);
     renderObject.callback = callback;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 }
 
 class CenteredRenderSliverConstrainedCrossAxis
     extends RenderSliverConstrainedCrossAxis {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  CenteredRenderSliverConstrainedCrossAxis({required super.maxExtent});
-
-  Offset _offset = .zero;
-
-  @override
-  void performLayout() {
-    super.performLayout();
-    _offset = Offset(
-      (constraints.crossAxisExtent - geometry!.crossAxisExtent!) / 2,
-      0.0,
-    );
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   CenteredRenderSliverConstrainedCrossAxis({
     this.callback,
     required super.maxExtent,
@@ -168,13 +74,6 @@ class CenteredRenderSliverConstrainedCrossAxis
       _offset = .zero;
       callback?.call(false);
     }
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override

@@ -32,44 +32,6 @@ class PgcCardVTimeline extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            AspectRatio(
-              aspectRatio: Style.aspectRatio3x4,
-              child: LayoutBuilder(
-                builder: (context, boxConstraints) {
-                  final double maxWidth = boxConstraints.maxWidth;
-                  final double maxHeight = boxConstraints.maxHeight;
-                  return Stack(
-                    clipBehavior: Clip.none,
-                    children: [
-                      NetworkImgLayer(
-                        src: item.cover,
-                        width: maxWidth,
-                        height: maxHeight,
-                      ),
-                      if (item.follow == 1)
-                        const PBadge(
-                          text: '已追番',
-                          right: 6,
-                          top: 6,
-                        ),
-                      PBadge(
-                        text: '${item.pubTime}',
-                        left: 6,
-                        bottom: 6,
-                        type: PBadgeType.gray,
-                      ),
-                    ],
-                  );
-                },
-              ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             Stack(
               clipBehavior: Clip.none,
               children: [
@@ -93,13 +55,6 @@ class PgcCardVTimeline extends StatelessWidget {
                   type: PBadgeType.gray,
                 ),
               ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
             content(context),
           ],

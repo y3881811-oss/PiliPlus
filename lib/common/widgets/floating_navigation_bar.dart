@@ -2,18 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -84,33 +73,9 @@ class FloatingNavigationBar extends StatelessWidget {
         navigationBarTheme.labelBehavior ??
         defaults.labelBehavior!;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final padding = MediaQuery.viewPaddingOf(context);
-
-    return Padding(
-      padding: .fromLTRB(
-        padding.left,
-        0,
-        padding.right,
-        bottomPadding + padding.bottom,
-      ),
-=======
     return ViewSafeArea.horizontal(
       bottom: true,
       minBottom: bottomPadding,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    return ViewSafeArea.horizontal(
-      bottom: true,
-      minBottom: bottomPadding,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    return ViewSafeArea.horizontal(
-      bottom: true,
-      minBottom: bottomPadding,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: SizedBox(
         height: _kNavigationHeight,
         width: destinations.length * _kIndicatorWidth,

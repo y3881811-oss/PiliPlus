@@ -1,18 +1,6 @@
 import 'dart:io' show Platform;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/custom_icon.dart';
-=======
 import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/icon/custom_icons.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/image_grid/image_grid_view.dart';
 import 'package:PiliPlus/models/common/audio_normalization.dart';
 import 'package:PiliPlus/models/common/super_chat_type.dart';
@@ -29,18 +17,7 @@ import 'package:PiliPlus/services/service_locator.dart';
 import 'package:PiliPlus/utils/android/android_helper.dart';
 import 'package:PiliPlus/utils/desktop/window_controller.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/utils/global_data.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/utils/global_data.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/utils/global_data.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/ios/pip_helper.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/storage.dart';
@@ -203,37 +180,13 @@ List<SettingsModel> get playSettings => [
     title: '横屏分P/合集列表显示在Tab栏',
     leading: const Icon(Icons.format_list_numbered_rtl_sharp),
     setKey: SettingBoxKey.horizontalSeasonPanel,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    defaultVal: Pref.horizontalScreen,
-=======
     defaultVal: GlobalData().horizontalScreen,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    defaultVal: GlobalData().horizontalScreen,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    defaultVal: GlobalData().horizontalScreen,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ),
   SwitchModel(
     title: '横屏播放页在侧栏打开UP主页',
     leading: const Icon(Icons.account_circle_outlined),
     setKey: SettingBoxKey.horizontalMemberPage,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    defaultVal: Pref.horizontalScreen,
-=======
     defaultVal: GlobalData().horizontalScreen,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    defaultVal: GlobalData().horizontalScreen,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    defaultVal: GlobalData().horizontalScreen,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ),
   SwitchModel(
     title: '横屏在侧栏打开图片预览',

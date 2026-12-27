@@ -36,32 +36,6 @@ class SearchArticleItem extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              if (item.imageUrls?.isNotEmpty == true)
-                AspectRatio(
-                  aspectRatio: Style.aspectRatio,
-                  child: LayoutBuilder(
-                    builder: (context, boxConstraints) {
-                      double maxWidth = boxConstraints.maxWidth;
-                      double maxHeight = boxConstraints.maxHeight;
-                      return NetworkImgLayer(
-                        width: maxWidth,
-                        height: maxHeight,
-                        src: item.imageUrls?.firstOrNull,
-                      );
-                    },
-                  ),
-                ),
-              const SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             spacing: 10,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
@@ -71,13 +45,6 @@ class SearchArticleItem extends StatelessWidget {
                   height: 100,
                   src: item.imageUrls?.firstOrNull,
                 ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Expanded(
                 child: Column(
                   mainAxisSize: MainAxisSize.min,

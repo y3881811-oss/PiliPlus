@@ -4,19 +4,7 @@ import 'dart:math' as math;
 import 'package:PiliPlus/common/constants.dart';
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/badge.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/emote_tooltip.dart';
-=======
 import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/emote_tooltip_builder.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/image_viewer/hero.dart';
@@ -30,16 +18,6 @@ import 'package:PiliPlus/pages/article/view.dart';
 import 'package:PiliPlus/utils/app_scheme.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
 import 'package:PiliPlus/utils/duration_utils.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/utils/extension/num_ext.dart';
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/id_utils.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -426,27 +404,11 @@ class ChatItem extends StatelessWidget {
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget msgTypeVideoCard_11(ThemeData theme, content, Color textColor) {
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget msgTypeVideoCard_11(
     ThemeData theme,
     content,
     Color textColor,
   ) {
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     String? attachMsg;
     try {
       attachMsg = content['attach_msg']?['content'];
@@ -459,94 +421,6 @@ class ChatItem extends StatelessWidget {
           borderRadius: Style.mdRadius,
           color: theme.colorScheme.onInverseSurface,
         ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        child: LayoutBuilder(
-          builder: (_, constrains) {
-            return GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTap: () async {
-                try {
-                  SmartDialog.showLoading();
-                  final bvid = content["bvid"];
-                  final res = await SearchHttp.ab2cWithDimension(bvid: bvid);
-                  final cid = res?.cid;
-                  SmartDialog.dismiss();
-                  if (cid != null) {
-                    PageUtils.toVideoPage(
-                      bvid: bvid,
-                      cid: cid,
-                      cover: content['cover'],
-                      dimension: res!.dimension,
-                      // title: res.title,
-                    );
-                  }
-                } catch (err) {
-                  SmartDialog.dismiss();
-                  SmartDialog.showToast(err.toString());
-                }
-              },
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Stack(
-                    clipBehavior: Clip.none,
-                    children: [
-                      NetworkImgLayer(
-                        width: constrains.maxWidth,
-                        height: constrains.maxWidth / Style.aspectRatio16x9,
-                        src: content['cover'],
-                        borderRadius: const .vertical(top: Style.imgRadius),
-                      ),
-                      PBadge(
-                        left: 6,
-                        bottom: 6,
-                        type: .gray,
-                        text: content['times'] == 0
-                            ? '--:--'
-                            : DurationUtils.formatDuration(content['times']),
-                      ),
-                    ],
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 8,
-                    ),
-                    child: Text(
-                      content['times'] == 0 ? '内容已失效' : content['title'],
-                      style: TextStyle(
-                        letterSpacing: 0.6,
-                        height: 1.5,
-                        color: textColor,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  ),
-                  if (attachMsg?.isNotEmpty ?? false)
-                    Container(
-                      margin: const .fromLTRB(12, 0, 12, 8),
-                      padding: const .symmetric(horizontal: 11, vertical: 3.5),
-                      decoration: BoxDecoration(
-                        color: theme.colorScheme.surface,
-                        borderRadius: const .all(.circular(6)),
-                      ),
-                      child: msgTypeText_1(
-                        theme,
-                        content: content['attach_msg'],
-                        textColor: textColor,
-                      ),
-                    ),
-                ],
-              ),
-            );
-          },
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: GestureDetector(
           behavior: .opaque,
           onTap: () async {
@@ -626,13 +500,6 @@ class ChatItem extends StatelessWidget {
                 ),
             ],
           ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       ),
     );
@@ -932,42 +799,6 @@ class ChatItem extends StatelessWidget {
 
   Widget msgTypePictureCard_13(dynamic content) {
     final String? url = content['jump_url'];
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final maxWidth = math.max(400.0, constraints.maxWidth);
-        Widget child = ClipRRect(
-          borderRadius: Style.mdRadius,
-          child: CachedNetworkImage(
-            width: maxWidth,
-            gaplessPlayback: true,
-            memCacheWidth: maxWidth.cacheSize(context),
-            imageUrl: ImageUtils.thumbnailUrl(content['pic_url']),
-            placeholder: (_, _) => const SizedBox.shrink(),
-          ),
-        );
-        if (url != null && url.isNotEmpty) {
-          child = GestureDetector(
-            onTap: () => PiliScheme.routePushFromUrl(url),
-            child: child,
-          );
-        }
-        return Align(
-          alignment: Alignment.topCenter,
-          child: SizedBox(
-            width: maxWidth,
-            child: child,
-          ),
-        );
-      },
-    );
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget child = ClipRRect(
       borderRadius: Style.mdRadius,
       child: CachedNetworkImage(
@@ -982,13 +813,6 @@ class ChatItem extends StatelessWidget {
       );
     }
     return SizedBox(width: 400.0, child: child);
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   Widget def(Color textColor, {err}) {

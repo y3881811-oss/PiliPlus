@@ -509,19 +509,7 @@ class _EpisodePanelState extends State<EpisodePanel>
     int? view;
     int? danmaku;
     bool? isCharging;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    bool? cacheWidth;
-=======
     bool? isCacheWidth;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    bool? isCacheWidth;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    bool? isCacheWidth;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
     switch (episode) {
       case Part part:
@@ -529,19 +517,7 @@ class _EpisodePanelState extends State<EpisodePanel>
         title = part.part!;
         duration = part.duration;
         pubdate = part.ctime;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        cacheWidth = part.dimension?.cacheWidth;
-=======
         isCacheWidth = part.dimension?.isCacheWidth;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        isCacheWidth = part.dimension?.isCacheWidth;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        isCacheWidth = part.dimension?.isCacheWidth;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         break;
       case ugc.EpisodeItem item:
         title = item.title!;
@@ -554,19 +530,7 @@ class _EpisodePanelState extends State<EpisodePanel>
             view = stat.view;
             danmaku = stat.danmaku;
           }
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          cacheWidth = arc.dimension?.cacheWidth;
-=======
           isCacheWidth = arc.dimension?.isCacheWidth;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-          isCacheWidth = arc.dimension?.isCacheWidth;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          isCacheWidth = arc.dimension?.isCacheWidth;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         }
         if (item.attribute == 8) {
           isCharging = true;
@@ -583,19 +547,7 @@ class _EpisodePanelState extends State<EpisodePanel>
           duration = item.duration == null ? null : item.duration! ~/ 1000;
         }
         pubdate = item.pubTime;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        cacheWidth = item.dimension?.cacheWidth;
-=======
         isCacheWidth = item.dimension?.isCacheWidth;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        isCacheWidth = item.dimension?.isCacheWidth;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        isCacheWidth = item.dimension?.isCacheWidth;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         break;
     }
     late final Color primary = colorScheme.primary;
@@ -639,19 +591,7 @@ class _EpisodePanelState extends State<EpisodePanel>
                           src: cover,
                           width: 160,
                           height: 100,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                          cacheWidth: cacheWidth,
-=======
                           isCacheWidth: isCacheWidth ?? true,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                          isCacheWidth: isCacheWidth ?? true,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                          isCacheWidth: isCacheWidth ?? true,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         ),
                         if (duration != null && duration > 0)
                           PBadge(

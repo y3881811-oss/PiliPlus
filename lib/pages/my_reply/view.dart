@@ -95,19 +95,7 @@ class _MyReplyState extends State<MyReply> with DynMixin {
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
           _replies.isNotEmpty
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              ? ViewSliverSafeArea(
-=======
               ? ViewSliverSafeArea.all(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-              ? ViewSliverSafeArea.all(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-              ? ViewSliverSafeArea.all(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   sliver: SliverMasonryGrid(
                     crossAxisSpacing: 4,
                     gridDelegate: dynGridDelegate,
@@ -115,19 +103,7 @@ class _MyReplyState extends State<MyReply> with DynMixin {
                       childCount: _replies.length,
                       (context, index) => ReplyItemGrpc(
                         replyLevel: 0,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                        needDivider: false,
-=======
                         needsDivider: false,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                        needsDivider: false,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                        needsDivider: false,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         replyItem: _replies[index],
                         replyReply: _replyReply,
                         onDelete: (_, _) => _onDelete(index),

@@ -70,23 +70,7 @@ class _MainReplyPageState extends State<MainReplyPage>
       body: fabAnimWrapper(
         child: refreshIndicator(
           onRefresh: controller.onRefresh,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          child: Padding(
-            padding: EdgeInsets.only(
-              left: padding.left,
-              right: padding.right,
-            ),
-=======
           child: ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-          child: ViewSafeArea.horizontal(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          child: ViewSafeArea.horizontal(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             child: CustomScrollView(
               physics: const AlwaysScrollableScrollPhysics(),
               slivers: [
@@ -99,29 +83,9 @@ class _MainReplyPageState extends State<MainReplyPage>
       ),
       fab: SlideTransition(
         position: fabAnimation,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        child: Padding(
-          padding: .only(
-            right: kFloatingActionButtonMargin + padding.right,
-            bottom: kFloatingActionButtonMargin + padding.bottom,
-          ),
-=======
         child: ViewSafeArea.fab(
           minRight: kFloatingActionButtonMargin,
           minBottom: kFloatingActionButtonMargin,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        child: ViewSafeArea.fab(
-          minRight: kFloatingActionButtonMargin,
-          minBottom: kFloatingActionButtonMargin,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        child: ViewSafeArea.fab(
-          minRight: kFloatingActionButtonMargin,
-          minBottom: kFloatingActionButtonMargin,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: FloatingActionButton(
             heroTag: null,
             onPressed: () {
@@ -239,19 +203,7 @@ class _MainReplyPageState extends State<MainReplyPage>
             ),
           ),
         ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        body: ViewSafeArea(
-=======
         body: ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        body: ViewSafeArea.horizontal(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        body: ViewSafeArea.horizontal(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: VideoReplyReplyPanel(
             enableSlide: false,
             id: id,

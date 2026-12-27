@@ -25,34 +25,12 @@ class ChatListView extends ListView {
     super.physics,
     super.padding,
     required super.itemBuilder,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    // ignore: deprecated_member_use
-    super.findChildIndexCallback,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     super.findItemIndexCallback,
     required super.separatorBuilder,
     required super.itemCount,
     super.addAutomaticKeepAlives,
     super.addRepaintBoundaries,
     super.addSemanticIndexes,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    // ignore: deprecated_member_use
-    super.cacheExtent,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     super.scrollCacheExtent,
     super.dragStartBehavior,
     super.keyboardDismissBehavior,

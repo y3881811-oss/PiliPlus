@@ -66,42 +66,6 @@ class ReplySearchItem extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              AspectRatio(
-                aspectRatio: Style.aspectRatio,
-                child: LayoutBuilder(
-                  builder: (context, boxConstraints) {
-                    return Stack(
-                      children: [
-                        NetworkImgLayer(
-                          src: cover,
-                          width: boxConstraints.maxWidth,
-                          height: boxConstraints.maxHeight,
-                        ),
-                        if (category != null)
-                          PBadge(
-                            right: 6,
-                            top: 6,
-                            text: category,
-                          ),
-                        if (duration != null)
-                          PBadge(
-                            right: 6,
-                            bottom: 6,
-                            text: DurationUtils.formatDuration(duration),
-                            type: PBadgeType.gray,
-                          ),
-                      ],
-                    );
-                  },
-                ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Stack(
                 children: [
                   NetworkImgLayer(
@@ -123,13 +87,6 @@ class ReplySearchItem extends StatelessWidget {
                       type: PBadgeType.gray,
                     ),
                 ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
               const SizedBox(width: 10),
               Expanded(

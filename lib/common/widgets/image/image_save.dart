@@ -1,18 +1,5 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'dart:math' as math;
 
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'dart:math' as math;
-
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'dart:math' as math;
-
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
@@ -22,32 +9,11 @@ import 'package:PiliPlus/pages/common/publish/publish_route.dart';
 import 'package:PiliPlus/utils/image_utils.dart';
 import 'package:PiliPlus/utils/platform_utils.dart';
 import 'package:PiliPlus/utils/utils.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:flutter/rendering.dart' show RenderProxyBox, BoxHitTestResult;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:material_ui/material_ui.dart';
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-const _iconSize = 20.0;
-
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 part 'image_save_layout.dart';
 
 const _iconSize = 20.0;
@@ -62,13 +28,6 @@ enum _ImageCoverType {
   const _ImageCoverType(this.aspectRatio);
 }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 void showPgcCover({
   required String? title,
   required String? cover,
@@ -79,20 +38,7 @@ void showPgcCover({
   cover: cover,
   aid: aid,
   bvid: bvid,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  orientation: .portrait,
-  aspectRatio: Style.aspectRatio3x4,
-=======
   type: .portrait,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  type: .portrait,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  type: .portrait,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 );
 
 void imageSaveDialog({
@@ -100,134 +46,14 @@ void imageSaveDialog({
   required String? cover,
   dynamic aid,
   String? bvid,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Orientation orientation = .landscape,
-  double aspectRatio = Style.aspectRatio16x9,
-=======
   // ignore: library_private_types_in_public_api
   _ImageCoverType type = .landscape,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  // ignore: library_private_types_in_public_api
-  _ImageCoverType type = .landscape,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  // ignore: library_private_types_in_public_api
-  _ImageCoverType type = .landscape,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }) {
   Get.key.currentState!.push(
     PublishRoute(
       transitionDuration: const Duration(milliseconds: 200),
       pageBuilder: (context, animation, secondaryAnimation) {
         final colorScheme = ColorScheme.of(context);
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        final double width, height;
-        switch (orientation) {
-          case .portrait:
-            height = MediaQuery.sizeOf(context).shortestSide * 0.8;
-            width = height * aspectRatio;
-          case .landscape:
-            width = MediaQuery.sizeOf(context).shortestSide - 16;
-            height = width / aspectRatio;
-        }
-
-        return Center(
-          child: Container(
-            width: width,
-            margin: const .symmetric(horizontal: Style.safeSpace),
-            decoration: _ImageDecoration(
-              imageHeight: height,
-              color: colorScheme.surface,
-              borderRadius: const .all(Style.imgRadius),
-            ),
-            child: Column(
-              mainAxisSize: .min,
-              children: [
-                IgnorePointer(
-                  child: NetworkImgLayer(
-                    src: cover,
-                    quality: 100,
-                    width: width,
-                    height: height,
-                    borderRadius: const .vertical(top: Style.imgRadius),
-                  ),
-                ),
-                Padding(
-                  padding: const .fromLTRB(12, 10, 8, 10),
-                  child: Row(
-                    children: [
-                      if (title != null)
-                        Expanded(
-                          child: SelectionText(
-                            title,
-                            style: TextStyle(
-                              fontSize: 14,
-                              color: colorScheme.onSurface,
-                            ),
-                          ),
-                        )
-                      else
-                        const Spacer(),
-                      if (aid != null || bvid != null)
-                        iconButton(
-                          iconSize: _iconSize,
-                          tooltip: '稍后再看',
-                          onPressed: () => {
-                            Get.back(),
-                            UserHttp.toViewLater(aid: aid, bvid: bvid),
-                          },
-                          icon: const Icon(Icons.watch_later_outlined),
-                        ),
-                      if (cover != null && cover.isNotEmpty) ...[
-                        if (PlatformUtils.isMobile)
-                          iconButton(
-                            iconSize: _iconSize,
-                            tooltip: '分享',
-                            onPressed: () {
-                              Get.back();
-                              ImageUtils.onShareImg(cover);
-                            },
-                            icon: const Icon(Icons.share),
-                          )
-                        else
-                          iconButton(
-                            iconSize: 18,
-                            tooltip: '复制链接',
-                            onPressed: () {
-                              Get.back();
-                              Utils.copyText(cover);
-                            },
-                            icon: const Icon(Icons.copy),
-                          ),
-                        iconButton(
-                          iconSize: _iconSize,
-                          tooltip: '保存封面图',
-                          onPressed: () async {
-                            bool saveStatus = await ImageUtils.downloadImg([
-                              cover,
-                            ]);
-                            if (saveStatus) {
-                              Get.back();
-                            }
-                          },
-                          icon: const Icon(Icons.download),
-                        ),
-                      ],
-                    ],
-                  ),
-                ),
-              ],
-            ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         return _ImageCover(
           type: type,
           radius: Style.imgRadius,
@@ -305,13 +131,6 @@ void imageSaveDialog({
                 ),
               ),
             ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ),
         );
       },
@@ -323,88 +142,3 @@ void imageSaveDialog({
     ),
   );
 }
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-class _ImageDecoration extends Decoration {
-  const _ImageDecoration({
-    required this.color,
-    required this.imageHeight,
-    required this.borderRadius,
-  });
-
-  final Color color;
-  final double imageHeight;
-  final BorderRadius borderRadius;
-
-  @override
-  Path getClipPath(Rect rect, TextDirection textDirection) {
-    return Path()..addRRect(borderRadius.resolve(textDirection).toRRect(rect));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    if (identical(this, other)) {
-      return true;
-    }
-    if (other.runtimeType != runtimeType) {
-      return false;
-    }
-    return other is _ImageDecoration &&
-        other.color == color &&
-        other.borderRadius == borderRadius &&
-        imageHeight == other.imageHeight;
-  }
-
-  @override
-  int get hashCode => Object.hash(color, borderRadius, imageHeight);
-
-  @override
-  bool hitTest(Size size, Offset position, {TextDirection? textDirection}) {
-    return position.dy >= imageHeight;
-  }
-
-  @override
-  BoxPainter createBoxPainter([VoidCallback? onChanged]) {
-    assert(onChanged != null);
-    return _ImageDecorationPainter(this, onChanged);
-  }
-}
-
-class _ImageDecorationPainter extends BoxPainter {
-  _ImageDecorationPainter(this._decoration, super.onChanged);
-
-  final _ImageDecoration _decoration;
-
-  Paint? _cachedBackgroundPaint;
-  Paint _getBackgroundPaint(Rect rect) {
-    if (_cachedBackgroundPaint == null) {
-      final paint = Paint()..color = _decoration.color;
-      _cachedBackgroundPaint = paint;
-    }
-
-    return _cachedBackgroundPaint!;
-  }
-
-  @override
-  void paint(Canvas canvas, Offset offset, ImageConfiguration configuration) {
-    assert(configuration.size != null);
-    final Rect rect = offset & configuration.size!;
-    canvas.drawRRect(
-      _decoration.borderRadius.toRRect(rect),
-      _getBackgroundPaint(rect),
-    );
-  }
-
-  @override
-  String toString() {
-    return '_ImagePainter for $_decoration';
-  }
-}
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062

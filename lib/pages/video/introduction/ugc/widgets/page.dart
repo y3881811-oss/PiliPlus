@@ -14,18 +14,7 @@ class PagePanel extends StatefulWidget {
     this.bvid,
     this.cover,
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.isCurr,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.isCurr,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.isCurr,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     this.cidSet,
     this.onDownload,
 
@@ -40,18 +29,7 @@ class PagePanel extends StatefulWidget {
   final String? cover;
   final List<Part>? parts;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final bool? isCurr;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final bool? isCurr;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final bool? isCurr;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final Set<int>? cidSet;
   final bool Function(Part part)? onDownload;
 
@@ -102,31 +80,10 @@ class _PagePanelState extends State<PagePanel> {
     super.initState();
     _reset();
     _scrollController = ScrollController(keepScrollOffset: false);
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    if (_isCurr && _index > 0) {
-      WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
-    }
-  }
-
-  void _jumpToCurrent([_, bool anim = false]) {
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   void _jumpToCurrent([_, bool anim = false]) {
     if (!widget.showList) return;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final position = _scrollController.position;
     final scrollOffset = calcPageItemOffset(
       index: _index,
@@ -152,24 +109,9 @@ class _PagePanelState extends State<PagePanel> {
       _ugcController.indexNotifier.removeListener(_listener);
       _parts = widget.parts!;
     }
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     if ((_isCurr || widget.isCurr == true) && _index > 0) {
       WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
     }
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    if ((_isCurr || widget.isCurr == true) && _index > 0) {
-      WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
-    }
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    if ((_isCurr || widget.isCurr == true) && _index > 0) {
-      WidgetsBinding.instance.addPostFrameCallback(_jumpToCurrent);
-    }
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   (bool bvidChanged, bool dispose) _initIfNeeded() {
@@ -252,19 +194,7 @@ class _PagePanelState extends State<PagePanel> {
   }
 
   Widget _buildItem(int index) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final isCurr = _isCurr && _index == index;
-=======
     final isCurr = (_isCurr || widget.isCurr == true) && _index == index;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    final isCurr = (_isCurr || widget.isCurr == true) && _index == index;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    final isCurr = (_isCurr || widget.isCurr == true) && _index == index;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final item = _parts[index];
     return Container(
       width: kPageItemExtent,
@@ -332,11 +262,7 @@ class _PagePanelState extends State<PagePanel> {
                     strutStyle: const .new(height: 1.1, fontSize: 13),
                     TextSpan(
                       children: [
-<<<<<<< HEAD
-                        if (isCurr)
-=======
                         if (isCurr && _isCurr)
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                           WidgetSpan(
                             alignment: .middle,
                             child: Padding(
@@ -353,14 +279,6 @@ class _PagePanelState extends State<PagePanel> {
                         else if (widget.cidSet?.contains(item.cid) ?? false)
                           WidgetSpan(
                             alignment: .middle,
-<<<<<<< HEAD
-                            child: Icon(
-                              size: 13,
-                              color: colorScheme.secondary.withValues(
-                                alpha: .8,
-                              ),
-                              FontAwesomeIcons.circleDown,
-=======
                             child: Padding(
                               padding: const .only(right: 6),
                               child: Icon(
@@ -370,7 +288,6 @@ class _PagePanelState extends State<PagePanel> {
                                 ),
                                 FontAwesomeIcons.circleDown,
                               ),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                             ),
                           ),
                         TextSpan(text: item.part),

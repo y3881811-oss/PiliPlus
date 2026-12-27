@@ -29,10 +29,7 @@ import 'package:piliplus_share/video_box_constraints.dart';
 const _kMinExtent = kToolbarHeight;
 
 typedef VideoHeaderCallback = void Function(
-<<<<<<< HEAD
   double videoHeight,
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   double minVideoHeight,
   double maxVideoHeight,
 );
@@ -40,49 +37,31 @@ typedef VideoHeaderCallback = void Function(
 class VideoHeader extends SingleChildRenderObjectWidget {
   const VideoHeader({
     super.key,
-<<<<<<< HEAD
-=======
     required this.ratio,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.isVertical,
     required this.isFullScreen,
     required this.padding,
     required this.callback,
-<<<<<<< HEAD
-    required super.child,
-  });
-
-=======
     required this.controller,
     required super.child,
   });
 
   final double ratio;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final bool isVertical;
   final bool isFullScreen;
   final EdgeInsets padding;
   final VideoHeaderCallback callback;
-<<<<<<< HEAD
-=======
   final ScrollController controller;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   RenderObject createRenderObject(BuildContext context) {
     return _RenderVideoHeader(
-<<<<<<< HEAD
-=======
       ratio: ratio,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       isVertical: isVertical,
       isFullScreen: isFullScreen,
       padding: padding,
       callback: callback,
-<<<<<<< HEAD
-=======
       controller: controller,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
@@ -92,10 +71,7 @@ class VideoHeader extends SingleChildRenderObjectWidget {
     _RenderVideoHeader renderObject,
   ) {
     renderObject
-<<<<<<< HEAD
-=======
       ..ratio = ratio
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ..padding = padding
       ..isVertical = isVertical
       ..isFullScreen = isFullScreen;
@@ -104,22 +80,11 @@ class VideoHeader extends SingleChildRenderObjectWidget {
 
 class _RenderVideoHeader extends RenderSliverSingleBoxAdapter {
   _RenderVideoHeader({
-<<<<<<< HEAD
-=======
     required this._ratio,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this._isVertical,
     required this._isFullScreen,
     required this.padding,
     required this._callback,
-<<<<<<< HEAD
-  });
-
-  final VideoHeaderCallback _callback;
-
-  EdgeInsets padding;
-
-=======
     required this._controller,
   });
 
@@ -140,19 +105,15 @@ class _RenderVideoHeader extends RenderSliverSingleBoxAdapter {
 
   double _lastOffset = 0.0;
 
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   bool _isFullScreen;
   bool get isFullScreen => _isFullScreen;
   set isFullScreen(bool value) {
     if (_isFullScreen == value) return;
-<<<<<<< HEAD
-=======
     if (value) {
       _lastOffset = constraints.scrollOffset;
     } else {
       _controller.positions.single.correctPixels(_lastOffset);
     }
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _isFullScreen = value;
     markNeedsLayout();
   }
@@ -170,19 +131,12 @@ class _RenderVideoHeader extends RenderSliverSingleBoxAdapter {
   late double _maxVideoHeight;
   SliverConstraints? _constraints;
   void _initIfNeeded(SliverConstraints constraints) {
-<<<<<<< HEAD
-    if (_constraints == constraints) {
-=======
     if (!_isDirty && _constraints == constraints) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       _initVideoHeight();
       return;
     }
 
-<<<<<<< HEAD
-=======
     _isDirty = false;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _constraints = constraints;
     final crossExtent = constraints.crossAxisExtent;
     final mainExtent = constraints.viewportMainAxisExtent + padding.top;
@@ -195,24 +149,16 @@ class _RenderVideoHeader extends RenderSliverSingleBoxAdapter {
       shortestSide = crossExtent;
     }
     _minVideoHeight = shortestSide / Style.aspectRatio16x9;
-<<<<<<< HEAD
-    _maxVideoHeight = math.max(longestSide * 0.65, shortestSide);
-=======
     final maxHeight = longestSide * 0.65;
     _maxVideoHeight = _isVertical
         ? math.min(maxHeight, shortestSide / _ratio)
         : maxHeight;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _initVideoHeight();
   }
 
   void _initVideoHeight() {
     _videoHeight = isVertical ? _maxVideoHeight : _minVideoHeight;
-<<<<<<< HEAD
     _callback(_videoHeight, _minVideoHeight, _maxVideoHeight);
-=======
-    _callback(_minVideoHeight, _maxVideoHeight);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 
   @override

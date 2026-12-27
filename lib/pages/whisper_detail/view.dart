@@ -10,18 +10,7 @@ import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show platformAlwaysClampingPhysics;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/bilibili/im/type.pb.dart' show Msg;
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/msg.dart';
@@ -65,16 +54,6 @@ class _WhisperDetailPageState
 
   @override
   Widget build(BuildContext context) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final padding = MediaQuery.viewPaddingOf(context);
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     late final containerColor = ElevationOverlay.colorWithOverlay(
       theme.colorScheme.surface,
       theme.hoverColor,
@@ -142,20 +121,7 @@ class _WhisperDetailPageState
           const SizedBox(width: 5),
         ],
       ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      body: Padding(
-        padding: EdgeInsets.only(left: padding.left, right: padding.right),
-=======
       body: ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: Column(
           children: [
             Expanded(
@@ -177,19 +143,7 @@ class _WhisperDetailPageState
                 child: buildPanelContainer(containerColor),
               ),
             ] else
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              SizedBox(height: padding.bottom),
-=======
               const ViewSafeArea.bottom(),
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-              const ViewSafeArea.bottom(),
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-              const ViewSafeArea.bottom(),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           ],
         ),
       ),

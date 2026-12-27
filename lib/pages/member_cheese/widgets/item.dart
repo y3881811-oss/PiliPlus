@@ -71,15 +71,6 @@ class MemberCheeseItem extends StatelessWidget {
         ],
       );
     }
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    void onLongPress() => imageSaveDialog(title: item.title, cover: item.cover);
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
     void onLongPress() => imageSaveDialog(title: item.title, cover: item.cover);
 
@@ -102,13 +93,6 @@ class MemberCheeseItem extends StatelessWidget {
       );
     }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return Material(
       type: MaterialType.transparency,
       child: InkWell(
@@ -121,54 +105,10 @@ class MemberCheeseItem extends StatelessWidget {
             vertical: 5,
           ),
           child: Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: Style.aspectRatio,
-                child: LayoutBuilder(
-                  builder: (context, boxConstraints) {
-                    Widget child = NetworkImgLayer(
-                      src: item.cover,
-                      width: boxConstraints.maxWidth,
-                      height: boxConstraints.maxHeight,
-                    );
-                    if (item.marks?.isNotEmpty == true) {
-                      return Stack(
-                        clipBehavior: Clip.none,
-                        children: [
-                          child,
-                          PBadge(
-                            right: 6,
-                            top: 6,
-                            text: item.marks!.join('|'),
-                          ),
-                        ],
-                      );
-                    }
-                    return child;
-                  },
-                ),
-              ),
-              const SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             spacing: 10,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               cover,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Expanded(child: child),
             ],
           ),

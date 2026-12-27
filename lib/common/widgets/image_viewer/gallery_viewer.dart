@@ -31,18 +31,7 @@ import 'package:PiliPlus/common/widgets/scroll_physics.dart'
 import 'package:PiliPlus/main.dart' show tmpPadding;
 import 'package:PiliPlus/models/common/image_preview_type.dart';
 import 'package:PiliPlus/plugin/pl_player/utils/fullscreen.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/plugin/pl_player/widgets/simple_video_texture.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/plugin/pl_player/widgets/simple_video_texture.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/plugin/pl_player/widgets/simple_video_texture.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/device_utils.dart';
 import 'package:PiliPlus/utils/extension/num_ext.dart';
 import 'package:PiliPlus/utils/extension/string_ext.dart';
@@ -56,19 +45,7 @@ import 'package:cached_network_image_ce/cached_network_image.dart';
 import 'package:flutter/gestures.dart' show LongPressGestureRecognizer;
 import 'package:flutter/services.dart' show HapticFeedback;
 import 'package:get/get.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:material_ui/material_ui.dart' hide Image;
-=======
 import 'package:material_ui/material_ui.dart' hide Image, LoadingIndicator;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:material_ui/material_ui.dart' hide Image, LoadingIndicator;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:material_ui/material_ui.dart' hide Image, LoadingIndicator;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:media_kit/media_kit.dart';
 import 'package:media_kit_video/media_kit_video.dart';
 
@@ -86,18 +63,7 @@ class GalleryViewer extends StatefulWidget {
     this.initIndex = 0,
     this.onPageChanged,
     this.tag = '',
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
     this.hideSystemBar = true,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    this.hideSystemBar = true,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    this.hideSystemBar = true,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   });
 
   final double minScale;
@@ -107,18 +73,7 @@ class GalleryViewer extends StatefulWidget {
   final int initIndex;
   final ValueChanged<int>? onPageChanged;
   final String tag;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   final bool hideSystemBar;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  final bool hideSystemBar;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  final bool hideSystemBar;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   State<GalleryViewer> createState() => _GalleryViewerState();
@@ -129,16 +84,6 @@ class _GalleryViewerState extends State<GalleryViewer>
   late Size _containerSize;
   late final int _quality;
   late final RxInt _currIndex;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  GlobalKey? _key;
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   EdgeInsets? _padding;
 
   late bool _hasInit = false;
@@ -166,19 +111,7 @@ class _GalleryViewerState extends State<GalleryViewer>
 
   String _getActualUrl(String url) {
     return _quality != 100
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        ? ImageUtils.thumbnailUrl(url, _quality)
-=======
         ? ImageUtils.thumbnailUrl(url, quality: _quality)
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        ? ImageUtils.thumbnailUrl(url, quality: _quality)
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        ? ImageUtils.thumbnailUrl(url, quality: _quality)
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         : url.http2https;
   }
 
@@ -207,20 +140,6 @@ class _GalleryViewerState extends State<GalleryViewer>
     final item = widget.sources[widget.initIndex];
     _playIfNeeded(item);
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    if (!item.isLongPic) {
-      _key = GlobalKey();
-      WidgetsBinding.instance.addPostFrameCallback((_) => _key = null);
-    }
-
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     _pageController = PageController(initialPage: widget.initIndex);
 
     final gestureSettings = MediaQuery.maybeGestureSettingsOf(Get.context!);
@@ -262,25 +181,10 @@ class _GalleryViewerState extends State<GalleryViewer>
   late final bool _hideSystemBar;
 
   void _initHideSystemBar() {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (!widget.hideSystemBar) {
       _hideSystemBar = false;
       return;
     }
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (Platform.isAndroid) {
       if (showSystemBar_) {
         final size = DeviceUtils.size;
@@ -307,23 +211,7 @@ class _GalleryViewerState extends State<GalleryViewer>
       _initHideSystemBar();
       if (_hideSystemBar) {
         tmpPadding = padding;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        hideSystemBar()!.whenComplete(
-          () => WidgetsBinding.instance.addPostFrameCallback(
-            (_) => tmpPadding = null,
-          ),
-        );
-=======
         hideSystemBar();
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        hideSystemBar();
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        hideSystemBar();
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       }
     }
   }
@@ -535,19 +423,7 @@ class _GalleryViewerState extends State<GalleryViewer>
     switch (item.sourceType) {
       case SourceType.fileImage:
         child = Image.file(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          key: _key,
-=======
           placeholder: null,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-          placeholder: null,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          placeholder: null,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           File(item.url),
           filterQuality: .low,
           minScale: widget.minScale,
@@ -563,16 +439,6 @@ class _GalleryViewerState extends State<GalleryViewer>
       case SourceType.networkImage:
         final isLongPic = item.isLongPic;
         child = Image(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          key: _key,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           image: CachedNetworkImageProvider(_getActualUrl(item.url)),
           minScale: widget.minScale,
           maxScale: widget.maxScale,
@@ -580,58 +446,6 @@ class _GalleryViewerState extends State<GalleryViewer>
           doubleTapGestureRecognizer: _doubleTapGestureRecognizer,
           horizontalDragGestureRecognizer: _horizontalDragGestureRecognizer,
           onChangePage: _onChangePage,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          frameBuilder: (context, child, frame, wasSynchronouslyLoaded) {
-            if (wasSynchronouslyLoaded) {
-              return child;
-            }
-            if (frame == null) {
-              if (widget.quality == _quality) {
-                return child;
-              } else {
-                return Image(
-                  image: ResizeImage.resizeIfNeeded(
-                    _containerSize.width.cacheSize(context),
-                    null,
-                    CachedNetworkImageProvider(
-                      ImageUtils.thumbnailUrl(item.url, widget.quality),
-                    ),
-                  ),
-                  minScale: widget.minScale,
-                  maxScale: widget.maxScale,
-                  containerSize: _containerSize,
-                  onDragStart: null,
-                  onDragUpdate: null,
-                  onDragEnd: null,
-                  doubleTapGestureRecognizer: _doubleTapGestureRecognizer,
-                  horizontalDragGestureRecognizer:
-                      _horizontalDragGestureRecognizer,
-                  onChangePage: _onChangePage,
-                );
-                // final isLongPic = item.isLongPic;
-                // return CachedNetworkImage(
-                //   fadeInDuration: Duration.zero,
-                //   fadeOutDuration: Duration.zero,
-                //   // fit: isLongPic ? .fitWidth : null,
-                //   // alignment: isLongPic ? .topCenter : .center,
-                //   imageUrl: ImageUtils.thumbnailUrl(item.url, widget.quality),
-                //   placeholder: (_, _) => const SizedBox.expand(),
-                // );
-              }
-            }
-            return child;
-          },
-          loadingBuilder: loadingBuilder,
-          onDragStart: _onDragStart,
-          onDragUpdate: _onDragUpdate,
-          onDragEnd: _onDragEnd,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           progressBuilder: loadingBuilder,
           onDragStart: _onDragStart,
           onDragUpdate: _onDragUpdate,
@@ -641,29 +455,12 @@ class _GalleryViewerState extends State<GalleryViewer>
               : CachedNetworkImageProvider(
                   ImageUtils.thumbnailUrl(item.url, quality: widget.quality),
                 ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         );
         if (isLongPic) {
           return child;
         }
       case SourceType.livePhoto:
         child = Obx(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          key: _key,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           () => _currIndex.value == index && _videoController != null
               ? Viewer(
                   minScale: widget.minScale,
@@ -678,22 +475,7 @@ class _GalleryViewerState extends State<GalleryViewer>
                       _horizontalDragGestureRecognizer,
                   onChangePage: _onChangePage,
                   child: FittedBox(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                    child: SimpleVideo(
-                      controller: _videoController!,
-                      fill: Colors.transparent,
-                    ),
-=======
                     child: simpleVideo(controller: _videoController!),
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                    child: simpleVideo(controller: _videoController!),
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                    child: simpleVideo(controller: _videoController!),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                 )
               : const SizedBox.shrink(),
@@ -829,39 +611,6 @@ class _GalleryViewerState extends State<GalleryViewer>
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget loadingBuilder(
-    BuildContext context,
-    Widget child,
-    ImageChunkEvent? loadingProgress,
-  ) {
-    return Stack(
-      fit: .expand,
-      alignment: .center,
-      clipBehavior: .none,
-      children: [
-        child,
-        if (loadingProgress != null &&
-            loadingProgress.expectedTotalBytes != null &&
-            loadingProgress.cumulativeBytesLoaded !=
-                loadingProgress.expectedTotalBytes)
-          Center(
-            child: LoadingIndicator(
-              size: 39.4,
-              progress:
-                  loadingProgress.cumulativeBytesLoaded /
-                  loadingProgress.expectedTotalBytes!,
-            ),
-          ),
-      ],
-    );
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   Widget? loadingBuilder(
     BuildContext context,
     ImageChunkEvent? loadingProgress,
@@ -880,12 +629,5 @@ class _GalleryViewerState extends State<GalleryViewer>
       );
     }
     return null;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   }
 }

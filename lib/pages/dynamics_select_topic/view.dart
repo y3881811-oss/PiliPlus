@@ -1,26 +1,8 @@
 import 'dart:async';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'dart:math';
-
-import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models_new/dynamic/dyn_topic_top/topic_item.dart';
 import 'package:PiliPlus/pages/dynamics_select_topic/controller.dart';
@@ -49,28 +31,6 @@ class SelectTopicPanel extends StatefulWidget {
       context: Get.context!,
       useSafeArea: true,
       isScrollControlled: true,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      constraints: BoxConstraints(
-        maxWidth: min(600, MediaQuery.shortestSideOf(context)),
-      ),
-      builder: (context) => DraggableScrollableSheet(
-        expand: false,
-        snap: true,
-        minChildSize: 0,
-        maxChildSize: 1,
-        initialChildSize: offset == 0 ? 0.65 : 1,
-        initialScrollOffset: offset,
-        snapSizes: const [0.65],
-        builder: (context, scrollController) => SelectTopicPanel(
-          scrollController: scrollController,
-          onCachePos: onCachePos,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       constraints: const BoxConstraints(),
       builder: (context) => ModalBottomSheetLayout.width(
         child: DraggableScrollableSheet(
@@ -85,13 +45,6 @@ class SelectTopicPanel extends StatefulWidget {
             scrollController: scrollController,
             onCachePos: onCachePos,
           ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         ),
       ),
     );
@@ -236,29 +189,6 @@ class _SelectTopicPanelState
       Loading() => m3eLoading,
       Success<List<TopicItem>?>(:final response) =>
         response != null && response.isNotEmpty
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            ? ListView.builder(
-                padding: EdgeInsets.only(
-                  bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
-                ),
-                controller: widget.scrollController,
-                itemBuilder: (context, index) {
-                  if (index == response.length - 1) {
-                    _controller.onLoadMore();
-                  }
-                  return DynTopicItem(
-                    item: response[index],
-                    onTap: (item) => Get.back(result: item),
-                  );
-                },
-                itemCount: response.length,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ? CustomScrollView(
                 controller: widget.scrollController,
                 slivers: [
@@ -277,13 +207,6 @@ class _SelectTopicPanelState
                     ),
                   ),
                 ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               )
             : _errWidget(),
       Error(:final errMsg) => _errWidget(errMsg),

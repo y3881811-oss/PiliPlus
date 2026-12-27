@@ -159,25 +159,10 @@ class Request {
     final connectionManager = _enableHttp2
         ? ConnectionManager(
             idleTimeout: const Duration(seconds: 15),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             // 同时声明 http/1.1：只提供 http/1.1 的服务端（RFC 7301 严格实现）
             // 会抛 DioH2NotSupportedException 并落到 fallbackAdapter，
             // 否则 TLS 握手阶段就被 no_application_protocol 拒绝。
             supportedProtocols: const ['h2', 'http/1.1'],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             onClientCreate: enableSystemProxy
                 ? (_, config) => config
                     ..proxy = Uri(
@@ -186,19 +171,7 @@ class Request {
                       port: systemProxyPort,
                     )
                     ..onBadCertificate = (_) => true
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                : Pref.badCertificateCallback
-=======
                 : kDebugMode || Pref.badCertificateCallback
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                : kDebugMode || Pref.badCertificateCallback
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                : kDebugMode || Pref.badCertificateCallback
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 ? (_, config) => config.onBadCertificate = (_) => true
                 : null,
           )

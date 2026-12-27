@@ -22,19 +22,7 @@ import 'package:flutter/rendering.dart'
     show BoxHitTestResult, TransformLayer, BoxParentData;
 import 'package:flutter/widgets.dart';
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-enum PlayerBarType { left, right, title }
-=======
 enum PlayerBarType { left, right }
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-enum PlayerBarType { left, right }
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-enum PlayerBarType { left, right }
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 class PlayerBar
     extends SlottedMultiChildRenderObjectWidget<PlayerBarType, RenderBox> {
@@ -42,30 +30,10 @@ class PlayerBar
     super.key,
     required this.left,
     required this.right,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    this.title,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   });
 
   final Widget left;
   final Widget right;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  final Widget? title;
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   RenderPlayerBar createRenderObject(BuildContext context) {
@@ -76,16 +44,6 @@ class PlayerBar
   Widget? childForSlot(slot) => switch (slot) {
     .left => left,
     .right => right,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    .title => title,
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   };
 
   @override
@@ -98,16 +56,6 @@ class RenderPlayerBar extends RenderBox
         SlottedLayoutMixin<PlayerBarType> {
   RenderBox get left => childForSlot(.left)!;
   RenderBox get right => childForSlot(.right)!;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  RenderBox? get title => childForSlot(.title);
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Iterable<PlayerBarType> get slots => PlayerBarType.values;
@@ -119,47 +67,6 @@ class RenderPlayerBar extends RenderBox
     _transform = null;
     final maxWidth = constraints.maxWidth;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final title = this.title;
-    if (title != null) {
-      final c = constraints.loosen();
-      final left = this.left..layout(c, parentUsesSize: true);
-      final right = this.right..layout(c, parentUsesSize: true);
-      final leftSize = left.size;
-      final rightSize = right.size;
-
-      title.layout(
-        BoxConstraints(
-          maxWidth: math.max(0, maxWidth - leftSize.width - rightSize.width),
-        ),
-        parentUsesSize: true,
-      );
-
-      final titleSize = title.size;
-      final height = math.max(
-        math.max(leftSize.height, rightSize.height),
-        titleSize.height,
-      );
-
-      setOffset(left, Offset(0, (height - leftSize.height) / 2));
-      setOffset(
-        right,
-        Offset(maxWidth - rightSize.width, (height - rightSize.height) / 2),
-      );
-      setOffset(title, Offset(leftSize.width, (height - titleSize.height) / 2));
-
-      size = constraints.constrainDimensions(maxWidth, height);
-      return;
-    }
-
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final c = constraints.copyWith(maxWidth: .infinity);
     final left = this.left..layout(c, parentUsesSize: true);
     final right = this.right..layout(c, parentUsesSize: true);

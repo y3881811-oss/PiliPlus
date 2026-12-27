@@ -7,19 +7,7 @@
 import 'package:PiliPlus/common/widgets/flutter/text_field/editable_text.dart';
 import 'package:cupertino_ui/cupertino_ui.dart'
     hide EditableText, EditableTextState;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:flutter/scheduler.dart';
-=======
 import 'package:flutter/scheduler.dart' show SchedulerBinding;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:flutter/scheduler.dart' show SchedulerBinding;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:flutter/scheduler.dart' show SchedulerBinding;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:flutter/services.dart'
     show SelectionChangedCause, SuggestionSpan;
 import 'package:material_ui/material_ui.dart'
@@ -66,19 +54,7 @@ class SpellCheckSuggestionsToolbar extends StatelessWidget {
            buildButtonItems(editableTextState) ?? <ContextMenuButtonItem>[],
        anchor = getToolbarAnchor(editableTextState.contextMenuAnchors);
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  /// {@template flutter.material.SpellCheckSuggestionsToolbar.anchor}
-=======
   /// {@template material_ui.SpellCheckSuggestionsToolbar.anchor}
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  /// {@template material_ui.SpellCheckSuggestionsToolbar.anchor}
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  /// {@template material_ui.SpellCheckSuggestionsToolbar.anchor}
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   /// The focal point below which the toolbar attempts to position itself.
   /// {@endtemplate}
   final Offset anchor;

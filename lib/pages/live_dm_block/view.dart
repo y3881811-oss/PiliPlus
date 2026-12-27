@@ -3,18 +3,7 @@ import 'package:PiliPlus/common/widgets/keep_alive_wrapper.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/live/live_info_by_user/shield_user_list.dart';
 import 'package:PiliPlus/pages/live_dm_block/controller.dart';
 import 'package:PiliPlus/pages/search/widgets/search_text.dart';
@@ -36,29 +25,9 @@ class _LiveDmBlockPageState extends State<LiveDmBlockPage> {
     LiveDmBlockController(),
     tag: Utils.generateRandomString(8),
   );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  late EdgeInsets padding;
 
   @override
   Widget build(BuildContext context) {
-    padding = MediaQuery.viewPaddingOf(context);
-=======
-
-  @override
-  Widget build(BuildContext context) {
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-
-  @override
-  Widget build(BuildContext context) {
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-
-  @override
-  Widget build(BuildContext context) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget tabBar = TabBar(
       controller: _controller.tabController,
       tabs: const [
@@ -82,20 +51,7 @@ class _LiveDmBlockPageState extends State<LiveDmBlockPage> {
 
     return SimpleScaffold(
       appBar: AppBar(title: const Text('弹幕屏蔽')),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      body: Padding(
-        padding: .only(left: padding.left, right: padding.right),
-=======
       body: ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: Column(
           children: [
             tabBar,
@@ -103,29 +59,9 @@ class _LiveDmBlockPageState extends State<LiveDmBlockPage> {
           ],
         ),
       ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      fab: Padding(
-        padding: .only(
-          right: kFloatingActionButtonMargin + padding.right,
-          bottom: kFloatingActionButtonMargin + padding.bottom,
-        ),
-=======
       fab: ViewSafeArea.fab(
         minRight: kFloatingActionButtonMargin,
         minBottom: kFloatingActionButtonMargin,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      fab: ViewSafeArea.fab(
-        minRight: kFloatingActionButtonMargin,
-        minBottom: kFloatingActionButtonMargin,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      fab: ViewSafeArea.fab(
-        minRight: kFloatingActionButtonMargin,
-        minBottom: kFloatingActionButtonMargin,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: FloatingActionButton(
           tooltip: '添加',
           onPressed: _addShieldKeyword,
@@ -140,35 +76,6 @@ class _LiveDmBlockPageState extends State<LiveDmBlockPage> {
       return scrollableError;
     }
     return SingleChildScrollView(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      padding: EdgeInsets.only(
-        top: 12,
-        left: 12,
-        right: 12,
-        bottom: padding.bottom + 100,
-      ),
-      child: Wrap(
-        spacing: 12,
-        runSpacing: 12,
-        children: list.mapIndexed(
-          (i, e) {
-            return SearchText(
-              text: e is ShieldUserList ? e.uname : e as String,
-              onTap: (value) => showConfirmDialog(
-                context: context,
-                title: const Text('确定删除该规则？'),
-                onConfirm: () => _controller.onRemove(i, e),
-              ),
-            );
-          },
-        ).toList(),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: ViewSafeArea.bottom(
         minTop: 12,
         minLeft: 12,
@@ -189,13 +96,6 @@ class _LiveDmBlockPageState extends State<LiveDmBlockPage> {
             },
           ).toList(),
         ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       ),
     );
   }

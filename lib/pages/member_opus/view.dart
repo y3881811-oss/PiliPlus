@@ -4,21 +4,8 @@ import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/bilibili/app/dynamic/v2.pb.dart'
     show OpusFlowItem;
 import 'package:PiliPlus/http/loading_state.dart';
@@ -78,16 +65,6 @@ class _MemberOpusState extends State<MemberOpus>
   @override
   Widget build(BuildContext context) {
     super.build(context);
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final bottom = MediaQuery.viewPaddingOf(context).bottom;
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return ScaffoldLayout(
       body: refreshIndicator(
         isClampingScrollPhysics: true,
@@ -96,32 +73,10 @@ class _MemberOpusState extends State<MemberOpus>
           child: CustomScrollView(
             physics: const AlwaysScrollableScrollPhysics(),
             slivers: [
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              SliverPadding(
-                padding: EdgeInsets.only(
-                  top: widget.isSingle ? 12 : 0,
-                  left: Style.safeSpace,
-                  right: Style.safeSpace,
-                  bottom: bottom + 100,
-                ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ViewSliverSafeArea.bottom(
                 minTop: widget.isSingle ? 12 : 0,
                 minLeft: Style.safeSpace,
                 minRight: Style.safeSpace,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 sliver: Obx(() => _buildBody(_controller.loadingState.value)),
               ),
             ],
@@ -131,29 +86,9 @@ class _MemberOpusState extends State<MemberOpus>
       fab: _controller.filter?.isNotEmpty == true
           ? SlideTransition(
               position: fabAnimation,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              child: Padding(
-                padding: .only(
-                  right: kFloatingActionButtonMargin,
-                  bottom: kFloatingActionButtonMargin + bottom,
-                ),
-=======
               child: ViewSafeArea.bottom(
                 minRight: kFloatingActionButtonMargin,
                 minBottom: kFloatingActionButtonMargin,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-              child: ViewSafeArea.bottom(
-                minRight: kFloatingActionButtonMargin,
-                minBottom: kFloatingActionButtonMargin,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-              child: ViewSafeArea.bottom(
-                minRight: kFloatingActionButtonMargin,
-                minBottom: kFloatingActionButtonMargin,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 child: FloatingActionButton.extended(
                   onPressed: () => showDialog(
                     context: context,

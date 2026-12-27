@@ -1,18 +1,7 @@
 import 'package:PiliPlus/common/widgets/dialog/simple_dialog_option.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/grpc/bilibili/app/im/v1.pb.dart'
     show IMSettingType, Setting;
 import 'package:PiliPlus/http/loading_state.dart';
@@ -176,29 +165,6 @@ class _WhisperSettingsPageState extends State<WhisperSettingsPage> {
         return Builder(
           builder: (context) {
             final keys = response.keys.toList()..sort();
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            return ListView.separated(
-              padding: EdgeInsets.only(
-                bottom: MediaQuery.viewPaddingOf(context).bottom + 100,
-              ),
-              itemCount: keys.length,
-              itemBuilder: (context, index) {
-                final key = keys[index];
-                final item = response[key]!;
-                return ImSettingsItem(
-                  item: item,
-                  onSet: () => onSet(key, response, item),
-                  onRedirect: () => onRedirect(theme, key, response, item),
-                );
-              },
-              separatorBuilder: (context, index) => divider,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             return CustomScrollView(
               slivers: [
                 ViewSliverSafeArea.bottom(
@@ -218,13 +184,6 @@ class _WhisperSettingsPageState extends State<WhisperSettingsPage> {
                   ),
                 ),
               ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             );
           },
         );

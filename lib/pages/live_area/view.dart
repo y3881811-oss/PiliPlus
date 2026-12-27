@@ -4,21 +4,8 @@ import 'package:PiliPlus/common/widgets/keep_alive_wrapper.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
 import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/live/live_area_list/area_item.dart';
@@ -42,18 +29,6 @@ class LiveAreaPage extends StatefulWidget {
 class _LiveAreaPageState extends State<LiveAreaPage> {
   final _controller = Get.put(LiveAreaController());
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  @override
-  Widget build(BuildContext context) {
-    final ThemeData theme = Theme.of(context);
-    final padding = MediaQuery.viewPaddingOf(context);
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ThemeData theme;
 
   @override
@@ -64,13 +39,6 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
 
   @override
   Widget build(BuildContext context) {
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return SimpleScaffold(
       appBar: AppBar(
         title: const Text('全部标签'),
@@ -89,51 +57,15 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
               ]
             : null,
       ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      body: Padding(
-        padding: EdgeInsets.only(left: padding.left, right: padding.right),
-=======
       body: ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      body: ViewSafeArea.horizontal(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             if (_controller.isLogin)
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              Obx(() => _buildFavWidget(theme, _controller.favState.value)),
-            Expanded(
-              child: Obx(
-                () => _buildBody(
-                  theme,
-                  padding.bottom,
-                  _controller.loadingState.value,
-                ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Obx(() => _buildFavWidget(_controller.favState.value)),
             Expanded(
               child: Obx(
                 () => _buildBody(_controller.loadingState.value),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               ),
             ),
           ],
@@ -142,23 +74,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget _buildBody(
-    ThemeData theme,
-    double bottom,
-    LoadingState<List<AreaList>?> loadingState,
-  ) {
-=======
   Widget _buildBody(LoadingState<List<AreaList>?> loadingState) {
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  Widget _buildBody(LoadingState<List<AreaList>?> loadingState) {
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  Widget _buildBody(LoadingState<List<AreaList>?> loadingState) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return switch (loadingState) {
       Loading() => const SizedBox.shrink(),
       Success(:final response) =>
@@ -180,62 +96,6 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
                             (e) => KeepAliveWrapper(
                               child: e.areaList.isNullOrEmpty
                                   ? const SizedBox.shrink()
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                                  : GridView.builder(
-                                      padding: EdgeInsets.only(
-                                        top: 12,
-                                        bottom: bottom + 100,
-                                      ),
-                                      gridDelegate:
-                                          const SliverGridDelegateWithMaxCrossAxisExtent(
-                                            maxCrossAxisExtent: 100,
-                                            mainAxisSpacing: 10,
-                                            crossAxisSpacing: 10,
-                                            mainAxisExtent: 80,
-                                          ),
-                                      itemCount: e.areaList!.length,
-                                      itemBuilder: (context, index) {
-                                        final item = e.areaList![index];
-                                        return _tagItem(
-                                          theme: theme,
-                                          item: item,
-                                          onPressed: () {
-                                            // success
-                                            bool? isFav =
-                                                _controller.favInfo[item.id];
-                                            if (isFav == true) {
-                                              _controller.favInfo[item.id] =
-                                                  false;
-                                              _controller.favState
-                                                ..value.data.remove(item)
-                                                ..refresh();
-                                              (context as Element)
-                                                  .markNeedsBuild();
-                                            } else {
-                                              // check
-                                              if (_controller
-                                                  .favState
-                                                  .value
-                                                  .isSuccess) {
-                                                _controller.favInfo[item.id] =
-                                                    true;
-                                                _controller.favState
-                                                  ..value.data.add(item)
-                                                  ..refresh();
-                                                (context as Element)
-                                                    .markNeedsBuild();
-                                              }
-                                            }
-                                          },
-                                        );
-                                      },
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                   : CustomScrollView(
                                       slivers: [
                                         ViewSliverSafeArea.bottom(
@@ -289,13 +149,6 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
                                           ),
                                         ),
                                       ],
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                     ),
                             ),
                           )
@@ -312,22 +165,7 @@ class _LiveAreaPageState extends State<LiveAreaPage> {
     };
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget _buildFavWidget(
-    ThemeData theme,
-    LoadingState<List<AreaItem>?> loadingState,
-  ) {
-=======
   Widget _buildFavWidget(LoadingState<List<AreaItem>?> loadingState) {
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  Widget _buildFavWidget(LoadingState<List<AreaItem>?> loadingState) {
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  Widget _buildFavWidget(LoadingState<List<AreaItem>?> loadingState) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (loadingState case Success(:final response)) {
       return Padding(
         padding: const EdgeInsets.symmetric(horizontal: 12),

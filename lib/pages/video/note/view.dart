@@ -4,18 +4,7 @@ import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart';
 import 'package:PiliPlus/common/widgets/image/network_img_layer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/http_error.dart';
 import 'package:PiliPlus/common/widgets/scaffold/mini_scaffold.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/image_type.dart';
 import 'package:PiliPlus/models_new/video/video_note_list/list.dart';
@@ -26,18 +15,7 @@ import 'package:PiliPlus/pages/webview/view.dart';
 import 'package:PiliPlus/utils/accounts.dart';
 import 'package:PiliPlus/utils/bili_utils.dart';
 import 'package:PiliPlus/utils/extension/theme_ext.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:flutter/foundation.dart' show kReleaseMode;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:flutter/foundation.dart' show kReleaseMode;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:flutter/foundation.dart' show kReleaseMode;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:get/get.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -148,44 +126,14 @@ class _NoteListPageState extends State<NoteListPage>
         ],
       ),
     );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    if (!Accounts.main.isLogin) {
-=======
     if (kReleaseMode && !Accounts.main.isLogin) {
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-    if (kReleaseMode && !Accounts.main.isLogin) {
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-    if (kReleaseMode && !Accounts.main.isLogin) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       return child;
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Expanded(child: child),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        Container(
-          padding: EdgeInsets.only(
-            left: 12,
-            right: 12,
-            top: 6,
-            bottom: MediaQuery.viewPaddingOf(context).bottom + 6,
-          ),
-=======
         DecoratedBox(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        DecoratedBox(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        DecoratedBox(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           decoration: BoxDecoration(
             color: theme.hoverColor,
             border: Border(
@@ -195,25 +143,6 @@ class _NoteListPageState extends State<NoteListPage>
               ),
             ),
           ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-          child: Builder(
-            builder: (context) => FilledButton.tonal(
-              style: FilledButton.styleFrom(
-                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                padding: EdgeInsets.zero,
-                shape: const RoundedRectangleBorder(
-                  borderRadius: BorderRadius.all(Radius.circular(6)),
-                ),
-              ),
-              onPressed: () => _onTakeNote(context),
-              child: const Text('开始记笔记'),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: ViewSafeArea.bottom(
             minLeft: 12,
             minRight: 12,
@@ -230,13 +159,6 @@ class _NoteListPageState extends State<NoteListPage>
                 onPressed: () => _onTakeNote(context),
                 child: const Text('开始记笔记'),
               ),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ),
         ),

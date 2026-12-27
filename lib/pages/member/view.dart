@@ -1,69 +1,21 @@
 import 'dart:io' show Platform;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'dart:math' as math;
-
-import 'package:PiliPlus/common/style.dart';
-import 'package:PiliPlus/common/widgets/button/icon_button.dart';
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
 import 'package:PiliPlus/common/style.dart';
 import 'package:PiliPlus/common/widgets/button/icon_button.dart';
 import 'package:PiliPlus/common/widgets/button/style.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/dialog/report_member.dart';
 import 'package:PiliPlus/common/widgets/dynamic_sliver_app_bar/dynamic_sliver_app_bar.dart';
 import 'package:PiliPlus/common/widgets/gesture/tap_gesture_recognizer.dart';
 import 'package:PiliPlus/common/widgets/loading_widget/loading_widget.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/scroll_behavior.dart'
-    show NoOverscrollIndicator;
-import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/common/widgets/modal_bottom_sheet_layout.dart';
 import 'package:PiliPlus/common/widgets/scroll_behavior.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart' show tabBarView;
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/live.dart';
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/http/user.dart';
 import 'package:PiliPlus/models_new/live/live_medal_wall/data.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/models_new/space/space/data.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/models_new/space/space/data.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/models_new/space/space/data.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/models_new/space/space/reservation_card_list.dart';
 import 'package:PiliPlus/pages/coin_log/controller.dart';
 import 'package:PiliPlus/pages/exp_log/controller.dart';
@@ -87,18 +39,7 @@ import 'package:PiliPlus/pages/member_video_web/season_series/view.dart';
 import 'package:PiliPlus/utils/android/android_helper.dart';
 import 'package:PiliPlus/utils/cache_manager.dart';
 import 'package:PiliPlus/utils/date_utils.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/utils/extension/context_ext.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/utils/extension/context_ext.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/utils/extension/context_ext.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/utils/extension/string_ext.dart';
 import 'package:PiliPlus/utils/num_utils.dart';
 import 'package:PiliPlus/utils/page_utils.dart';
@@ -126,14 +67,6 @@ class _MemberPageState extends State<MemberPage> {
   PageController getHeaderController() =>
       _headerController ??= PageController();
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   late ColorScheme colorScheme;
 
   @override
@@ -142,13 +75,6 @@ class _MemberPageState extends State<MemberPage> {
     colorScheme = ColorScheme.of(context);
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   @override
   void initState() {
     super.initState();
@@ -169,48 +95,18 @@ class _MemberPageState extends State<MemberPage> {
     super.dispose();
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context).colorScheme;
-    final padding = MediaQuery.viewPaddingOf(context);
-    return Material(
-      color: theme.surface,
-=======
-  List<Widget> _headerSliverBuilder(
-    BuildContext context,
-    bool innerBoxIsScrolled,
-    SpaceData? response,
-  ) {
-=======
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   double? _appBarHeight;
   void _layoutCallback(double height, double topPadding) {
     _appBarHeight = height;
   }
 
   List<Widget> _headerSliverBuilder(SpaceData? response) {
-<<<<<<< HEAD
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (response != null) {
       return [
         DynamicSliverAppBar.medium(
           actions: _actions(),
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
           maxExtent: _appBarHeight,
           layoutCallback: _layoutCallback,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-          maxExtent: _appBarHeight,
-          layoutCallback: _layoutCallback,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           title: Text(_userController.username ?? ''),
           flexibleSpace: Obx(
             () => UserInfoCard(
@@ -254,78 +150,11 @@ class _MemberPageState extends State<MemberPage> {
   Widget build(BuildContext context) {
     return Material(
       color: colorScheme.surface,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       child: Obx(
         () => switch (_userController.loadingState.value) {
           Loading() => m3eLoading,
           Success(:final response) => ExtendedNestedScrollView(
             onlyOneScrollInBody: true,
-<<<<<<< HEAD
-<<<<<<< HEAD
-            key: _userController.scrollKey,
-            scrollBehavior: const NoOverscrollIndicator(),
-<<<<<<< HEAD
-            pinnedHeaderSliverHeightBuilder: () =>
-                kToolbarHeight + MediaQuery.viewPaddingOf(context).top,
-            headerSliverBuilder: (context, innerBoxIsScrolled) {
-              if (response != null) {
-                return [
-                  DynamicSliverAppBar.medium(
-                    actions: _actions(theme),
-                    title: Text(_userController.username ?? ''),
-                    flexibleSpace: Obx(
-                      () => UserInfoCard(
-                        isOwner:
-                            _userController.mid == _userController.account.mid,
-                        relation: _userController.relation.value,
-                        card: response.card!,
-                        images: response.images!,
-                        onFollow: () => _userController.onFollow(context),
-                        live: _userController.live,
-                        silence: _userController.silence,
-                        headerControllerBuilder: getHeaderController,
-                        showLiveMedalWall: _showLiveMedalWall,
-                        charges: _userController.charges,
-                        chargeCount: _userController.chargeCount,
-                        guards: _userController.guards,
-                        guardCount: _userController.guardCount,
-                        hasMedal: _userController.medal == 1,
-                      ),
-                    ),
-                  ),
-                ];
-              }
-              return [
-                SliverAppBar(
-                  pinned: true,
-                  actions: _actions(theme),
-                  title: GestureDetector(
-                    onTap: _userController.onReload,
-                    behavior: HitTestBehavior.opaque,
-                    child: Text(_userController.username ?? ''),
-                  ),
-                ),
-              ];
-            },
-            body: _userController.tab2?.isNotEmpty == true
-                ? Padding(
-                    padding: .only(left: padding.left, right: padding.right),
-=======
-            pinnedHeaderSliverHeightBuilder: _pinnedHeaderSliverHeightBuilder,
-            headerSliverBuilder: (context, innerBoxIsScrolled) =>
-                _headerSliverBuilder(context, innerBoxIsScrolled, response),
-            body: _userController.tab2?.isNotEmpty == true
-                ? ViewSafeArea.horizontal(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             key: _userController.nestedKey,
             controller: _userController.scrollController,
             scrollBehavior: const NoOverscrollIndicator(),
@@ -333,10 +162,6 @@ class _MemberPageState extends State<MemberPage> {
             headerSliverBuilder: (_, _) => _headerSliverBuilder(response),
             body: _userController.tab2?.isNotEmpty == true
                 ? ViewSafeArea.horizontal(
-<<<<<<< HEAD
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     child: Column(
                       children: [
                         if ((_userController.tab2?.length ?? 0) > 1)
@@ -347,19 +172,7 @@ class _MemberPageState extends State<MemberPage> {
                               controller: _userController.tabController,
                               tabs: _userController.tabs,
                               onTap: _userController.onTapTab,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                              dividerColor: theme.outline.withValues(
-=======
                               dividerColor: colorScheme.outline.withValues(
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                              dividerColor: colorScheme.outline.withValues(
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                              dividerColor: colorScheme.outline.withValues(
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                                 alpha: 0.2,
                               ),
                             ),
@@ -379,37 +192,13 @@ class _MemberPageState extends State<MemberPage> {
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Widget _reserveBtn(List<ReservationCardItem> list, ColorScheme theme) {
-=======
   Widget _reserveBtn(List<ReservationCardItem> list) {
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  Widget _reserveBtn(List<ReservationCardItem> list) {
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  Widget _reserveBtn(List<ReservationCardItem> list) {
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     return IconButton(
       tooltip: '预约',
       onPressed: () => _showReserveList(list),
       icon: ReserveButton(
         count: list.length,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        color: theme.onSurfaceVariant,
-=======
         color: colorScheme.onSurfaceVariant,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        color: colorScheme.onSurfaceVariant,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        color: colorScheme.onSurfaceVariant,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         child: const Icon(Icons.notifications_none),
       ),
     );
@@ -420,33 +209,11 @@ class _MemberPageState extends State<MemberPage> {
       context: context,
       useSafeArea: true,
       isScrollControlled: true,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-      constraints: BoxConstraints(
-        maxWidth: math.min(640, MediaQuery.shortestSideOf(context)),
-      ),
-      builder: (context) {
-        final scheme = ColorScheme.of(context);
-        return Padding(
-          padding: .only(bottom: MediaQuery.viewPaddingOf(context).bottom + 30),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       constraints: const BoxConstraints(),
       builder: (context) {
         final scheme = ColorScheme.of(context);
         final child = ViewSafeArea.bottom(
           minBottom: 30,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           child: Column(
             mainAxisSize: .min,
             children: [
@@ -481,47 +248,12 @@ class _MemberPageState extends State<MemberPage> {
                           e
                             ..total += isFollow ? -1 : 1
                             ..isFollow = !isFollow;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                          if (!context.mounted) return;
-                          (context as Element).markNeedsBuild();
-=======
                           // ignore: use_build_context_synchronously
                           context.refresh();
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                          // ignore: use_build_context_synchronously
-                          context.refresh();
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                          // ignore: use_build_context_synchronously
-                          context.refresh();
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                         } else {
                           res.toast();
                         }
                       },
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                      style: FilledButton.styleFrom(
-                        backgroundColor: e.isFollow
-                            ? scheme.onInverseSurface
-                            : null,
-                        foregroundColor: e.isFollow ? scheme.outline : null,
-                        tapTargetSize: .shrinkWrap,
-                        minimumSize: const Size(68, 40),
-                        padding: const .symmetric(horizontal: 10),
-                        visualDensity: const .new(horizontal: -2, vertical: -3),
-                        shape: const RoundedRectangleBorder(
-                          borderRadius: .all(.circular(6)),
-                        ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       style: ButtonStyle(
                         tapTargetSize: .shrinkWrap,
                         visualDensity: const .new(horizontal: -2, vertical: -3),
@@ -543,13 +275,6 @@ class _MemberPageState extends State<MemberPage> {
                             ? WidgetStatePropertyAll(scheme.onInverseSurface)
                             : null,
                         minimumSize: const WidgetStatePropertyAll(Size(68, 40)),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                       ),
                       child: Text(
                         '${e.isFollow ? '已' : ''}预约',
@@ -632,43 +357,14 @@ class _MemberPageState extends State<MemberPage> {
             ],
           ),
         );
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
         return ModalBottomSheetLayout.width(child: child);
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-        return ModalBottomSheetLayout.width(child: child);
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-        return ModalBottomSheetLayout.width(child: child);
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       },
     );
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  List<Widget> _actions(ColorScheme theme) => [
-    if (_userController.reserves?.isNotEmpty ?? false)
-      _reserveBtn(_userController.reserves!, theme),
-=======
   List<Widget> _actions() => [
     if (_userController.reserves?.isNotEmpty ?? false)
       _reserveBtn(_userController.reserves!),
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  List<Widget> _actions() => [
-    if (_userController.reserves?.isNotEmpty ?? false)
-      _reserveBtn(_userController.reserves!),
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  List<Widget> _actions() => [
-    if (_userController.reserves?.isNotEmpty ?? false)
-      _reserveBtn(_userController.reserves!),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     IconButton(
       tooltip: '搜索',
       onPressed: () => Get.toNamed(
@@ -683,29 +379,10 @@ class _MemberPageState extends State<MemberPage> {
           PopupMenuItem(
             onTap: () => _userController.blockUser(context),
             child: Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const Icon(Icons.block, size: 19),
-                const SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               spacing: 10,
               mainAxisSize: .min,
               children: [
                 const Icon(Icons.block, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 Text(
                   _userController.relation.value != 128 ? '加入黑名单' : '移除黑名单',
                 ),
@@ -717,29 +394,10 @@ class _MemberPageState extends State<MemberPage> {
             PopupMenuItem(
               onTap: _userController.onRemoveFan,
               child: const Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(Icons.remove_circle_outline_outlined, size: 19),
-                  SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 spacing: 10,
                 mainAxisSize: .min,
                 children: [
                   Icon(Icons.remove_circle_outline_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   Text('移除粉丝'),
                 ],
               ),
@@ -748,29 +406,10 @@ class _MemberPageState extends State<MemberPage> {
         PopupMenuItem(
           onTap: _userController.shareUser,
           child: Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const Icon(Icons.share_outlined, size: 19),
-              const SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             spacing: 10,
             mainAxisSize: .min,
             children: [
               const Icon(Icons.share_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               Text(
                 _userController.account.mid != _mid ? '分享UP主' : '分享我的主页',
               ),
@@ -781,101 +420,22 @@ class _MemberPageState extends State<MemberPage> {
           PopupMenuItem(
             onTap: _createShortcut,
             child: const Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(Icons.add_box_outlined, size: 19),
-                SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               spacing: 10,
               mainAxisSize: .min,
               children: [
                 Icon(Icons.add_box_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 Text('添加至桌面'),
               ],
             ),
           ),
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-        // if (_userController.hasCharge)
-        //   PopupMenuItem(
-        //     onTap: () => UpowerRankPage.toUpowerRank(
-        //       mid: _userController.mid,
-        //       name: _userController.username ?? '',
-        //       count: _userController.chargeCount,
-        //     ),
-        //     child: const Row(
-        //       mainAxisSize: MainAxisSize.min,
-        //       children: [
-        //         Icon(Icons.electric_bolt, size: 19),
-        //         SizedBox(width: 10),
-        //         Text('充电排行榜'),
-        //       ],
-        //     ),
-        //   ),
-        // if (_userController.hasGuard)
-        //   PopupMenuItem(
-        //     onTap: () => MemberGuard.toMemberGuard(
-        //       mid: _userController.mid,
-        //       name: _userController.username ?? '',
-        //       count: _userController.guardCount,
-        //     ),
-        //     child: const Row(
-        //       mainAxisSize: MainAxisSize.min,
-        //       children: [
-        //         Icon(Icons.anchor, size: 19),
-        //         SizedBox(width: 10),
-        //         Text('大航海舰队'),
-        //       ],
-        //     ),
-        //   ),
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
         if (Get.isRegistered<MemberContributeCtr>(tag: _heroTag))
           PopupMenuItem(
             onTap: _toWebArchive,
             child: const Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(Icons.extension_outlined, size: 19),
-                SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
               spacing: 10,
               mainAxisSize: .min,
               children: [
                 Icon(Icons.extension_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 Text('网页投稿'),
               ],
             ),
@@ -894,29 +454,10 @@ class _MemberPageState extends State<MemberPage> {
               PopupMenuItem(
                 onTap: _userController.vipExpAdd,
                 child: const Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(Icons.upcoming_outlined, size: 19),
-                    SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   spacing: 10,
                   mainAxisSize: .min,
                   children: [
                     Icon(Icons.upcoming_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     Text('大会员经验'),
                   ],
                 ),
@@ -1001,29 +542,10 @@ class _MemberPageState extends State<MemberPage> {
               PopupMenuItem(
                 onTap: _showFollowTime,
                 child: const Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(Icons.more_time_outlined, size: 19),
-                    SizedBox(width: 10),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   spacing: 10,
                   mainAxisSize: .min,
                   children: [
                     Icon(Icons.more_time_outlined, size: 19),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     Text('关注时间'),
                   ],
                 ),
@@ -1036,52 +558,17 @@ class _MemberPageState extends State<MemberPage> {
                 mid: _mid,
               ),
               child: Row(
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                mainAxisSize: MainAxisSize.min,
-=======
                 spacing: 10,
                 mainAxisSize: .min,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                spacing: 10,
-                mainAxisSize: .min,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                spacing: 10,
-                mainAxisSize: .min,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                 children: [
                   Icon(
                     Icons.error_outline,
                     size: 19,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                    color: theme.error,
-                  ),
-                  const SizedBox(width: 10),
-                  Text(
-                    '举报',
-                    style: TextStyle(color: theme.error),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     color: colorScheme.error,
                   ),
                   Text(
                     '举报',
                     style: TextStyle(color: colorScheme.error),
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                   ),
                 ],
               ),
@@ -1139,25 +626,8 @@ class _MemberPageState extends State<MemberPage> {
           actions: [
             TextButton(
               onPressed: Get.back,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-              child: Text(
-                '关闭',
-                style: TextStyle(color: ColorScheme.of(context).outline),
-              ),
-=======
               style: overlayStyle(ColorScheme.of(context).outline),
               child: const Text('取消'),
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-              style: overlayStyle(ColorScheme.of(context).outline),
-              child: const Text('取消'),
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-              style: overlayStyle(ColorScheme.of(context).outline),
-              child: const Text('取消'),
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
             ),
           ],
         ),

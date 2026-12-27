@@ -5,21 +5,8 @@ import 'package:PiliPlus/common/widgets/scaffold/simple_scaffold.dart';
 import 'package:PiliPlus/common/widgets/scroll_physics.dart'
     show ReloadScrollPhysics;
 import 'package:PiliPlus/common/widgets/sliver/sliver_floating_header.dart';
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 import 'package:PiliPlus/common/widgets/view_safe_area.dart';
 import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-import 'package:PiliPlus/common/widgets/view_safe_area.dart';
-import 'package:PiliPlus/common/widgets/view_sliver_safe_area.dart';
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 import 'package:PiliPlus/http/loading_state.dart';
 import 'package:PiliPlus/models/common/member/contribute_type.dart';
 import 'package:PiliPlus/models_new/space/space_archive/item.dart';
@@ -73,21 +60,9 @@ class _MemberVideoState extends State<MemberVideo>
         .getGeometryForChildIndex(index)
         .scrollOffset;
     try {
-<<<<<<< HEAD
-<<<<<<< HEAD
-      final state = Get.find<MemberController>(
-        tag: widget.heroTag,
-      ).scrollKey.currentState;
-=======
       final state = Get.find<MemberController>(tag: widget.heroTag)
           .nestedKey
           .currentState;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-      final state = Get.find<MemberController>(tag: widget.heroTag)
-          .nestedKey
-          .currentState;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
       if (state != null && state.mounted) {
         state.innerNestedPositions.first.localJumpTo(scrollOffset);
       }
@@ -164,31 +139,10 @@ class _MemberVideoState extends State<MemberVideo>
   Widget build(BuildContext context) {
     super.build(context);
     final theme = Theme.of(context);
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    final padding = MediaQuery.viewPaddingOf(context);
-    Widget child = CustomScrollView(
-      physics: ReloadScrollPhysics(controller: _controller),
-      slivers: [
-        SliverPadding(
-          padding: EdgeInsets.only(bottom: padding.bottom + 100),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     Widget child = CustomScrollView(
       physics: ReloadScrollPhysics(controller: _controller),
       slivers: [
         ViewSliverSafeArea.bottom(
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
           sliver: Obx(
             () => _buildBody(theme, _controller.loadingState.value),
           ),
@@ -202,29 +156,9 @@ class _MemberVideoState extends State<MemberVideo>
           () => !_controller.isLocating
               ? SlideTransition(
                   position: fabAnimation,
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-                  child: Padding(
-                    padding: .only(
-                      right: kFloatingActionButtonMargin,
-                      bottom: kFloatingActionButtonMargin + padding.bottom,
-                    ),
-=======
                   child: ViewSafeArea.bottom(
                     minRight: kFloatingActionButtonMargin,
                     minBottom: kFloatingActionButtonMargin,
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-                  child: ViewSafeArea.bottom(
-                    minRight: kFloatingActionButtonMargin,
-                    minBottom: kFloatingActionButtonMargin,
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-                  child: ViewSafeArea.bottom(
-                    minRight: kFloatingActionButtonMargin,
-                    minBottom: kFloatingActionButtonMargin,
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
                     child: FloatingActionButton.extended(
                       onPressed: () {
                         final fromViewAid = _controller.fromViewAid;

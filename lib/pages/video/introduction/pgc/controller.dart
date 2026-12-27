@@ -52,24 +52,9 @@ class PgcIntroController extends CommonIntroController {
   late PgcInfoModel pgcItem;
   late PgcEpisodeType episodeType;
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
   @override
   bool get hasEpisodes => episodes.length > 1;
 
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  @override
-  bool get hasEpisodes => episodes.length > 1;
-
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  @override
-  bool get hasEpisodes => episodes.length > 1;
-
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   ScrollController? seasonController;
 
   @override
@@ -105,7 +90,8 @@ class PgcIntroController extends CommonIntroController {
 
     super.onInit();
 
-    seasonIndex = pgcItem.seasons?.indexWhere((e) => e.seasonId == seasonId) ?? 0;
+    seasonIndex =
+        pgcItem.seasons?.indexWhere((e) => e.seasonId == seasonId) ?? 0;
     _updateEpisodeIndex(cid.value);
 
     _onGetPgcInfo();

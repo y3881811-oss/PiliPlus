@@ -1,25 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-import 'package:PiliPlus/common/widgets/flutter/refresh_indicator.dart'
-    show displacement, kIndicatorSize;
-import 'package:PiliPlus/common/widgets/slotted_layout_helper.dart';
-import 'package:flutter/rendering.dart' show BoxHitTestResult, ClipRectLayer;
-import 'package:material_ui/material_ui.dart' hide RefreshIndicatorStatus;
-
-enum RefreshType { indicator, body }
-
-class RefreshLayout
-    extends SlottedMultiChildRenderObjectWidget<RefreshType, RenderBox> {
-  const RefreshLayout({
-    super.key,
-    required this.scale,
-    required this.position,
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 /*
  * This file is part of PiliPlus
  *
@@ -57,45 +35,15 @@ class RefreshLayout
     extends SlottedMultiChildRenderObjectWidget<_RefreshType, RenderBox> {
   const RefreshLayout({
     super.key,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     required this.indicator,
     required this.body,
   });
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  final Animation<double> scale;
-  final Animation<double> position;
-=======
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   final Widget? indicator;
   final Widget body;
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  Iterable<RefreshType> get slots => RefreshType.values;
-=======
   Iterable<_RefreshType> get slots => _RefreshType.values;
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
-  Iterable<_RefreshType> get slots => _RefreshType.values;
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
-  Iterable<_RefreshType> get slots => _RefreshType.values;
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 
   @override
   Widget? childForSlot(slot) => switch (slot) {
@@ -104,70 +52,6 @@ class RefreshLayout
   };
 
   @override
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-  RenderRefreshLayout createRenderObject(BuildContext context) {
-    return RenderRefreshLayout(scale: scale, position: position);
-  }
-}
-
-class RenderRefreshLayout extends RenderBox
-    with SlottedContainerRenderObjectMixin<RefreshType, RenderBox> {
-  RenderRefreshLayout({
-    required this.scale,
-    required this.position,
-  }) {
-    scale.addListener(_scaleListener);
-    position.addListener(_positionListener);
-  }
-
-  final Animation<double> scale;
-
-  final Animation<double> position;
-
-  double _heightFactor = 0;
-  double get heightFactor => _heightFactor;
-  set heightFactor(double value) {
-    if (_heightFactor == value) {
-      return;
-    }
-    _heightFactor = value;
-    _layoutIndicator();
-    markNeedsPaint();
-  }
-
-  double _scaleFactor = 0;
-  double get scaleFactor => _scaleFactor;
-  set scaleFactor(double value) {
-    if (_scaleFactor == value) {
-      return;
-    }
-    _scaleFactor = value;
-    _layoutIndicator();
-    markNeedsPaint();
-  }
-
-  void _scaleListener() {
-    scaleFactor = scale.value;
-  }
-
-  void _positionListener() {
-    heightFactor = position.value;
-  }
-
-  @override
-  void dispose() {
-    scale.removeListener(_scaleListener);
-    position.removeListener(_positionListener);
-    super.dispose();
-  }
-
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   _RenderRefreshLayout createRenderObject(BuildContext context) {
     return _RenderRefreshLayout();
   }
@@ -175,13 +59,6 @@ class RenderRefreshLayout extends RenderBox
 
 class _RenderRefreshLayout extends RenderBox
     with SlottedContainerRenderObjectMixin<_RefreshType, RenderBox> {
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
   RenderBox? get indicator => childForSlot(.indicator);
   RenderBox get body => childForSlot(.body)!;
 
@@ -193,32 +70,6 @@ class _RenderRefreshLayout extends RenderBox
     final body = this.body..layout(constraints);
     setOffset(body, .zero);
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    _layoutIndicator();
-  }
-
-  void _layoutIndicator() {
-    final indicator = this.indicator;
-    if (indicator == null) return;
-    final scaleSize = kIndicatorSize * scaleFactor;
-    indicator.layout(
-      BoxConstraints.tightFor(width: scaleSize, height: scaleSize),
-    );
-    setOffset(
-      indicator,
-      Offset(
-        (constraints.maxWidth - scaleSize) / 2,
-        (kIndicatorSize + displacement) * heightFactor -
-            kIndicatorSize +
-            (kIndicatorSize - scaleSize) / 2,
-      ),
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     final indicator = this.indicator;
     if (indicator != null) {
       indicator.layout(_kIndicatorC);
@@ -370,65 +221,11 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
       offset & Size(kIndicatorSize, kIndicatorSize + _dy),
       _onScale,
       oldLayer: _clipRectLayer.layer,
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     );
   }
 
   @override
   void paint(PaintingContext context, Offset offset) {
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    void doPaint(RenderBox child) {
-      context.paintChild(child, getOffset(child) + offset);
-    }
-
-    doPaint(body);
-    final indicator = this.indicator;
-    if (indicator != null && heightFactor > 0 && scaleFactor > 0) {
-      final indicatorOffset = getOffset(indicator);
-      if (indicatorOffset.dy > 0) {
-        context.paintChild(indicator, indicatorOffset + offset);
-        layer = null;
-      } else {
-        layer = context.pushClipRect(
-          needsCompositing,
-          offset,
-          Offset.zero & size,
-          (context, offset) {
-            context.paintChild(indicator, indicatorOffset + offset);
-          },
-          clipBehavior: .hardEdge,
-          oldLayer: layer as ClipRectLayer?,
-        );
-      }
-    } else {
-      layer = null;
-    }
-  }
-
-  @override
-  bool hitTestChildren(BoxHitTestResult result, {required Offset position}) {
-    final body = this.body;
-    return result.addWithPaintOffset(
-      offset: getOffset(body),
-      position: position,
-      hitTest: (BoxHitTestResult result, Offset transformed) {
-        return body.hitTest(result, position: transformed);
-      },
-    );
-  }
-=======
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
     if (_dy > 0) {
       _clipRectLayer.layer = null;
       _onScale(context, offset);
@@ -451,11 +248,4 @@ class _RenderRefreshInficatorLayout extends RenderProxyBox {
 
   @override
   bool get isRepaintBoundary => true;
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> 72422c23d816e7d0b227f43f8917b04a1e2c2dd2
-=======
->>>>>>> c9e6c2f78fb11f5ecad8533881e39d192595a312
-=======
->>>>>>> 8800b6e05ae68101b538487fe441999dc9878062
 }

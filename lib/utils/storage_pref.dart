@@ -243,6 +243,22 @@ abstract final class Pref {
     defaultValue: AudioQuality.k192.code,
   );
 
+  static int get downloadVideoQa => _setting.get(
+    SettingBoxKey.downloadVideoQa,
+    defaultValue: defaultVideoQa,
+  );
+
+  static set downloadVideoQa(VideoQuality quality) =>
+      _setting.put(SettingBoxKey.downloadVideoQa, quality.code);
+
+  static int get downloadAudioQa => _setting.get(
+    SettingBoxKey.downloadAudioQa,
+    defaultValue: defaultAudioQa,
+  );
+
+  static set downloadAudioQa(AudioQuality quality) =>
+      _setting.put(SettingBoxKey.downloadAudioQa, quality.code);
+
   static List<VideoDecodeFormatType> get preferCodecs {
     final codecs = _setting.get(SettingBoxKey.preferCodecs);
     if (codecs is List) {
@@ -584,19 +600,6 @@ abstract final class Pref {
   );
 
   static FontWeight get appFontWeight {
-    // TODO: remove next 2 version
-    const appFontWeightV1 = 'appFontWeight';
-    final int? valV1 = _setting.get(appFontWeightV1);
-    if (valV1 != null) {
-      _setting.delete(appFontWeightV1);
-      if (valV1 == -1) {
-        return .normal;
-      } else {
-        _setting.put(SettingBoxKey.appFontWeightV2, valV1);
-        return .values[valV1];
-      }
-    }
-
     final int? val = _setting.get(SettingBoxKey.appFontWeightV2);
     if (val == null) {
       return .normal;
@@ -1127,4 +1130,7 @@ abstract final class Pref {
 
   static bool get autoWearMedal =>
       _setting.get(SettingBoxKey.autoWearMedal, defaultValue: false);
+
+  static bool get showImageViewProgress =>
+      _setting.get(SettingBoxKey.showImageViewProgress, defaultValue: true);
 }

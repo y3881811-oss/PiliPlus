@@ -841,10 +841,10 @@ packages:
     dependency: "direct main"
     description:
       name: hive_ce
-      sha256: "1f4e8befe0ce6437564ca744225e9f6367b1105e5c4adf6e419d92b27eb9ecf5"
+      sha256: "82f4a67c4c0224fe2180725d6bdd7d5c938ee7ceffa762161e3b7d324cd59bb1"
       url: "https://pub.dev"
     source: hosted
-    version: "2.27.0"
+    version: "2.28.1"
   hooks:
     dependency: transitive
     description:
@@ -1009,10 +1009,10 @@ packages:
     dependency: transitive
     description:
       name: isolate_channel
-      sha256: b4789e9dc22ac2bced23d03329ea990a4a3856479e8be6c550d9b6be36ee0870
+      sha256: cf46d0932f1f6a3a04f25f7e740441f4200996a40137d939c8fc6051a49558fe
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.4"
+    version: "0.6.5"
   jni:
     dependency: "direct main"
     description:
@@ -1444,7 +1444,7 @@ packages:
     description:
       path: "."
       ref: main
-      resolved-ref: "8533bfc8f8a910be7c9cc98ee387bd207b088815"
+      resolved-ref: cf404c559958263020c50bf0483149d95dea75d4
       url: "https://github.com/bggRGjQaUbCoE/piliplus_share.git"
     source: git
     version: "1.0.0+1"
@@ -1810,10 +1810,10 @@ packages:
     dependency: transitive
     description:
       name: url_launcher_android
-      sha256: b8073b1e5173d63afe1a18985a75896d72f759d3bc1817eb1ae8d26e8527cceb
+      sha256: "354293f20fde990bcab1781d316f25d9b288abe9d0f05eefc544cda9e9a383cc"
       url: "https://pub.dev"
     source: hosted
-    version: "6.3.35"
+    version: "6.3.36"
   url_launcher_ios:
     dependency: transitive
     description:
@@ -1934,6 +1934,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.2.1"
+  wayland_native_view:
+    dependency: transitive
+    description:
+      name: wayland_native_view
+      sha256: df500b912a2db71e60f9dce23da5efb9869ecd2ee12dae5942938aedcd57bba8
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.6"
   web:
     dependency: transitive
     description:
@@ -1967,22 +1975,22 @@ packages:
       url: "https://github.com/wgh136/webdav_client.git"
     source: git
     version: "1.2.2"
-  webview_all_linux:
+  webkit_webview:
     dependency: "direct main"
     description:
-      name: webview_all_linux
-      sha256: "558f02bf630fd41a5956003a876b0640ffca7133aeaec1d8e8af91a3559432c3"
+      name: webkit_webview
+      sha256: d21bf951417f2611d9cf0ba323a7fdc9c84f4caacdae4a75ea8a709eba47f389
       url: "https://pub.dev"
     source: hosted
-    version: "1.5.6"
-  webview_platform_interface:
+    version: "0.2.0"
+  webkit_webview_wayland_view:
     dependency: "direct main"
     description:
-      name: webview_platform_interface
-      sha256: "5955a6ca8e5e038c24dd3dd9a5cf655a5d0d7d0435dea8f27fd7b70ffd1ad9c2"
+      name: webkit_webview_wayland_view
+      sha256: bdb4847db1732853ebbc473de8406d4f58be15412321c12839b72d70a304f9bf
       url: "https://pub.dev"
     source: hosted
-    version: "1.5.6"
+    version: "0.2.0"
   win32:
     dependency: "direct main"
     description:
@@ -2040,5 +2048,5 @@ packages:
     source: hosted
     version: "3.1.4"
 sdks:
-  dart: ">=3.14.0 <4.0.0"
+  dart: ">=3.14.2 <4.0.0"
   flutter: "3.50.4"
